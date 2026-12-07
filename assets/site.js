@@ -85,6 +85,8 @@
 
   D.pubs.sort(function (a, b) { return b.y - a.y; });
   document.getElementById('n-pubs').textContent = D.pubs.length;
+  document.getElementById('n-msc').textContent = D.msc.length;
+  document.getElementById('n-phd').textContent = D.phd.length;
   renderPubs();
 
   document.getElementById('msc').appendChild(byYear(D.msc, function (t) {

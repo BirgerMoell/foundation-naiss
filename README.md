@@ -1,9 +1,9 @@
-# Johan Boye · NLP at KTH
+# NLP at KTH
 
-A website for Johan Boye, associate professor at KTH Royal Institute of Technology, and his research in natural language processing.
+Website for the natural language processing group at KTH Royal Institute of Technology, Stockholm, led by Johan Boye.
 
-Live site: https://birgermoell.github.io/johan-boye/
+Live site: https://birgermoell.github.io/nlp-kth/
 
-Plain static HTML, CSS and JavaScript, no build step. Publications and theses live in `assets/data.js`.
+Plain static HTML, CSS and JavaScript, no build step. Publications and theses live in `assets/data.js`; people and text are in `index.html`.
 
-Content comes from Johan's [KTH profile](https://www.kth.se/profile/jboye), his [homepage](https://www.csc.kth.se/~jboye/) and [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ). This is not an official KTH page.
+Content is compiled from public KTH pages and Google Scholar. This is not an official KTH page.
