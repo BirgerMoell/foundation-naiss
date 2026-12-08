@@ -95,6 +95,7 @@
   /* ---- bar charts for the project stories ---- */
   function bars(id, rows, max, opts) {
     var box = document.getElementById(id);
+    if (!box) return;
     if (opts.legend) {
       var lg = el('p', 'legend');
       opts.legend.forEach(function (name, i) {
@@ -114,11 +115,12 @@
       list.appendChild(ml);
     }
     rows.forEach(function (r) {
-      list.appendChild(el('span', 'name', r[0]));
+      var own = !opts.own || r[3];
+      list.appendChild(el('span', own && opts.own ? 'name own' : 'name', r[0]));
       var track = el('span', 'track');
       r[1].forEach(function (v, i) {
         if (!v) return;
-        var seg = el('i', 'seg' + (i + 1));
+        var seg = el('i', own ? 'seg' + (i + 1) : 'segx');
         seg.style.width = (100 * v / max) + '%';
         track.appendChild(seg);
       });
@@ -148,4 +150,28 @@
     mark: { at: 60, label: 'Pass mark 60' },
     note: 'Score on the Swedish Medical Doctors Test, % correct.'
   });
+
+  /* ---- NAISS models: scores as reported on each Hugging Face model card ---- */
+  function own(rows, digits) {
+    return rows.map(function (r) { return [r[0], [r[1]], r[1].toFixed(digits), r[2]]; });
+  }
+  // hemma-gemma-4-12b-v0.5 card: EuroEval Swedish, 8-task mean, open models up to 12B
+  bars('viz-hemma', own([
+    ['Hemma Gemma 12B', 59.36, true], ['Bielik 11B', 59.01], ['Gemma 4 12B, before training', 57.28],
+    ['Qwen3.5 9B', 54.62], ['Gemma 3 12B', 53.77]
+  ], 1), 70, { own: true, note: 'EuroEval Swedish, mean of 8 tasks. Open models up to 12 billion parameters.' });
+  // sv-embed-saga-v2 card: aggregate over 6 Swedish MTEB tasks
+  bars('viz-saga', own([
+    ['Saga v2 · 0.4B', 63.71, true], ['Saga v1 · 0.4B', 62.98], ['multilingual-e5-large · 0.6B', 58.63],
+    ['Qwen3-Embedding · 7.6B', 57.99], ['bge-m3 · 0.6B', 57.96]
+  ], 1), 70, { own: true, note: 'Mean of 6 Swedish MTEB tasks, with model size in parameters.' });
+  // ting-cascade-v1 card: SwedishDecisionBench v1 accuracy (%)
+  bars('viz-ting', own([
+    ['Ting 4B', 95.16, true], ['Ting 31B', 93.55, true], ['kev-myndighet 4B', 93.46],
+    ['kev 27B', 81.21], ['openjev 27B', 78.25]
+  ], 1), 100, { own: true, note: 'Accuracy on SwedishDecisionBench, %. The model card includes a reproducibility audit of these results.' });
+  // tillsammans card: word error rate on Swedish FLEURS (%)
+  bars('viz-asr', own([
+    ['Tillsammans', 4.815, true], ['KB-Whisper large', 5.166], ['Pianissimo', 6.498], ['Qwen3-ASR 1.7B', 19.467]
+  ], 1), 20, { own: true, note: 'Word error rate on Swedish FLEURS, %. Lower is better.' });
 })();

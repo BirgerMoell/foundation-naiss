@@ -33,7 +33,7 @@
   <div class="wrap top-in">
     <a class="brand" href="#">NLP <span>at NAISS</span></a>
     <nav aria-label="Sections">
-      <a href="#lab">National lab</a>
+      <a href="#stack">Models</a>
       <a href="#research">Research</a>
       <a href="#highlights">Highlights</a>
       <a href="#projects">Projects</a>
@@ -54,7 +54,7 @@
   <p class="lede">We are an academic research group at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye. We are working towards a national lab for language technology.</p>
   <p>The group grew out of NLP research at KTH, where we still teach and supervise student theses.</p>
   <p class="hero-links">
-    <a class="btn" href="#lab">The national lab idea</a>
+    <a class="btn" href="#stack">What we build</a>
     <a class="btn ghost" href="#research">Our research</a>
     <a class="btn ghost" href="#publications">Publications</a>
     <a class="btn ghost" href="#theses">Thesis projects</a>
@@ -68,42 +68,57 @@
   <div><b>3</b><span>courses</span></div>
 </section>
 
-<section id="lab" class="lab">
+<section id="stack" class="band">
   <div class="wrap">
-    <p class="kicker">Proposal</p>
-    <h2>A national lab for language technology</h2>
-    <p class="lab-lede">People, computing and data in one place, for projects too large for any single group.</p>
+    <p class="kicker"><a href="https://huggingface.co/naiss-se">huggingface.co/naiss-se</a></p>
+    <h2>Swedish AI, built at NAISS</h2>
+    <dl class="band-nums">
+      <div><dt>15</dt><dd>open models</dd></div>
+      <div><dt>7</dt><dd>open datasets</dd></div>
+      <div><dt>4</dt><dd>model families</dd></div>
+    </dl>
 
-    <div class="flow">
-      <div class="flow-col">
-        <ul class="outs ins">
-          <li><b>People</b><span>Researchers and engineers</span></li>
-          <li><b>Computing</b><span>NAISS supercomputers</span></li>
-          <li><b>Data</b><span>Swedish language at scale</span></li>
-        </ul>
-        <p class="cap">In one place</p>
-      </div>
-      <div class="pipe" aria-hidden="true"></div>
-      <div class="core">
-        <div class="ring"><span class="core-name">The national lab</span><span class="core-at">at NAISS</span></div>
-      </div>
-      <div class="pipe" aria-hidden="true"></div>
-      <div class="flow-col">
-        <ul class="outs">
-          <li><b>Models</b><span>SweCTRL-Mini</span></li>
-          <li><b>Benchmarks</b><span>Swedish Medical LLM Benchmark</span></li>
-          <li><b>Datasets</b><span>Quasi · SweQUAD-MC · SpaceRef</span></li>
-        </ul>
-        <p class="cap">Already started</p>
-      </div>
+    <div class="stories">
+      <article class="story">
+        <p class="kicker">Language models</p>
+        <h3 class="fam">Hemma</h3>
+        <p>Open language models trained further for Swedish.</p>
+        <div class="viz" id="viz-hemma"></div>
+        <p class="src"><a href="https://huggingface.co/naiss-se/hemma-gemma-4-12b-v0.5">hemma-gemma-4-12b</a> · <a href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5">hemma-qwen4-35b</a> · <a href="https://huggingface.co/naiss-se/hemma-prelude-9b-v0.4">hemma-prelude-9b</a> · <a href="https://huggingface.co/naiss-se/hemma-inkling-2-mini-v0.5">hemma-inkling-2-mini</a></p>
+      </article>
+      <article class="story">
+        <p class="kicker">Embeddings</p>
+        <h3 class="fam">Saga</h3>
+        <p>Turns Swedish text into vectors for search.</p>
+        <div class="viz" id="viz-saga"></div>
+        <p class="src"><a href="https://huggingface.co/naiss-se/sv-embed-saga-v2">sv-embed-saga-v2</a></p>
+      </article>
+      <article class="story">
+        <p class="kicker">Decision models</p>
+        <h3 class="fam">Ting</h3>
+        <p>Predicts the outcome of Swedish public-agency cases, and says when it is unsure.</p>
+        <div class="viz" id="viz-ting"></div>
+        <p class="src"><a href="https://huggingface.co/naiss-se/ting-cascade-v1">ting-cascade-v1</a> · <a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a></p>
+      </article>
+      <article class="story">
+        <p class="kicker">Speech recognition</p>
+        <h3 class="fam">Tillsammans</h3>
+        <p>Swedish speech to text.</p>
+        <div class="viz" id="viz-asr"></div>
+        <p class="src"><a href="https://huggingface.co/naiss-se/tillsammans">tillsammans</a></p>
+      </article>
     </div>
 
-    <dl class="lab-nums">
-      <div><dt>17</dt><dd>national labs in the US Department of Energy. The model.</dd></div>
-      <div><dt>8,600</dt><dd>researchers on NAISS computing</dd></div>
-      <div><dt>1</dt><dd>national lab for language technology in Sweden</dd></div>
-    </dl>
-    <p class="lab-note">A proposal, not yet a decided or funded national laboratory.</p>
+    <h3 class="sub">Datasets</h3>
+    <ul class="plain compact data-list">
+      <li><a href="https://huggingface.co/datasets/naiss-se/swedish-personas-v3">Swedish Personas</a> <span class="meta">100,000 synthetic people built from Statistics Sweden tables</span></li>
+      <li><a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a> <span class="meta">5,949 questions from 5 public agencies</span></li>
+      <li><a href="https://huggingface.co/datasets/naiss-se/sv-open-data-rl">sv-open-data-rl</a> <span class="meta">54,000 checkable tasks from Kolada and SCB open data</span></li>
+      <li><a href="https://huggingface.co/datasets/naiss-se/svenska-rl">svenska-rl</a> <span class="meta">office-work tasks from a simulated Swedish organisation, scored by code</span></li>
+      <li><a href="https://huggingface.co/datasets/naiss-se/sverige-medborgar-index">sverige-medborgar-index</a> <span class="meta">search packs for municipalities and agencies</span></li>
+      <li><a href="https://huggingface.co/datasets/naiss-se/reward-sh">reward.sh</a> <span class="meta">training environments for cluster engineering</span></li>
+    </ul>
+    <p class="note">Scores are the ones reported on each model card. Hemma and Ting are built with Renaissance Labs.</p>
   </div>
 </section>
 
