@@ -34,6 +34,7 @@
     <a class="brand" href="#">NLP <span>at KTH</span></a>
     <nav aria-label="Sections">
       <a href="#research">Research</a>
+      <a href="#highlights">Highlights</a>
       <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#people">People</a>
@@ -83,6 +84,71 @@
     <article>
       <h3>Large language models</h3>
       <p>Where LLMs fail at mathematical reasoning, how to evaluate them in Swedish and in medicine, and data-transparent generative models for Swedish such as SweCTRL-Mini.</p>
+    </article>
+  </div>
+</section>
+
+<section id="highlights" class="wrap">
+  <h2>Research highlights</h2>
+  <p class="intro">Every paper from the group since 1991, by year and research area. Each dot is one paper.</p>
+  <div class="tl" id="timeline"></div>
+
+  <h3 class="sub">Four projects, up close</h3>
+  <div class="stories">
+    <article class="story">
+      <p class="kicker">Large language models · 2025</p>
+      <h3>Can language models solve high-school maths problems?</h3>
+      <p>Eight models were given 50 newly written word problems. Every solution was read and marked by hand, the way a teacher marks an exam.</p>
+      <div class="viz" id="viz-math"></div>
+      <p class="finding">The newest models solved up to 40 of the 50. In 21 cases a model reached the right answer through faulty reasoning, which a check of the final answer alone would have counted as correct.</p>
+      <p class="src"><a href="https://arxiv.org/abs/2502.11574">Boye &amp; Moëll, Large language models and mathematical reasoning failures</a></p>
+    </article>
+    <article class="story">
+      <p class="kicker">Large language models · 2025</p>
+      <h3>Would a language model pass the Swedish medical exam?</h3>
+      <p>The Swedish Medical LLM Benchmark has 2,665 questions in Swedish from four sources. One of them is the Swedish Medical Doctors Test, with 535 questions and a pass mark of 60.</p>
+      <div class="viz" id="viz-smlb"></div>
+      <p class="finding">Twelve of the seventeen set-ups passed. Giving Gemini 2.5 Flash access to reference texts (RAG) lifted it from 52 to 66, over the pass mark.</p>
+      <p class="src"><a href="https://doi.org/10.3389/frai.2025.1557920">Moëll, Farestam &amp; Beskow, Swedish Medical LLM Benchmark</a></p>
+    </article>
+    <article class="story">
+      <p class="kicker">Question generation · 2024</p>
+      <h3>Writing reading-comprehension questions automatically</h3>
+      <p>A model reads a Swedish text and writes a multiple-choice question with one correct answer and three wrong ones. Twelve models were tested, first on single sentences like this one and then on texts from the national SFI exams.</p>
+      <div class="viz mcq" id="viz-qg">
+        <p class="lab">Text</p>
+        <p class="sv">Bengt tycker att engelska är svårt. <span>Bengt thinks that English is difficult.</span></p>
+        <p class="lab">Generated question</p>
+        <p class="sv">Vad är det för språk som Bengt tycker är svårt? <span>What language does Bengt find difficult?</span></p>
+        <ul>
+          <li class="key"><b>a</b> Engelska <i>correct answer</i></li>
+          <li><b>b</b> Svenska</li>
+          <li><b>c</b> Italienska</li>
+          <li><b>d</b> Spanska</li>
+        </ul>
+      </div>
+      <p class="finding">On the exam texts, 63.7% of ChatGPT's questions and 37.1% of GPT-3's were judged acceptable. Smaller models fine-tuned on small Swedish datasets did worse. The question above came from one of them, a Swedish BERT model.</p>
+      <p class="src"><a href="https://www.csc.kth.se/~jboye/publications/QG_final.pdf">Kalpakchi &amp; Boye, Generation and evaluation of multiple-choice reading comprehension questions for Swedish</a></p>
+    </article>
+    <article class="story">
+      <p class="kicker">Language in the city · 2016</p>
+      <h3>What do people point at when they describe a walk?</h3>
+      <p>Pedestrians walked a route in Stockholm and described what they were doing, as if giving directions over the phone. Each phrase that refers to something in the street was linked by hand to the object it means in OpenStreetMap.</p>
+      <div class="viz ref" id="viz-city">
+        <p class="utt">“I continue in a southwesterly direction down <mark class="r1">the steps</mark> <mark class="r2">towards the arch at the bottom</mark>”</p>
+        <ul>
+          <li><span class="sw r1"></span>the steps → OpenStreetMap object 20680216</li>
+          <li><span class="sw r2"></span>the arch → OpenStreetMap object 163195369</li>
+        </ul>
+        <dl class="tiles">
+          <div><dt>5 h 44 min</dt><dd>of walking</dd></div>
+          <div><dt>1,676</dt><dd>utterances</dd></div>
+          <div><dt>1,323</dt><dd>referring phrases</dd></div>
+          <div><dt>96%</dt><dd>found on the map</dd></div>
+        </dl>
+      </div>
+      <p class="finding">The corpus, SpaceRef, was used to train models that work out which object a pedestrian means, and models that pick the landmark a person would choose when giving directions.</p>
+      <p class="src"><a href="https://www.csc.kth.se/~jboye/publications/spaceref.pdf">Götze &amp; Boye, SpaceRef: a corpus of street-level geographic descriptions</a></p>
     </article>
   </div>
 </section>
@@ -215,5 +281,6 @@
 
 <script src="assets/data.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/highlights.js"></script>
 </body>
 </html>
