@@ -51,9 +51,8 @@
 <section class="hero wrap">
   <p class="kicker">National Academic Infrastructure for Supercomputing in Sweden</p>
   <h1>Natural language processing at NAISS</h1>
-  <p class="lede">We are an academic research group at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye.</p>
-  <p class="lede">We are working towards a national lab for language technology: one place in Sweden with enough people, computing and time for NLP projects that are too large for a single university group.</p>
-  <p>We build and study systems that understand and produce language: dialogue systems that talk about the real world, tools that write reading comprehension questions in Swedish, and tests of how large language models reason. The group grew out of NLP research at KTH, where we still teach and supervise student theses.</p>
+  <p class="lede">We are an academic research group at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye. We are working towards a national lab for language technology.</p>
+  <p>The group grew out of NLP research at KTH, where we still teach and supervise student theses.</p>
   <p class="hero-links">
     <a class="btn" href="#lab">The national lab idea</a>
     <a class="btn ghost" href="#research">Our research</a>
@@ -69,34 +68,41 @@
   <div><b>3</b><span>courses</span></div>
 </section>
 
-<section id="lab" class="wrap">
-  <h2>A national lab for NLP</h2>
-  <div class="prose">
-    <p>The United States runs much of its largest science through national laboratories. The Department of Energy alone has 17 of them, each with permanent staff, shared machines and projects that run for many years.</p>
-    <p>Sweden has good university groups in language technology, but they are small and spread across the country. Training and evaluating large language models now takes more computing and more engineering than one group can keep going on its own. We think Swedish NLP needs the same thing the national labs give American science: resources gathered in one place.</p>
+<section id="lab" class="lab">
+  <div class="wrap">
+    <p class="kicker">Proposal</p>
+    <h2>A national lab for language technology</h2>
+    <p class="lab-lede">People, computing and data in one place. What it builds goes back to every university.</p>
+
+    <div class="flow">
+      <div class="flow-col">
+        <div class="unis" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="cap"><b>30</b> universities and institutes</p>
+      </div>
+      <div class="pipe" aria-hidden="true"></div>
+      <div class="core">
+        <div class="ring"><span class="core-name">The lab</span><span class="core-at">at NAISS</span></div>
+        <ul><li>People</li><li>Computing</li><li>Data</li></ul>
+      </div>
+      <div class="pipe" aria-hidden="true"></div>
+      <div class="flow-col">
+        <ul class="outs">
+          <li><b>Models</b><span>SweCTRL-Mini</span></li>
+          <li><b>Benchmarks</b><span>Swedish Medical LLM Benchmark</span></li>
+          <li><b>Datasets</b><span>Quasi · SweQUAD-MC · SpaceRef</span></li>
+        </ul>
+        <p class="cap">Already started</p>
+      </div>
+    </div>
+    <div class="loop"><span>Open to every university</span></div>
+
+    <dl class="lab-nums">
+      <div><dt>17</dt><dd>national labs in the US Department of Energy. The model.</dd></div>
+      <div><dt>8,600</dt><dd>researchers on NAISS computing</dd></div>
+      <div><dt>1</dt><dd>place for projects too large for one group</dd></div>
+    </dl>
+    <p class="lab-note">A proposal, not yet a decided or funded national laboratory.</p>
   </div>
-  <div class="cards three">
-    <article>
-      <h3>Computing next door</h3>
-      <p>NAISS runs Sweden's national academic computing, used by more than 8,600 researchers at some 30 universities and institutes. That includes GPU systems built for training large language models. A lab at NAISS works next to those machines and the people who run them.</p>
-    </article>
-    <article>
-      <h3>Projects longer than a PhD</h3>
-      <p>A language model for Swedish, or a benchmark that is kept up to date year after year, needs a team that stays together. A university group is rebuilt every time a student graduates. A lab can keep the staff, code and data in place between projects.</p>
-    </article>
-    <article>
-      <h3>Shared by every university</h3>
-      <p>What the lab builds should be open: models, datasets and benchmarks that any Swedish research group can use, and projects that researchers and students from other universities can join.</p>
-    </article>
-  </div>
-  <h3 class="sub">Where we would start</h3>
-  <ul class="plain">
-    <li><b>Testing language models in Swedish.</b> <span class="meta">Builds on the Swedish Medical LLM Benchmark and our Swedish benchmark based on human feedback.</span></li>
-    <li><b>Open Swedish models with known training data.</b> <span class="meta">Builds on SweCTRL-Mini, a Swedish text generation model released with a full account of what it was trained on.</span></li>
-    <li><b>Shared Swedish datasets.</b> <span class="meta">Builds on Quasi, SweQUAD-MC and SpaceRef, which the group has collected and released.</span></li>
-    <li><b>Training people.</b> <span class="meta">Builds on the NLP courses and the 53 student theses supervised at KTH since 2020.</span></li>
-  </ul>
-  <p class="aside">This is the direction the group is working in. It is a proposal, not a decided or funded national laboratory.</p>
 </section>
 
 <section id="research" class="wrap">
@@ -149,9 +155,9 @@
       <h3>Writing reading-comprehension questions automatically</h3>
       <p>A model reads a Swedish text and writes a multiple-choice question with one correct answer and three wrong ones. Twelve models were tested, first on single sentences like this one and then on texts from the national SFI exams.</p>
       <div class="viz mcq" id="viz-qg">
-        <p class="lab">Text</p>
+        <p class="lbl">Text</p>
         <p class="sv">Bengt tycker att engelska är svårt. <span>Bengt thinks that English is difficult.</span></p>
-        <p class="lab">Generated question</p>
+        <p class="lbl">Generated question</p>
         <p class="sv">Vad är det för språk som Bengt tycker är svårt? <span>What language does Bengt find difficult?</span></p>
         <ul>
           <li class="key"><b>a</b> Engelska <i>correct answer</i></li>
