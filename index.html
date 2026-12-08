@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NLP at NAISS · Natural language processing at the National Academic Infrastructure for Supercomputing in Sweden</title>
-<meta name="description" content="The natural language processing group at NAISS, the National Academic Infrastructure for Supercomputing in Sweden, working towards a national lab for language technology: large language models, Swedish language technology, dialogue systems and question generation.">
+<title>NLP at NAISS · A national lab for language technology</title>
+<meta name="description" content="A national lab for language technology at NAISS, the National Academic Infrastructure for Supercomputing in Sweden: open Swedish language models, embeddings, decision models and speech recognition.">
 <link rel="canonical" href="https://birgermoell.github.io/nlp-naiss/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NLP at NAISS">
 <meta property="og:url" content="https://birgermoell.github.io/nlp-naiss/">
-<meta property="og:title" content="Natural language processing at NAISS">
-<meta property="og:description" content="Dialogue systems, question generation for Swedish, and how large language models reason. Research, people, publications, theses and courses from the academic NLP group at NAISS.">
+<meta property="og:title" content="A national lab for language technology">
+<meta property="og:description" content="Open Swedish language models, embeddings, decision models and speech recognition, with the papers behind them. A national lab for language technology at NAISS.">
 <meta property="og:image" content="https://birgermoell.github.io/nlp-naiss/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Natural language processing at NAISS. Dialogue systems, question generation for Swedish, and how large language models reason.">
+<meta property="og:image:alt" content="A national lab for language technology. NLP at NAISS.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Natural language processing at NAISS">
-<meta name="twitter:description" content="Dialogue systems, question generation for Swedish, and how large language models reason. Research, people, publications, theses and courses from the academic NLP group at NAISS.">
+<meta name="twitter:title" content="A national lab for language technology">
+<meta name="twitter:description" content="Open Swedish language models, embeddings, decision models and speech recognition, with the papers behind them. A national lab for language technology at NAISS.">
 <meta name="twitter:image" content="https://birgermoell.github.io/nlp-naiss/assets/og.png">
-<meta name="twitter:image:alt" content="Natural language processing at NAISS">
+<meta name="twitter:image:alt" content="A national lab for language technology. NLP at NAISS.">
 <meta name="theme-color" content="#12233a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a5c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23fff' text-anchor='middle'%3ENLP%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
@@ -50,8 +50,8 @@
 
 <section class="hero wrap">
   <p class="kicker">National Academic Infrastructure for Supercomputing in Sweden</p>
-  <h1>Natural language processing at NAISS</h1>
-  <p class="lede">We are an academic research group at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye. We are working towards a national lab for language technology.</p>
+  <h1>A national lab for language technology</h1>
+  <p class="lede">We are a national lab for language technology at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye.</p>
   <p>The group grew out of NLP research at KTH, where we still teach and supervise student theses.</p>
   <p class="hero-links">
     <a class="btn" href="#stack">What we build</a>
@@ -78,34 +78,85 @@
       <div><dt>4</dt><dd>model families</dd></div>
     </dl>
 
-    <div class="stories">
-      <article class="story">
-        <p class="kicker">Language models</p>
-        <h3 class="fam">Hemma</h3>
-        <p>Open language models trained further for Swedish.</p>
-        <div class="viz" id="viz-hemma"></div>
-        <p class="src"><a href="https://huggingface.co/naiss-se/hemma-gemma-4-12b-v0.5">hemma-gemma-4-12b</a> · <a href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5">hemma-qwen4-35b</a> · <a href="https://huggingface.co/naiss-se/hemma-prelude-9b-v0.4">hemma-prelude-9b</a> · <a href="https://huggingface.co/naiss-se/hemma-inkling-2-mini-v0.5">hemma-inkling-2-mini</a></p>
+    <div class="film" id="film">
+      <a class="film-poster" data-yt="b8cdptY768w" href="https://www.youtube.com/watch?v=b8cdptY768w">
+        <img src="assets/slides/stack-5.webp" width="1440" height="810" alt="Hemma, Saga, Ting and Tillsammans: a ten-minute film on how the four models work">
+        <span class="play"><i aria-hidden="true"></i>How the four models work · 10 min film</span>
+      </a>
+    </div>
+
+    <div class="fams">
+      <article class="famrow" id="hemma">
+        <div class="deck">
+          <div class="slides">
+          <figure class="on"><img src="assets/slides/hook-2.webp" width="1440" height="675" alt="A sentence from an agency letter, and the same message as rewritten by hemma-gemma-4-12b."><figcaption>A sentence from an agency letter, and the same message as rewritten by hemma-gemma-4-12b.</figcaption></figure>
+          <figure><img src="assets/slides/practice-3.webp" width="1440" height="675" alt="Training is practice. Four answers per task, each checked by programs. Answers above the group average become more likely." loading="lazy"><figcaption>Training is practice. Four answers per task, each checked by programs. Answers above the group average become more likely.</figcaption></figure>
+          <figure><img src="assets/slides/practice-5.webp" width="1440" height="675" alt="Swedish grammar test, Qwen4 35B. The usual three-stage recipe took it from 69.3 to 23.2. Practice alone kept it at 70.1." loading="lazy"><figcaption>Swedish grammar test, Qwen4 35B. The usual three-stage recipe took it from 69.3 to 23.2. Practice alone kept it at 70.1.</figcaption></figure>
+          </div>
+          <div class="deck-nav"><button type="button" class="prev" aria-label="Previous slide">←</button><span class="pos">1 / 3</span><button type="button" class="next" aria-label="Next slide">→</button></div>
+        </div>
+        <div class="fam-body">
+          <p class="kicker">Language models</p>
+          <h3 class="fam">Hemma</h3>
+          <p class="one">Open language models trained further for Swedish.</p>
+          <div class="viz" id="viz-hemma"></div>
+          <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5/blob/main/paper/hemma_swedish_post_training.pdf">Paper (PDF)</a> · <a class="at" data-t="161" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=161s">In the film at 2:41</a></p>
+          <p class="src"><a href="https://huggingface.co/naiss-se/hemma-gemma-4-12b-v0.5">hemma-gemma-4-12b</a> · <a href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5">hemma-qwen4-35b</a> · <a href="https://huggingface.co/naiss-se/hemma-prelude-9b-v0.4">hemma-prelude-9b</a> · <a href="https://huggingface.co/naiss-se/hemma-inkling-2-mini-v0.5">hemma-inkling-2-mini</a></p>
+        </div>
       </article>
-      <article class="story">
-        <p class="kicker">Embeddings</p>
-        <h3 class="fam">Saga</h3>
-        <p>Turns Swedish text into vectors for search.</p>
-        <div class="viz" id="viz-saga"></div>
-        <p class="src"><a href="https://huggingface.co/naiss-se/sv-embed-saga-v2">sv-embed-saga-v2</a></p>
+      <article class="famrow" id="saga">
+        <div class="deck">
+          <div class="slides">
+          <figure class="on"><img src="assets/slides/saga-1.webp" width="1440" height="675" alt="Every text becomes 1,024 numbers. Texts that mean the same thing land close together."><figcaption>Every text becomes 1,024 numbers. Texts that mean the same thing land close together.</figcaption></figure>
+          <figure><img src="assets/slides/saga-3.webp" width="1440" height="675" alt="249,676 training examples written by a larger model. Seven checks. 214,150 kept." loading="lazy"><figcaption>249,676 training examples written by a larger model. Seven checks. 214,150 kept.</figcaption></figure>
+          <figure><img src="assets/slides/saga-5.webp" width="1440" height="675" alt="The released weights are 65% old model and 35% new. The blend scores above both." loading="lazy"><figcaption>The released weights are 65% old model and 35% new. The blend scores above both.</figcaption></figure>
+          </div>
+          <div class="deck-nav"><button type="button" class="prev" aria-label="Previous slide">←</button><span class="pos">1 / 3</span><button type="button" class="next" aria-label="Next slide">→</button></div>
+        </div>
+        <div class="fam-body">
+          <p class="kicker">Embeddings</p>
+          <h3 class="fam">Saga</h3>
+          <p class="one">Turns Swedish text into vectors for search.</p>
+          <div class="viz" id="viz-saga"></div>
+          <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/sv-embed-saga-v2/blob/main/paper/paper.pdf">Paper (PDF)</a> · <a class="at" data-t="84" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=84s">In the film at 1:24</a></p>
+          <p class="src"><a href="https://huggingface.co/naiss-se/sv-embed-saga-v2">sv-embed-saga-v2</a></p>
+        </div>
       </article>
-      <article class="story">
-        <p class="kicker">Decision models</p>
-        <h3 class="fam">Ting</h3>
-        <p>Predicts the outcome of Swedish public-agency cases, and says when it is unsure.</p>
-        <div class="viz" id="viz-ting"></div>
-        <p class="src"><a href="https://huggingface.co/naiss-se/ting-cascade-v1">ting-cascade-v1</a> · <a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a></p>
+      <article class="famrow" id="ting">
+        <div class="deck">
+          <div class="slides">
+          <figure class="on"><img src="assets/slides/ting-3.webp" width="1440" height="675" alt="When Ting says 95%, it is right about 95 times in 100. General chat models were 8 to 21 points off."><figcaption>When Ting says 95%, it is right about 95 times in 100. General chat models were 8 to 21 points off.</figcaption></figure>
+          <figure><img src="assets/slides/cascade-4.webp" width="1440" height="675" alt="A 0.4B model answers first. Cases it is unsure of climb to 4B, then 31B. 2.1% go to a person." loading="lazy"><figcaption>A 0.4B model answers first. Cases it is unsure of climb to 4B, then 31B. 2.1% go to a person.</figcaption></figure>
+          <figure><img src="assets/slides/precedent-3.webp" width="1440" height="675" alt="On the hardest board, the 15 most similar past cases vote. 71.6% with no training, first of 21 models." loading="lazy"><figcaption>On the hardest board, the 15 most similar past cases vote. 71.6% with no training, first of 21 models.</figcaption></figure>
+          </div>
+          <div class="deck-nav"><button type="button" class="prev" aria-label="Previous slide">←</button><span class="pos">1 / 3</span><button type="button" class="next" aria-label="Next slide">→</button></div>
+        </div>
+        <div class="fam-body">
+          <p class="kicker">Decision models</p>
+          <h3 class="fam">Ting</h3>
+          <p class="one">Predicts the outcome of Swedish public-agency cases, and says when it is unsure.</p>
+          <div class="viz" id="viz-ting"></div>
+          <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/ting-cascade-v1/blob/main/paper/ting_decision_cascade.pdf">Paper (PDF)</a> · <a class="at" data-t="279" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=279s">In the film at 4:39</a></p>
+          <p class="src"><a href="https://huggingface.co/naiss-se/ting-cascade-v1">ting-cascade-v1</a> · <a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a></p>
+        </div>
       </article>
-      <article class="story">
-        <p class="kicker">Speech recognition</p>
-        <h3 class="fam">Tillsammans</h3>
-        <p>Swedish speech to text.</p>
-        <div class="viz" id="viz-asr"></div>
-        <p class="src"><a href="https://huggingface.co/naiss-se/tillsammans">tillsammans</a></p>
+      <article class="famrow" id="tillsammans">
+        <div class="deck">
+          <div class="slides">
+          <figure class="on"><img src="assets/slides/tillsammans-1.webp" width="1440" height="675" alt="Extra training made a speech model better on the new data and worse everywhere else."><figcaption>Extra training made a speech model better on the new data and worse everywhere else.</figcaption></figure>
+          <figure><img src="assets/slides/tillsammans-5.webp" width="1440" height="675" alt="So two models listen, and Saga checks whether their transcripts mean the same. 90% agree. 10% get a closer look." loading="lazy"><figcaption>So two models listen, and Saga checks whether their transcripts mean the same. 90% agree. 10% get a closer look.</figcaption></figure>
+          <figure><img src="assets/slides/tillsammans-7.webp" width="1440" height="675" alt="4.8% word errors on read Swedish, 2.3% on regional dialects." loading="lazy"><figcaption>4.8% word errors on read Swedish, 2.3% on regional dialects.</figcaption></figure>
+          </div>
+          <div class="deck-nav"><button type="button" class="prev" aria-label="Previous slide">←</button><span class="pos">1 / 3</span><button type="button" class="next" aria-label="Next slide">→</button></div>
+        </div>
+        <div class="fam-body">
+          <p class="kicker">Speech recognition</p>
+          <h3 class="fam">Tillsammans</h3>
+          <p class="one">Swedish speech to text.</p>
+          <div class="viz" id="viz-asr"></div>
+          <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/tillsammans/blob/main/paper/tillsammans_neurips2026.pdf">Paper (PDF)</a> · <a class="at" data-t="408" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=408s">In the film at 6:48</a></p>
+          <p class="src"><a href="https://huggingface.co/naiss-se/tillsammans">tillsammans</a></p>
+        </div>
       </article>
     </div>
 
@@ -118,7 +169,7 @@
       <li><a href="https://huggingface.co/datasets/naiss-se/sverige-medborgar-index">sverige-medborgar-index</a> <span class="meta">search packs for municipalities and agencies</span></li>
       <li><a href="https://huggingface.co/datasets/naiss-se/reward-sh">reward.sh</a> <span class="meta">training environments for cluster engineering</span></li>
     </ul>
-    <p class="note">Scores are the ones reported on each model card. Hemma and Ting are built with Renaissance Labs.</p>
+    <p class="note">Scores are the ones reported on each model card. Slides are from the film; diagrams marked schematic are not drawn from data. Hemma and Ting are built with Renaissance Labs.</p>
   </div>
 </section>
 

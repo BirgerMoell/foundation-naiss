@@ -175,3 +175,47 @@
     ['Tillsammans', 4.815, true], ['KB-Whisper large', 5.166], ['Pianissimo', 6.498], ['Qwen3-ASR 1.7B', 19.467]
   ], 1), 20, { own: true, note: 'Word error rate on Swedish FLEURS, %. Lower is better.' });
 })();
+
+// Slide decks and the film player in the models band.
+(function () {
+  Array.prototype.forEach.call(document.querySelectorAll('.deck'), function (deck) {
+    var figs = deck.querySelectorAll('figure'), pos = deck.querySelector('.pos'), i = 0;
+    function go(n) {
+      figs[i].classList.remove('on');
+      i = (n + figs.length) % figs.length;
+      figs[i].classList.add('on');
+      pos.textContent = (i + 1) + ' / ' + figs.length;
+    }
+    deck.querySelector('.prev').addEventListener('click', function () { go(i - 1); });
+    deck.querySelector('.next').addEventListener('click', function () { go(i + 1); });
+    Array.prototype.forEach.call(figs, function (f) {
+      f.querySelector('img').addEventListener('click', function () { go(i + 1); });
+    });
+  });
+
+  // hidden slides are lazy; fetch them once the page itself has loaded so paging is instant
+  window.addEventListener('load', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('.slides img[loading]'), function (im) { im.loading = 'eager'; });
+  });
+
+  var film = document.getElementById('film');
+  if (!film) return;
+  var id = film.querySelector('[data-yt]').getAttribute('data-yt');
+  function play(t) {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&start=' + (t || 0);
+    f.title = 'Hemma, Saga, Ting, Tillsammans: open Swedish AI from NAISS, explained';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    film.textContent = '';
+    film.appendChild(f);
+  }
+  film.querySelector('.film-poster').addEventListener('click', function (e) { e.preventDefault(); play(0); });
+  Array.prototype.forEach.call(document.querySelectorAll('a.at[data-t]'), function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      play(+a.getAttribute('data-t'));
+      film.scrollIntoView({ block: 'center' });
+    });
+  });
+})();

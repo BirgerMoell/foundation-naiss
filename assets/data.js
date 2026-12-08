@@ -2,6 +2,38 @@
 window.DATA={
  "pubs": [
   {
+   "t": "Hemma: Direct verifiable reinforcement learning and sovereign post-training for Swedish language models",
+   "a": "B Moëll, The NAISS Model Training Team",
+   "v": "NAISS technical report",
+   "y": 2026,
+   "u": "https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5/blob/main/paper/hemma_swedish_post_training.pdf",
+   "k": "llm"
+  },
+  {
+   "t": "sv-embed-saga-v2: State-of-the-art compact Swedish text embeddings via quality-controlled synthetic data, prompt-dropout Matryoshka training, and weight-space merging",
+   "a": "B Moëll, N Hertzberg",
+   "v": "NAISS technical report",
+   "y": 2026,
+   "u": "https://huggingface.co/naiss-se/sv-embed-saga-v2/blob/main/paper/paper.pdf",
+   "k": "llm"
+  },
+  {
+   "t": "Ting: Calibrated Swedish administrative decision models, conformal cascades, and precedent-augmented retrieval",
+   "a": "B Moëll",
+   "v": "NAISS technical report",
+   "y": 2026,
+   "u": "https://huggingface.co/naiss-se/ting-cascade-v1/blob/main/paper/ting_decision_cascade.pdf",
+   "k": "llm"
+  },
+  {
+   "t": "Tillsammans: Gated multi-model cascades and zero-forgetting decoding for state-of-the-art Swedish speech recognition",
+   "a": "B Moëll",
+   "v": "NAISS technical report",
+   "y": 2026,
+   "u": "https://huggingface.co/naiss-se/tillsammans/blob/main/paper/tillsammans_neurips2026.pdf",
+   "k": "llm"
+  },
+  {
    "t": "Large language models and mathematical reasoning failures",
    "a": "J Boye, B Moëll",
    "v": "arXiv:2502.11574",
