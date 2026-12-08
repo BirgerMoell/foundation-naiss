@@ -2,7 +2,7 @@
 
 Website for the natural language processing group at NAISS, the National Academic Infrastructure for Supercomputing in Sweden, led by Johan Boye and Birger Moëll.
 
-Live site: https://birgermoell.github.io/nlp-kth/
+Live site: https://birgermoell.github.io/nlp-naiss/
 
 Plain static HTML, CSS and JavaScript, no build step. Publications and theses live in `assets/data.js`; people and text are in `index.html`.
 
