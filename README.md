@@ -1,6 +1,6 @@
 # NLP at KTH
 
-Website for the natural language processing group at KTH Royal Institute of Technology, Stockholm, led by Johan Boye.
+Website for the natural language processing group at KTH Royal Institute of Technology, Stockholm, led by Johan Boye and Birger Moëll.
 
 Live site: https://birgermoell.github.io/nlp-kth/
 

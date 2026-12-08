@@ -2,13 +2,6 @@
 window.DATA={
  "pubs": [
   {
-   "t": "What is good? Extracting and testing implicit theories of literary quality from LLM reasoning traces",
-   "a": "B Moëll",
-   "v": "arXiv:2607.20425",
-   "y": 2026,
-   "u": "https://arxiv.org/abs/2607.20425"
-  },
-  {
    "t": "Large language models and mathematical reasoning failures",
    "a": "J Boye, B Moëll",
    "v": "arXiv:2502.11574",
@@ -843,6 +836,13 @@ window.DATA={
    "t": "Prompt engineering and its usability to improve modern psychology chatbots",
    "y": 2023,
    "u": "https://kth.diva-portal.org/smash/get/diva2:1789084/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "August Erséus and Ted Strömfelt",
+   "t": "NLP based automated screening tools for Alzheimer’s disease",
+   "y": 2022,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1699777/FULLTEXT01.pdf",
    "s": "Birger Moëll"
   }
  ],
