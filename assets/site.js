@@ -85,16 +85,18 @@
 
   D.pubs.sort(function (a, b) { return b.y - a.y; });
   document.getElementById('n-pubs').textContent = D.pubs.length;
-  document.getElementById('n-msc').textContent = D.msc.length;
+  document.getElementById('n-msc').textContent = D.msc.length + D.bsc.length;
   document.getElementById('n-phd').textContent = D.phd.length;
   renderPubs();
 
-  document.getElementById('msc').appendChild(byYear(D.msc, function (t) {
+  function thesis(t) {
     var li = el('li');
     li.appendChild(title(t.t, t.u));
-    li.appendChild(el('span', 'pa', t.n));
+    li.appendChild(el('span', 'pa', t.n + (t.s ? ' · supervised by ' + t.s : '')));
     return li;
-  }));
+  }
+  document.getElementById('msc').appendChild(byYear(D.msc, thesis));
+  document.getElementById('bsc').appendChild(byYear(D.bsc, thesis));
 
   var phd = document.getElementById('phd');
   D.phd.forEach(function (t) {

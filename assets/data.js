@@ -2,18 +2,81 @@
 window.DATA={
  "pubs": [
   {
+   "t": "What is good? Extracting and testing implicit theories of literary quality from LLM reasoning traces",
+   "a": "B Moëll",
+   "v": "arXiv:2607.20425",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.20425"
+  },
+  {
    "t": "Large language models and mathematical reasoning failures",
-   "a": "J Boye, B Moell",
+   "a": "J Boye, B Moëll",
    "v": "arXiv:2502.11574",
    "y": 2025,
    "u": "https://arxiv.org/abs/2502.11574"
   },
   {
    "t": "Language complexity measurement as a noisy zero-shot proxy for evaluating LLM performance",
-   "a": "B Moell, J Boye",
+   "a": "B Moëll, J Boye",
    "v": "arXiv:2502.11578",
    "y": 2025,
    "u": "https://arxiv.org/abs/2502.11578"
+  },
+  {
+   "t": "Harm reduction strategies for thoughtful use of large language models in the medical domain: perspectives for patients and clinicians",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "Journal of Medical Internet Research 27, e75849",
+   "y": 2025,
+   "u": "https://doi.org/10.2196/75849"
+  },
+  {
+   "t": "Swedish Medical LLM Benchmark: development and evaluation of a framework for assessing large language models in the Swedish medical domain",
+   "a": "B Moëll, F Farestam, J Beskow",
+   "v": "Frontiers in Artificial Intelligence 8, 1557920",
+   "y": 2025,
+   "u": "https://doi.org/10.3389/frai.2025.1557920"
+  },
+  {
+   "t": "Journaling with large language models: a novel UX paradigm for AI-driven personal health management",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "Frontiers in Artificial Intelligence 8, 1567580",
+   "y": 2025,
+   "u": "https://doi.org/10.3389/frai.2025.1567580"
+  },
+  {
+   "t": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1",
+   "a": "B Moëll, F Sand Aronsson, S Akbar",
+   "v": "Frontiers in Artificial Intelligence 8, 1616145",
+   "y": 2025,
+   "u": "https://doi.org/10.3389/frai.2025.1616145"
+  },
+  {
+   "t": "High-accuracy prediction of mental health scores from English BERT embeddings trained on LLM-generated synthetic self-reports: a synthetic-only method development study",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "Frontiers in Digital Health 7, 1694464",
+   "y": 2025,
+   "u": "https://doi.org/10.3389/fdgth.2025.1694464"
+  },
+  {
+   "t": "The role of large language models in clinical psychology: current applications, efficacy, challenges, and future directions",
+   "a": "B Moëll",
+   "v": "OSF Preprints",
+   "y": 2025,
+   "u": ""
+  },
+  {
+   "t": "Explainable AI for cognitive assessment: a reasoning LLM framework for dementia classification using Cookie Theft test transcripts",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "SSRN 5200168",
+   "y": 2025,
+   "u": "https://doi.org/10.2139/ssrn.5200168"
+  },
+  {
+   "t": "Evaluation of artificial intelligence in the medical domain: speech, language and applications",
+   "a": "B Moëll",
+   "v": "PhD thesis, KTH Royal Institute of Technology",
+   "y": 2025,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:2007130/FULLTEXT04.pdf"
   },
   {
    "t": "Generation and evaluation of multiple-choice reading comprehension questions for Swedish",
@@ -35,6 +98,20 @@ window.DATA={
    "v": "Natural Language Engineering 30 (2), 217-255",
    "y": 2024,
    "u": ""
+  },
+  {
+   "t": "Evaluating large language models with human feedback: establishing a Swedish benchmark",
+   "a": "B Moëll",
+   "v": "arXiv:2405.14006",
+   "y": 2024,
+   "u": "https://arxiv.org/abs/2405.14006"
+  },
+  {
+   "t": "Comparing the efficacy of GPT-4 and Chat-GPT in mental health care: a blind assessment of large language models for psychological support",
+   "a": "B Moëll",
+   "v": "arXiv:2405.09300",
+   "y": 2024,
+   "u": "https://arxiv.org/abs/2405.09300"
   },
   {
    "t": "EMBRACE: evaluation and modifications for boosting RACE",
@@ -478,7 +555,8 @@ window.DATA={
    "n": "Rakin Syed Ali",
    "t": "Mechanistic Interpretability of a simple Transformer",
    "y": 2025,
-   "u": "https://kth.diva-portal.org/smash/get/diva2:2046593/FULLTEXT01.pdf"
+   "u": "https://kth.diva-portal.org/smash/get/diva2:2046593/FULLTEXT01.pdf",
+   "s": "Johan Boye and Birger Moëll"
   },
   {
    "n": "Prashant Yadava",
@@ -625,6 +703,27 @@ window.DATA={
    "u": "https://www.diva-portal.org/smash/get/diva2:1751205/FULLTEXT01.pdf"
   },
   {
+   "n": "Corentin Royer",
+   "t": "A lightweight deep learning architecture for text embedding: comparison between the usage of Transformers and Mixers for textual embedding",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1799726/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Vittorio Pellegrini",
+   "t": "Self-supervised fine-tuning of sentence embedding models using a Smooth Inverse Frequency model",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1813068/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Maryam Kheirkhahzadeh",
+   "t": "Speech classification using acoustic embedding and large language models applied on Alzheimer’s disease prediction task",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1783637/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
    "n": "Jacob Båth",
    "t": "Cluster-assisted grading",
    "y": 2022,
@@ -659,6 +758,13 @@ window.DATA={
    "t": "Coreference Resolution for Swedish",
    "y": 2022,
    "u": "https://www.diva-portal.org/smash/get/diva2:1646064/FULLTEXT01.pdf"
+  },
+  {
+   "n": "Viktor Enzell",
+   "t": "Domain adaptation with n-gram language models for Swedish automatic speech recognition",
+   "y": 2022,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1701482/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
   },
   {
    "n": "Jonatan Cervall",
@@ -701,6 +807,43 @@ window.DATA={
    "t": "A Method for the Assisted Translation of QA Datasets Using Multilingual Sentence Embeddings",
    "y": 2020,
    "u": "https://www.diva-portal.org/smash/get/diva2:1470283/FULLTEXT01.pdf"
+  }
+ ],
+ "bsc": [
+  {
+   "n": "Angela Chen and Fredrik Berkhahn Lindholm",
+   "t": "Optimizing language models for accessibility: a comparative study of model merging and Direct Preference Optimization",
+   "y": 2024,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1884566/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Alva Allard and Tara Josefsson",
+   "t": "Development of an interface for multi-dimensional clinical language analysis of dementia and assessment of its market viability",
+   "y": 2024,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1884570/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Samuel Höglund and Josef Khedri",
+   "t": "Comparison between RLHF and RLAIF in fine-tuning a large language model",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1782683/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Desirée Bill and Theodor Eriksson",
+   "t": "Fine-tuning a LLM using Reinforcement Learning from Human Feedback for a therapy chatbot application",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1782678/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
+  },
+  {
+   "n": "Isak Nordgren and Gustaf E. Svensson",
+   "t": "Prompt engineering and its usability to improve modern psychology chatbots",
+   "y": 2023,
+   "u": "https://kth.diva-portal.org/smash/get/diva2:1789084/FULLTEXT01.pdf",
+   "s": "Birger Moëll"
   }
  ],
  "phd": [
