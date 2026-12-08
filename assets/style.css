@@ -225,3 +225,8 @@ mark.r2 { background: color-mix(in srgb, var(--s2) 28%, transparent); }
   .story { padding: 18px 16px; }
   .tiles { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* national lab */
+.prose { max-width: 720px; margin-bottom: 24px; }
+.cards.three { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 780px) { .cards.three { grid-template-columns: 1fr; } }
