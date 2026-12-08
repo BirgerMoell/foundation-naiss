@@ -1,6 +1,6 @@
 # NLP at NAISS
 
-Website for the natural language processing group at NAISS, the National Academic Infrastructure for Supercomputing in Sweden, led by Johan Boye and Birger Moëll.
+Website for the natural language processing group at NAISS, the National Academic Infrastructure for Supercomputing in Sweden, led by Birger Moëll and Johan Boye.
 
 Live site: https://birgermoell.github.io/nlp-naiss/
 
