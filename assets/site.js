@@ -107,4 +107,38 @@
     li.appendChild(m);
     phd.appendChild(li);
   });
+
+  var mapInfo = document.getElementById('map-info');
+  var stops = document.querySelectorAll('.se-stop');
+  if (mapInfo && stops.length) {
+    var defaultHtml = mapInfo.innerHTML;
+    var pinnedStop = null;
+    function showStop(s) {
+      if (!s) {
+        mapInfo.innerHTML = defaultHtml;
+        return;
+      }
+      mapInfo.textContent = '';
+      var b = el('strong', null, s.getAttribute('data-node') + ': ');
+      mapInfo.appendChild(b);
+      mapInfo.appendChild(document.createTextNode(s.getAttribute('data-desc')));
+    }
+    Array.prototype.forEach.call(stops, function (s) {
+      s.addEventListener('mouseenter', function () { showStop(s); });
+      s.addEventListener('focus', function () { showStop(s); });
+      s.addEventListener('mouseleave', function () { showStop(pinnedStop); });
+      s.addEventListener('blur', function () { showStop(pinnedStop); });
+      s.addEventListener('click', function () {
+        if (pinnedStop) pinnedStop.classList.remove('is-active');
+        if (pinnedStop === s) {
+          pinnedStop = null;
+          showStop(null);
+        } else {
+          pinnedStop = s;
+          s.classList.add('is-active');
+          showStop(s);
+        }
+      });
+    });
+  }
 })();

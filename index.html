@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NLP at NAISS · A national lab for language technology</title>
-<meta name="description" content="A national lab for language technology at NAISS, the National Academic Infrastructure for Supercomputing in Sweden: open Swedish language models, embeddings, decision models and speech recognition.">
-<link rel="canonical" href="https://birgermoell.github.io/nlp-naiss/">
+<title>Foundation Models at NAISS · Open foundation models, rooted in language</title>
+<meta name="description" content="Foundation Models at NAISS: open Swedish and Nordic language models, compact embeddings, verifiable reinforcement learning, calibrated decision cascades, speech, music and multimodal research.">
+<link rel="canonical" href="https://birgermoell.github.io/foundation-naiss/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="NLP at NAISS">
-<meta property="og:url" content="https://birgermoell.github.io/nlp-naiss/">
-<meta property="og:title" content="A national lab for language technology">
-<meta property="og:description" content="Open Swedish language models, embeddings, decision models and speech recognition, with the papers behind them. A national lab for language technology at NAISS.">
-<meta property="og:image" content="https://birgermoell.github.io/nlp-naiss/assets/og.png">
+<meta property="og:site_name" content="Foundation Models at NAISS">
+<meta property="og:url" content="https://birgermoell.github.io/foundation-naiss/">
+<meta property="og:title" content="Open foundation models, rooted in language.">
+<meta property="og:description" content="Open Swedish language models, embeddings, verifiable RL environments, calibrated decision cascades and speech recognition, built on Swedish national supercomputing at NAISS.">
+<meta property="og:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A national lab for language technology. NLP at NAISS.">
+<meta property="og:image:alt" content="Open foundation models, rooted in language. Foundation Models at NAISS.">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="A national lab for language technology">
-<meta name="twitter:description" content="Open Swedish language models, embeddings, decision models and speech recognition, with the papers behind them. A national lab for language technology at NAISS.">
-<meta name="twitter:image" content="https://birgermoell.github.io/nlp-naiss/assets/og.png">
-<meta name="twitter:image:alt" content="A national lab for language technology. NLP at NAISS.">
+<meta name="twitter:title" content="Open foundation models, rooted in language.">
+<meta name="twitter:description" content="Open Swedish language models, embeddings, verifiable RL environments, calibrated decision cascades and speech recognition, built on Swedish national supercomputing at NAISS.">
+<meta name="twitter:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png">
+<meta name="twitter:image:alt" content="Open foundation models, rooted in language. Foundation Models at NAISS.">
 <meta name="theme-color" content="#12233a">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a5c'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='13' fill='%23fff' text-anchor='middle'%3ENLP%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a5c'/%3E%3Ctext x='16' y='21.5' font-family='Georgia,serif' font-weight='bold' font-size='14' fill='%23fff' text-anchor='middle'%3EFM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -31,51 +31,1187 @@
 
 <header class="top">
   <div class="wrap top-in">
-    <a class="brand" href="#">NLP <span>at NAISS</span></a>
+    <a class="brand" href="#">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <rect width="28" height="28" rx="6" fill="#163557"/>
+        <path d="M8.5 9.5L19.5 9.5M8.5 9.5L8.5 18.5M8.5 9.5L19.5 18.5M19.5 9.5L19.5 18.5" stroke="#68a8ef" stroke-width="1.4" stroke-opacity="0.65"/>
+        <circle cx="8.5" cy="9.5" r="2.4" fill="#ffffff"/>
+        <circle cx="19.5" cy="9.5" r="2.1" fill="#8bc2fb"/>
+        <circle cx="8.5" cy="18.5" r="2.1" fill="#8bc2fb"/>
+        <circle cx="19.5" cy="18.5" r="2.4" fill="#ffffff"/>
+      </svg>
+      <span><strong>Foundation Models</strong> <span>at NAISS</span></span>
+    </a>
     <nav aria-label="Sections">
+      <a href="#about">About</a>
       <a href="#stack">Models</a>
       <a href="#research">Research</a>
       <a href="#highlights">Highlights</a>
-      <a href="#projects">Projects</a>
       <a href="#papers">Papers</a>
       <a href="#people">People</a>
       <a href="#theses">Theses</a>
-      <a href="#teaching">Courses</a>
-      <a href="#contact">Contact</a>
+      <a href="https://huggingface.co/naiss-se" title="naiss-se on Hugging Face">HF ↗</a>
+      <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-<section class="hero wrap">
-  <p class="kicker">National Academic Infrastructure for Supercomputing in Sweden</p>
-  <h1>A national lab for language technology</h1>
-  <p class="lede">We are a national lab for language technology at <a href="https://www.naiss.se/">NAISS</a>, the National Academic Infrastructure for Supercomputing in Sweden.</p>
-  <p class="hero-links">
-    <a class="btn" href="#stack">What we build</a>
-    <a class="btn ghost" href="#research">Our research</a>
-    <a class="btn ghost" href="#papers">Papers</a>
-    <a class="btn ghost" href="#theses">Thesis projects</a>
-  </p>
-</section>
+<div class="hero-shell">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker">National Academic Infrastructure for Supercomputing in Sweden</p>
+      <h1>Open foundation models, <em>rooted in language.</em></h1>
+      <p class="hero-mission">Foundation models have become critical scientific and public infrastructure, yet smaller languages like Swedish risk being underserved by closed, English-first systems. At <a href="https://www.naiss.se/">NAISS</a>, we train, evaluate and release open models built for Swedish reality: language models trained through verifiable practice, compact embeddings, decision systems that know when they are uncertain, and research across speech, music and multimodal AI.</p>
+      <div class="hero-links">
+        <a class="btn" href="#stack">Explore models →</a>
+        <a class="btn ghost" href="https://huggingface.co/naiss-se">Hugging Face ↗</a>
+        <a class="btn subtle" href="#papers">Browse papers</a>
+      </div>
+      <div class="hero-kpis" aria-label="The lab in numbers">
+        <div><b>15</b><span>open models</span></div>
+        <div><b>7</b><span>datasets &amp; RL suites</span></div>
+        <div><b>100%</b><span>open weights &amp; reports</span></div>
+        <div><b id="n-pubs">96</b><span>research papers</span></div>
+      </div>
+    </div>
+    <div class="hero-map">
+      <svg class="se-map" viewBox="0 0 440 618" role="img" aria-label="Map of Sweden showing NAISS supercomputing hubs including Berzelius in Linköping and research in Stockholm">
+  <g class="se-dots">
+    <circle cx="270" cy="45" r="1.95"/>
+    <circle cx="279" cy="45" r="1.95"/>
+    <circle cx="252" cy="54" r="1.95"/>
+    <circle cx="261" cy="54" r="1.95"/>
+    <circle cx="270" cy="54" r="1.95"/>
+    <circle cx="279" cy="54" r="1.95"/>
+    <circle cx="288" cy="54" r="1.95"/>
+    <circle cx="225" cy="63" r="1.95"/>
+    <circle cx="234" cy="63" r="1.95"/>
+    <circle cx="243" cy="63" r="1.95"/>
+    <circle cx="252" cy="63" r="1.95"/>
+    <circle cx="261" cy="63" r="1.95"/>
+    <circle cx="270" cy="63" r="1.95"/>
+    <circle cx="279" cy="63" r="1.95"/>
+    <circle cx="288" cy="63" r="1.95"/>
+    <circle cx="297" cy="63" r="1.95"/>
+    <circle cx="306" cy="63" r="1.95"/>
+    <circle cx="216" cy="72" r="1.95"/>
+    <circle cx="225" cy="72" r="1.95"/>
+    <circle cx="234" cy="72" r="1.95"/>
+    <circle cx="243" cy="72" r="1.95"/>
+    <circle cx="252" cy="72" r="1.95"/>
+    <circle cx="261" cy="72" r="1.95"/>
+    <circle cx="270" cy="72" r="1.95"/>
+    <circle cx="279" cy="72" r="1.95"/>
+    <circle cx="288" cy="72" r="1.95"/>
+    <circle cx="297" cy="72" r="1.95"/>
+    <circle cx="306" cy="72" r="1.95"/>
+    <circle cx="315" cy="72" r="1.95"/>
+    <circle cx="324" cy="72" r="1.95"/>
+    <circle cx="207" cy="81" r="1.95"/>
+    <circle cx="216" cy="81" r="1.95"/>
+    <circle cx="225" cy="81" r="1.95"/>
+    <circle cx="234" cy="81" r="1.95"/>
+    <circle cx="243" cy="81" r="1.95"/>
+    <circle cx="252" cy="81" r="1.95"/>
+    <circle cx="261" cy="81" r="1.95"/>
+    <circle cx="270" cy="81" r="1.95"/>
+    <circle cx="279" cy="81" r="1.95"/>
+    <circle cx="288" cy="81" r="1.95"/>
+    <circle cx="297" cy="81" r="1.95"/>
+    <circle cx="306" cy="81" r="1.95"/>
+    <circle cx="315" cy="81" r="1.95"/>
+    <circle cx="324" cy="81" r="1.95"/>
+    <circle cx="333" cy="81" r="1.95"/>
+    <circle cx="198" cy="90" r="1.95"/>
+    <circle cx="207" cy="90" r="1.95"/>
+    <circle cx="216" cy="90" r="1.95"/>
+    <circle cx="225" cy="90" r="1.95"/>
+    <circle cx="234" cy="90" r="1.95"/>
+    <circle cx="243" cy="90" r="1.95"/>
+    <circle cx="252" cy="90" r="1.95"/>
+    <circle cx="261" cy="90" r="1.95"/>
+    <circle cx="270" cy="90" r="1.95"/>
+    <circle cx="279" cy="90" r="1.95"/>
+    <circle cx="288" cy="90" r="1.95"/>
+    <circle cx="297" cy="90" r="1.95"/>
+    <circle cx="306" cy="90" r="1.95"/>
+    <circle cx="315" cy="90" r="1.95"/>
+    <circle cx="324" cy="90" r="1.95"/>
+    <circle cx="333" cy="90" r="1.95"/>
+    <circle cx="342" cy="90" r="1.95"/>
+    <circle cx="189" cy="99" r="1.95"/>
+    <circle cx="198" cy="99" r="1.95"/>
+    <circle cx="207" cy="99" r="1.95"/>
+    <circle cx="216" cy="99" r="1.95"/>
+    <circle cx="225" cy="99" r="1.95"/>
+    <circle cx="234" cy="99" r="1.95"/>
+    <circle cx="243" cy="99" r="1.95"/>
+    <circle cx="252" cy="99" r="1.95"/>
+    <circle cx="261" cy="99" r="1.95"/>
+    <circle cx="270" cy="99" r="1.95"/>
+    <circle cx="279" cy="99" r="1.95"/>
+    <circle cx="288" cy="99" r="1.95"/>
+    <circle cx="297" cy="99" r="1.95"/>
+    <circle cx="306" cy="99" r="1.95"/>
+    <circle cx="315" cy="99" r="1.95"/>
+    <circle cx="324" cy="99" r="1.95"/>
+    <circle cx="333" cy="99" r="1.95"/>
+    <circle cx="342" cy="99" r="1.95"/>
+    <circle cx="180" cy="108" r="1.95"/>
+    <circle cx="189" cy="108" r="1.95"/>
+    <circle cx="198" cy="108" r="1.95"/>
+    <circle cx="207" cy="108" r="1.95"/>
+    <circle cx="216" cy="108" r="1.95"/>
+    <circle cx="225" cy="108" r="1.95"/>
+    <circle cx="234" cy="108" r="1.95"/>
+    <circle cx="243" cy="108" r="1.95"/>
+    <circle cx="252" cy="108" r="1.95"/>
+    <circle cx="261" cy="108" r="1.95"/>
+    <circle cx="270" cy="108" r="1.95"/>
+    <circle cx="279" cy="108" r="1.95"/>
+    <circle cx="288" cy="108" r="1.95"/>
+    <circle cx="297" cy="108" r="1.95"/>
+    <circle cx="306" cy="108" r="1.95"/>
+    <circle cx="315" cy="108" r="1.95"/>
+    <circle cx="324" cy="108" r="1.95"/>
+    <circle cx="333" cy="108" r="1.95"/>
+    <circle cx="342" cy="108" r="1.95"/>
+    <circle cx="351" cy="108" r="1.95"/>
+    <circle cx="171" cy="117" r="1.95"/>
+    <circle cx="180" cy="117" r="1.95"/>
+    <circle cx="189" cy="117" r="1.95"/>
+    <circle cx="198" cy="117" r="1.95"/>
+    <circle cx="207" cy="117" r="1.95"/>
+    <circle cx="216" cy="117" r="1.95"/>
+    <circle cx="225" cy="117" r="1.95"/>
+    <circle cx="234" cy="117" r="1.95"/>
+    <circle cx="243" cy="117" r="1.95"/>
+    <circle cx="252" cy="117" r="1.95"/>
+    <circle cx="261" cy="117" r="1.95"/>
+    <circle cx="270" cy="117" r="1.95"/>
+    <circle cx="279" cy="117" r="1.95"/>
+    <circle cx="288" cy="117" r="1.95"/>
+    <circle cx="297" cy="117" r="1.95"/>
+    <circle cx="306" cy="117" r="1.95"/>
+    <circle cx="315" cy="117" r="1.95"/>
+    <circle cx="324" cy="117" r="1.95"/>
+    <circle cx="333" cy="117" r="1.95"/>
+    <circle cx="342" cy="117" r="1.95"/>
+    <circle cx="351" cy="117" r="1.95"/>
+    <circle cx="171" cy="126" r="1.95"/>
+    <circle cx="180" cy="126" r="1.95"/>
+    <circle cx="189" cy="126" r="1.95"/>
+    <circle cx="198" cy="126" r="1.95"/>
+    <circle cx="207" cy="126" r="1.95"/>
+    <circle cx="216" cy="126" r="1.95"/>
+    <circle cx="225" cy="126" r="1.95"/>
+    <circle cx="234" cy="126" r="1.95"/>
+    <circle cx="243" cy="126" r="1.95"/>
+    <circle cx="252" cy="126" r="1.95"/>
+    <circle cx="261" cy="126" r="1.95"/>
+    <circle cx="270" cy="126" r="1.95"/>
+    <circle cx="279" cy="126" r="1.95"/>
+    <circle cx="288" cy="126" r="1.95"/>
+    <circle cx="297" cy="126" r="1.95"/>
+    <circle cx="306" cy="126" r="1.95"/>
+    <circle cx="315" cy="126" r="1.95"/>
+    <circle cx="324" cy="126" r="1.95"/>
+    <circle cx="333" cy="126" r="1.95"/>
+    <circle cx="342" cy="126" r="1.95"/>
+    <circle cx="351" cy="126" r="1.95"/>
+    <circle cx="162" cy="135" r="1.95"/>
+    <circle cx="171" cy="135" r="1.95"/>
+    <circle cx="180" cy="135" r="1.95"/>
+    <circle cx="189" cy="135" r="1.95"/>
+    <circle cx="198" cy="135" r="1.95"/>
+    <circle cx="207" cy="135" r="1.95"/>
+    <circle cx="216" cy="135" r="1.95"/>
+    <circle cx="225" cy="135" r="1.95"/>
+    <circle cx="234" cy="135" r="1.95"/>
+    <circle cx="243" cy="135" r="1.95"/>
+    <circle cx="252" cy="135" r="1.95"/>
+    <circle cx="261" cy="135" r="1.95"/>
+    <circle cx="270" cy="135" r="1.95"/>
+    <circle cx="279" cy="135" r="1.95"/>
+    <circle cx="288" cy="135" r="1.95"/>
+    <circle cx="297" cy="135" r="1.95"/>
+    <circle cx="306" cy="135" r="1.95"/>
+    <circle cx="315" cy="135" r="1.95"/>
+    <circle cx="324" cy="135" r="1.95"/>
+    <circle cx="333" cy="135" r="1.95"/>
+    <circle cx="342" cy="135" r="1.95"/>
+    <circle cx="351" cy="135" r="1.95"/>
+    <circle cx="153" cy="144" r="1.95"/>
+    <circle cx="162" cy="144" r="1.95"/>
+    <circle cx="171" cy="144" r="1.95"/>
+    <circle cx="180" cy="144" r="1.95"/>
+    <circle cx="189" cy="144" r="1.95"/>
+    <circle cx="198" cy="144" r="1.95"/>
+    <circle cx="207" cy="144" r="1.95"/>
+    <circle cx="216" cy="144" r="1.95"/>
+    <circle cx="225" cy="144" r="1.95"/>
+    <circle cx="234" cy="144" r="1.95"/>
+    <circle cx="243" cy="144" r="1.95"/>
+    <circle cx="252" cy="144" r="1.95"/>
+    <circle cx="261" cy="144" r="1.95"/>
+    <circle cx="270" cy="144" r="1.95"/>
+    <circle cx="279" cy="144" r="1.95"/>
+    <circle cx="288" cy="144" r="1.95"/>
+    <circle cx="297" cy="144" r="1.95"/>
+    <circle cx="306" cy="144" r="1.95"/>
+    <circle cx="315" cy="144" r="1.95"/>
+    <circle cx="324" cy="144" r="1.95"/>
+    <circle cx="333" cy="144" r="1.95"/>
+    <circle cx="342" cy="144" r="1.95"/>
+    <circle cx="351" cy="144" r="1.95"/>
+    <circle cx="144" cy="153" r="1.95"/>
+    <circle cx="153" cy="153" r="1.95"/>
+    <circle cx="162" cy="153" r="1.95"/>
+    <circle cx="171" cy="153" r="1.95"/>
+    <circle cx="180" cy="153" r="1.95"/>
+    <circle cx="189" cy="153" r="1.95"/>
+    <circle cx="198" cy="153" r="1.95"/>
+    <circle cx="207" cy="153" r="1.95"/>
+    <circle cx="216" cy="153" r="1.95"/>
+    <circle cx="225" cy="153" r="1.95"/>
+    <circle cx="234" cy="153" r="1.95"/>
+    <circle cx="243" cy="153" r="1.95"/>
+    <circle cx="252" cy="153" r="1.95"/>
+    <circle cx="261" cy="153" r="1.95"/>
+    <circle cx="270" cy="153" r="1.95"/>
+    <circle cx="279" cy="153" r="1.95"/>
+    <circle cx="288" cy="153" r="1.95"/>
+    <circle cx="297" cy="153" r="1.95"/>
+    <circle cx="306" cy="153" r="1.95"/>
+    <circle cx="315" cy="153" r="1.95"/>
+    <circle cx="324" cy="153" r="1.95"/>
+    <circle cx="333" cy="153" r="1.95"/>
+    <circle cx="342" cy="153" r="1.95"/>
+    <circle cx="351" cy="153" r="1.95"/>
+    <circle cx="360" cy="153" r="1.95"/>
+    <circle cx="135" cy="162" r="1.95"/>
+    <circle cx="144" cy="162" r="1.95"/>
+    <circle cx="153" cy="162" r="1.95"/>
+    <circle cx="162" cy="162" r="1.95"/>
+    <circle cx="171" cy="162" r="1.95"/>
+    <circle cx="180" cy="162" r="1.95"/>
+    <circle cx="189" cy="162" r="1.95"/>
+    <circle cx="198" cy="162" r="1.95"/>
+    <circle cx="207" cy="162" r="1.95"/>
+    <circle cx="216" cy="162" r="1.95"/>
+    <circle cx="225" cy="162" r="1.95"/>
+    <circle cx="234" cy="162" r="1.95"/>
+    <circle cx="243" cy="162" r="1.95"/>
+    <circle cx="252" cy="162" r="1.95"/>
+    <circle cx="261" cy="162" r="1.95"/>
+    <circle cx="270" cy="162" r="1.95"/>
+    <circle cx="279" cy="162" r="1.95"/>
+    <circle cx="288" cy="162" r="1.95"/>
+    <circle cx="297" cy="162" r="1.95"/>
+    <circle cx="306" cy="162" r="1.95"/>
+    <circle cx="315" cy="162" r="1.95"/>
+    <circle cx="324" cy="162" r="1.95"/>
+    <circle cx="333" cy="162" r="1.95"/>
+    <circle cx="342" cy="162" r="1.95"/>
+    <circle cx="351" cy="162" r="1.95"/>
+    <circle cx="360" cy="162" r="1.95"/>
+    <circle cx="135" cy="171" r="1.95"/>
+    <circle cx="144" cy="171" r="1.95"/>
+    <circle cx="153" cy="171" r="1.95"/>
+    <circle cx="162" cy="171" r="1.95"/>
+    <circle cx="171" cy="171" r="1.95"/>
+    <circle cx="180" cy="171" r="1.95"/>
+    <circle cx="189" cy="171" r="1.95"/>
+    <circle cx="198" cy="171" r="1.95"/>
+    <circle cx="207" cy="171" r="1.95"/>
+    <circle cx="216" cy="171" r="1.95"/>
+    <circle cx="225" cy="171" r="1.95"/>
+    <circle cx="234" cy="171" r="1.95"/>
+    <circle cx="243" cy="171" r="1.95"/>
+    <circle cx="252" cy="171" r="1.95"/>
+    <circle cx="261" cy="171" r="1.95"/>
+    <circle cx="270" cy="171" r="1.95"/>
+    <circle cx="279" cy="171" r="1.95"/>
+    <circle cx="288" cy="171" r="1.95"/>
+    <circle cx="297" cy="171" r="1.95"/>
+    <circle cx="306" cy="171" r="1.95"/>
+    <circle cx="315" cy="171" r="1.95"/>
+    <circle cx="324" cy="171" r="1.95"/>
+    <circle cx="333" cy="171" r="1.95"/>
+    <circle cx="126" cy="180" r="1.95"/>
+    <circle cx="135" cy="180" r="1.95"/>
+    <circle cx="144" cy="180" r="1.95"/>
+    <circle cx="153" cy="180" r="1.95"/>
+    <circle cx="162" cy="180" r="1.95"/>
+    <circle cx="171" cy="180" r="1.95"/>
+    <circle cx="180" cy="180" r="1.95"/>
+    <circle cx="189" cy="180" r="1.95"/>
+    <circle cx="198" cy="180" r="1.95"/>
+    <circle cx="207" cy="180" r="1.95"/>
+    <circle cx="216" cy="180" r="1.95"/>
+    <circle cx="225" cy="180" r="1.95"/>
+    <circle cx="234" cy="180" r="1.95"/>
+    <circle cx="243" cy="180" r="1.95"/>
+    <circle cx="252" cy="180" r="1.95"/>
+    <circle cx="261" cy="180" r="1.95"/>
+    <circle cx="270" cy="180" r="1.95"/>
+    <circle cx="279" cy="180" r="1.95"/>
+    <circle cx="288" cy="180" r="1.95"/>
+    <circle cx="297" cy="180" r="1.95"/>
+    <circle cx="306" cy="180" r="1.95"/>
+    <circle cx="315" cy="180" r="1.95"/>
+    <circle cx="126" cy="189" r="1.95"/>
+    <circle cx="135" cy="189" r="1.95"/>
+    <circle cx="144" cy="189" r="1.95"/>
+    <circle cx="153" cy="189" r="1.95"/>
+    <circle cx="162" cy="189" r="1.95"/>
+    <circle cx="171" cy="189" r="1.95"/>
+    <circle cx="180" cy="189" r="1.95"/>
+    <circle cx="189" cy="189" r="1.95"/>
+    <circle cx="198" cy="189" r="1.95"/>
+    <circle cx="207" cy="189" r="1.95"/>
+    <circle cx="216" cy="189" r="1.95"/>
+    <circle cx="225" cy="189" r="1.95"/>
+    <circle cx="234" cy="189" r="1.95"/>
+    <circle cx="243" cy="189" r="1.95"/>
+    <circle cx="252" cy="189" r="1.95"/>
+    <circle cx="261" cy="189" r="1.95"/>
+    <circle cx="270" cy="189" r="1.95"/>
+    <circle cx="279" cy="189" r="1.95"/>
+    <circle cx="288" cy="189" r="1.95"/>
+    <circle cx="297" cy="189" r="1.95"/>
+    <circle cx="126" cy="198" r="1.95"/>
+    <circle cx="135" cy="198" r="1.95"/>
+    <circle cx="144" cy="198" r="1.95"/>
+    <circle cx="153" cy="198" r="1.95"/>
+    <circle cx="162" cy="198" r="1.95"/>
+    <circle cx="171" cy="198" r="1.95"/>
+    <circle cx="180" cy="198" r="1.95"/>
+    <circle cx="189" cy="198" r="1.95"/>
+    <circle cx="198" cy="198" r="1.95"/>
+    <circle cx="207" cy="198" r="1.95"/>
+    <circle cx="216" cy="198" r="1.95"/>
+    <circle cx="225" cy="198" r="1.95"/>
+    <circle cx="234" cy="198" r="1.95"/>
+    <circle cx="243" cy="198" r="1.95"/>
+    <circle cx="252" cy="198" r="1.95"/>
+    <circle cx="261" cy="198" r="1.95"/>
+    <circle cx="270" cy="198" r="1.95"/>
+    <circle cx="279" cy="198" r="1.95"/>
+    <circle cx="288" cy="198" r="1.95"/>
+    <circle cx="297" cy="198" r="1.95"/>
+    <circle cx="117" cy="207" r="1.95"/>
+    <circle cx="126" cy="207" r="1.95"/>
+    <circle cx="135" cy="207" r="1.95"/>
+    <circle cx="144" cy="207" r="1.95"/>
+    <circle cx="153" cy="207" r="1.95"/>
+    <circle cx="162" cy="207" r="1.95"/>
+    <circle cx="171" cy="207" r="1.95"/>
+    <circle cx="180" cy="207" r="1.95"/>
+    <circle cx="189" cy="207" r="1.95"/>
+    <circle cx="198" cy="207" r="1.95"/>
+    <circle cx="207" cy="207" r="1.95"/>
+    <circle cx="216" cy="207" r="1.95"/>
+    <circle cx="225" cy="207" r="1.95"/>
+    <circle cx="234" cy="207" r="1.95"/>
+    <circle cx="243" cy="207" r="1.95"/>
+    <circle cx="252" cy="207" r="1.95"/>
+    <circle cx="261" cy="207" r="1.95"/>
+    <circle cx="270" cy="207" r="1.95"/>
+    <circle cx="279" cy="207" r="1.95"/>
+    <circle cx="288" cy="207" r="1.95"/>
+    <circle cx="297" cy="207" r="1.95"/>
+    <circle cx="117" cy="216" r="1.95"/>
+    <circle cx="126" cy="216" r="1.95"/>
+    <circle cx="135" cy="216" r="1.95"/>
+    <circle cx="144" cy="216" r="1.95"/>
+    <circle cx="153" cy="216" r="1.95"/>
+    <circle cx="162" cy="216" r="1.95"/>
+    <circle cx="171" cy="216" r="1.95"/>
+    <circle cx="180" cy="216" r="1.95"/>
+    <circle cx="189" cy="216" r="1.95"/>
+    <circle cx="198" cy="216" r="1.95"/>
+    <circle cx="207" cy="216" r="1.95"/>
+    <circle cx="216" cy="216" r="1.95"/>
+    <circle cx="225" cy="216" r="1.95"/>
+    <circle cx="234" cy="216" r="1.95"/>
+    <circle cx="243" cy="216" r="1.95"/>
+    <circle cx="252" cy="216" r="1.95"/>
+    <circle cx="261" cy="216" r="1.95"/>
+    <circle cx="270" cy="216" r="1.95"/>
+    <circle cx="279" cy="216" r="1.95"/>
+    <circle cx="288" cy="216" r="1.95"/>
+    <circle cx="108" cy="225" r="1.95"/>
+    <circle cx="117" cy="225" r="1.95"/>
+    <circle cx="126" cy="225" r="1.95"/>
+    <circle cx="135" cy="225" r="1.95"/>
+    <circle cx="144" cy="225" r="1.95"/>
+    <circle cx="153" cy="225" r="1.95"/>
+    <circle cx="162" cy="225" r="1.95"/>
+    <circle cx="171" cy="225" r="1.95"/>
+    <circle cx="180" cy="225" r="1.95"/>
+    <circle cx="189" cy="225" r="1.95"/>
+    <circle cx="198" cy="225" r="1.95"/>
+    <circle cx="207" cy="225" r="1.95"/>
+    <circle cx="216" cy="225" r="1.95"/>
+    <circle cx="225" cy="225" r="1.95"/>
+    <circle cx="234" cy="225" r="1.95"/>
+    <circle cx="243" cy="225" r="1.95"/>
+    <circle cx="252" cy="225" r="1.95"/>
+    <circle cx="261" cy="225" r="1.95"/>
+    <circle cx="270" cy="225" r="1.95"/>
+    <circle cx="279" cy="225" r="1.95"/>
+    <circle cx="288" cy="225" r="1.95"/>
+    <circle cx="108" cy="234" r="1.95"/>
+    <circle cx="117" cy="234" r="1.95"/>
+    <circle cx="126" cy="234" r="1.95"/>
+    <circle cx="135" cy="234" r="1.95"/>
+    <circle cx="144" cy="234" r="1.95"/>
+    <circle cx="153" cy="234" r="1.95"/>
+    <circle cx="162" cy="234" r="1.95"/>
+    <circle cx="171" cy="234" r="1.95"/>
+    <circle cx="180" cy="234" r="1.95"/>
+    <circle cx="189" cy="234" r="1.95"/>
+    <circle cx="198" cy="234" r="1.95"/>
+    <circle cx="207" cy="234" r="1.95"/>
+    <circle cx="216" cy="234" r="1.95"/>
+    <circle cx="225" cy="234" r="1.95"/>
+    <circle cx="234" cy="234" r="1.95"/>
+    <circle cx="243" cy="234" r="1.95"/>
+    <circle cx="252" cy="234" r="1.95"/>
+    <circle cx="261" cy="234" r="1.95"/>
+    <circle cx="270" cy="234" r="1.95"/>
+    <circle cx="279" cy="234" r="1.95"/>
+    <circle cx="288" cy="234" r="1.95"/>
+    <circle cx="90" cy="243" r="1.95"/>
+    <circle cx="99" cy="243" r="1.95"/>
+    <circle cx="108" cy="243" r="1.95"/>
+    <circle cx="117" cy="243" r="1.95"/>
+    <circle cx="126" cy="243" r="1.95"/>
+    <circle cx="135" cy="243" r="1.95"/>
+    <circle cx="144" cy="243" r="1.95"/>
+    <circle cx="153" cy="243" r="1.95"/>
+    <circle cx="162" cy="243" r="1.95"/>
+    <circle cx="171" cy="243" r="1.95"/>
+    <circle cx="180" cy="243" r="1.95"/>
+    <circle cx="189" cy="243" r="1.95"/>
+    <circle cx="198" cy="243" r="1.95"/>
+    <circle cx="207" cy="243" r="1.95"/>
+    <circle cx="216" cy="243" r="1.95"/>
+    <circle cx="225" cy="243" r="1.95"/>
+    <circle cx="234" cy="243" r="1.95"/>
+    <circle cx="243" cy="243" r="1.95"/>
+    <circle cx="252" cy="243" r="1.95"/>
+    <circle cx="261" cy="243" r="1.95"/>
+    <circle cx="270" cy="243" r="1.95"/>
+    <circle cx="279" cy="243" r="1.95"/>
+    <circle cx="81" cy="252" r="1.95"/>
+    <circle cx="90" cy="252" r="1.95"/>
+    <circle cx="99" cy="252" r="1.95"/>
+    <circle cx="108" cy="252" r="1.95"/>
+    <circle cx="117" cy="252" r="1.95"/>
+    <circle cx="126" cy="252" r="1.95"/>
+    <circle cx="135" cy="252" r="1.95"/>
+    <circle cx="144" cy="252" r="1.95"/>
+    <circle cx="153" cy="252" r="1.95"/>
+    <circle cx="162" cy="252" r="1.95"/>
+    <circle cx="171" cy="252" r="1.95"/>
+    <circle cx="180" cy="252" r="1.95"/>
+    <circle cx="189" cy="252" r="1.95"/>
+    <circle cx="198" cy="252" r="1.95"/>
+    <circle cx="207" cy="252" r="1.95"/>
+    <circle cx="216" cy="252" r="1.95"/>
+    <circle cx="225" cy="252" r="1.95"/>
+    <circle cx="234" cy="252" r="1.95"/>
+    <circle cx="243" cy="252" r="1.95"/>
+    <circle cx="252" cy="252" r="1.95"/>
+    <circle cx="261" cy="252" r="1.95"/>
+    <circle cx="72" cy="261" r="1.95"/>
+    <circle cx="81" cy="261" r="1.95"/>
+    <circle cx="90" cy="261" r="1.95"/>
+    <circle cx="99" cy="261" r="1.95"/>
+    <circle cx="108" cy="261" r="1.95"/>
+    <circle cx="117" cy="261" r="1.95"/>
+    <circle cx="126" cy="261" r="1.95"/>
+    <circle cx="135" cy="261" r="1.95"/>
+    <circle cx="144" cy="261" r="1.95"/>
+    <circle cx="153" cy="261" r="1.95"/>
+    <circle cx="162" cy="261" r="1.95"/>
+    <circle cx="171" cy="261" r="1.95"/>
+    <circle cx="180" cy="261" r="1.95"/>
+    <circle cx="189" cy="261" r="1.95"/>
+    <circle cx="198" cy="261" r="1.95"/>
+    <circle cx="207" cy="261" r="1.95"/>
+    <circle cx="216" cy="261" r="1.95"/>
+    <circle cx="225" cy="261" r="1.95"/>
+    <circle cx="234" cy="261" r="1.95"/>
+    <circle cx="243" cy="261" r="1.95"/>
+    <circle cx="252" cy="261" r="1.95"/>
+    <circle cx="72" cy="270" r="1.95"/>
+    <circle cx="81" cy="270" r="1.95"/>
+    <circle cx="90" cy="270" r="1.95"/>
+    <circle cx="99" cy="270" r="1.95"/>
+    <circle cx="108" cy="270" r="1.95"/>
+    <circle cx="117" cy="270" r="1.95"/>
+    <circle cx="126" cy="270" r="1.95"/>
+    <circle cx="135" cy="270" r="1.95"/>
+    <circle cx="144" cy="270" r="1.95"/>
+    <circle cx="153" cy="270" r="1.95"/>
+    <circle cx="162" cy="270" r="1.95"/>
+    <circle cx="171" cy="270" r="1.95"/>
+    <circle cx="180" cy="270" r="1.95"/>
+    <circle cx="189" cy="270" r="1.95"/>
+    <circle cx="198" cy="270" r="1.95"/>
+    <circle cx="207" cy="270" r="1.95"/>
+    <circle cx="216" cy="270" r="1.95"/>
+    <circle cx="225" cy="270" r="1.95"/>
+    <circle cx="234" cy="270" r="1.95"/>
+    <circle cx="72" cy="279" r="1.95"/>
+    <circle cx="81" cy="279" r="1.95"/>
+    <circle cx="90" cy="279" r="1.95"/>
+    <circle cx="99" cy="279" r="1.95"/>
+    <circle cx="108" cy="279" r="1.95"/>
+    <circle cx="117" cy="279" r="1.95"/>
+    <circle cx="126" cy="279" r="1.95"/>
+    <circle cx="135" cy="279" r="1.95"/>
+    <circle cx="144" cy="279" r="1.95"/>
+    <circle cx="153" cy="279" r="1.95"/>
+    <circle cx="162" cy="279" r="1.95"/>
+    <circle cx="171" cy="279" r="1.95"/>
+    <circle cx="180" cy="279" r="1.95"/>
+    <circle cx="189" cy="279" r="1.95"/>
+    <circle cx="198" cy="279" r="1.95"/>
+    <circle cx="207" cy="279" r="1.95"/>
+    <circle cx="216" cy="279" r="1.95"/>
+    <circle cx="225" cy="279" r="1.95"/>
+    <circle cx="72" cy="288" r="1.95"/>
+    <circle cx="81" cy="288" r="1.95"/>
+    <circle cx="90" cy="288" r="1.95"/>
+    <circle cx="99" cy="288" r="1.95"/>
+    <circle cx="108" cy="288" r="1.95"/>
+    <circle cx="117" cy="288" r="1.95"/>
+    <circle cx="126" cy="288" r="1.95"/>
+    <circle cx="135" cy="288" r="1.95"/>
+    <circle cx="144" cy="288" r="1.95"/>
+    <circle cx="153" cy="288" r="1.95"/>
+    <circle cx="162" cy="288" r="1.95"/>
+    <circle cx="171" cy="288" r="1.95"/>
+    <circle cx="180" cy="288" r="1.95"/>
+    <circle cx="189" cy="288" r="1.95"/>
+    <circle cx="198" cy="288" r="1.95"/>
+    <circle cx="207" cy="288" r="1.95"/>
+    <circle cx="216" cy="288" r="1.95"/>
+    <circle cx="72" cy="297" r="1.95"/>
+    <circle cx="81" cy="297" r="1.95"/>
+    <circle cx="90" cy="297" r="1.95"/>
+    <circle cx="99" cy="297" r="1.95"/>
+    <circle cx="108" cy="297" r="1.95"/>
+    <circle cx="117" cy="297" r="1.95"/>
+    <circle cx="126" cy="297" r="1.95"/>
+    <circle cx="135" cy="297" r="1.95"/>
+    <circle cx="144" cy="297" r="1.95"/>
+    <circle cx="153" cy="297" r="1.95"/>
+    <circle cx="162" cy="297" r="1.95"/>
+    <circle cx="171" cy="297" r="1.95"/>
+    <circle cx="180" cy="297" r="1.95"/>
+    <circle cx="189" cy="297" r="1.95"/>
+    <circle cx="198" cy="297" r="1.95"/>
+    <circle cx="207" cy="297" r="1.95"/>
+    <circle cx="72" cy="306" r="1.95"/>
+    <circle cx="81" cy="306" r="1.95"/>
+    <circle cx="90" cy="306" r="1.95"/>
+    <circle cx="99" cy="306" r="1.95"/>
+    <circle cx="108" cy="306" r="1.95"/>
+    <circle cx="117" cy="306" r="1.95"/>
+    <circle cx="126" cy="306" r="1.95"/>
+    <circle cx="135" cy="306" r="1.95"/>
+    <circle cx="144" cy="306" r="1.95"/>
+    <circle cx="153" cy="306" r="1.95"/>
+    <circle cx="162" cy="306" r="1.95"/>
+    <circle cx="171" cy="306" r="1.95"/>
+    <circle cx="180" cy="306" r="1.95"/>
+    <circle cx="189" cy="306" r="1.95"/>
+    <circle cx="198" cy="306" r="1.95"/>
+    <circle cx="72" cy="315" r="1.95"/>
+    <circle cx="81" cy="315" r="1.95"/>
+    <circle cx="90" cy="315" r="1.95"/>
+    <circle cx="99" cy="315" r="1.95"/>
+    <circle cx="108" cy="315" r="1.95"/>
+    <circle cx="117" cy="315" r="1.95"/>
+    <circle cx="126" cy="315" r="1.95"/>
+    <circle cx="135" cy="315" r="1.95"/>
+    <circle cx="144" cy="315" r="1.95"/>
+    <circle cx="153" cy="315" r="1.95"/>
+    <circle cx="162" cy="315" r="1.95"/>
+    <circle cx="171" cy="315" r="1.95"/>
+    <circle cx="180" cy="315" r="1.95"/>
+    <circle cx="189" cy="315" r="1.95"/>
+    <circle cx="198" cy="315" r="1.95"/>
+    <circle cx="72" cy="324" r="1.95"/>
+    <circle cx="81" cy="324" r="1.95"/>
+    <circle cx="90" cy="324" r="1.95"/>
+    <circle cx="99" cy="324" r="1.95"/>
+    <circle cx="108" cy="324" r="1.95"/>
+    <circle cx="117" cy="324" r="1.95"/>
+    <circle cx="126" cy="324" r="1.95"/>
+    <circle cx="135" cy="324" r="1.95"/>
+    <circle cx="144" cy="324" r="1.95"/>
+    <circle cx="153" cy="324" r="1.95"/>
+    <circle cx="162" cy="324" r="1.95"/>
+    <circle cx="171" cy="324" r="1.95"/>
+    <circle cx="180" cy="324" r="1.95"/>
+    <circle cx="189" cy="324" r="1.95"/>
+    <circle cx="72" cy="333" r="1.95"/>
+    <circle cx="81" cy="333" r="1.95"/>
+    <circle cx="90" cy="333" r="1.95"/>
+    <circle cx="99" cy="333" r="1.95"/>
+    <circle cx="108" cy="333" r="1.95"/>
+    <circle cx="117" cy="333" r="1.95"/>
+    <circle cx="126" cy="333" r="1.95"/>
+    <circle cx="135" cy="333" r="1.95"/>
+    <circle cx="144" cy="333" r="1.95"/>
+    <circle cx="153" cy="333" r="1.95"/>
+    <circle cx="162" cy="333" r="1.95"/>
+    <circle cx="171" cy="333" r="1.95"/>
+    <circle cx="180" cy="333" r="1.95"/>
+    <circle cx="189" cy="333" r="1.95"/>
+    <circle cx="81" cy="342" r="1.95"/>
+    <circle cx="90" cy="342" r="1.95"/>
+    <circle cx="99" cy="342" r="1.95"/>
+    <circle cx="108" cy="342" r="1.95"/>
+    <circle cx="117" cy="342" r="1.95"/>
+    <circle cx="126" cy="342" r="1.95"/>
+    <circle cx="135" cy="342" r="1.95"/>
+    <circle cx="144" cy="342" r="1.95"/>
+    <circle cx="153" cy="342" r="1.95"/>
+    <circle cx="162" cy="342" r="1.95"/>
+    <circle cx="171" cy="342" r="1.95"/>
+    <circle cx="180" cy="342" r="1.95"/>
+    <circle cx="189" cy="342" r="1.95"/>
+    <circle cx="81" cy="351" r="1.95"/>
+    <circle cx="90" cy="351" r="1.95"/>
+    <circle cx="99" cy="351" r="1.95"/>
+    <circle cx="108" cy="351" r="1.95"/>
+    <circle cx="117" cy="351" r="1.95"/>
+    <circle cx="126" cy="351" r="1.95"/>
+    <circle cx="135" cy="351" r="1.95"/>
+    <circle cx="144" cy="351" r="1.95"/>
+    <circle cx="153" cy="351" r="1.95"/>
+    <circle cx="162" cy="351" r="1.95"/>
+    <circle cx="171" cy="351" r="1.95"/>
+    <circle cx="180" cy="351" r="1.95"/>
+    <circle cx="189" cy="351" r="1.95"/>
+    <circle cx="81" cy="360" r="1.95"/>
+    <circle cx="90" cy="360" r="1.95"/>
+    <circle cx="99" cy="360" r="1.95"/>
+    <circle cx="108" cy="360" r="1.95"/>
+    <circle cx="117" cy="360" r="1.95"/>
+    <circle cx="126" cy="360" r="1.95"/>
+    <circle cx="135" cy="360" r="1.95"/>
+    <circle cx="144" cy="360" r="1.95"/>
+    <circle cx="153" cy="360" r="1.95"/>
+    <circle cx="162" cy="360" r="1.95"/>
+    <circle cx="171" cy="360" r="1.95"/>
+    <circle cx="180" cy="360" r="1.95"/>
+    <circle cx="189" cy="360" r="1.95"/>
+    <circle cx="81" cy="369" r="1.95"/>
+    <circle cx="90" cy="369" r="1.95"/>
+    <circle cx="99" cy="369" r="1.95"/>
+    <circle cx="108" cy="369" r="1.95"/>
+    <circle cx="117" cy="369" r="1.95"/>
+    <circle cx="126" cy="369" r="1.95"/>
+    <circle cx="135" cy="369" r="1.95"/>
+    <circle cx="144" cy="369" r="1.95"/>
+    <circle cx="153" cy="369" r="1.95"/>
+    <circle cx="162" cy="369" r="1.95"/>
+    <circle cx="171" cy="369" r="1.95"/>
+    <circle cx="180" cy="369" r="1.95"/>
+    <circle cx="189" cy="369" r="1.95"/>
+    <circle cx="81" cy="378" r="1.95"/>
+    <circle cx="90" cy="378" r="1.95"/>
+    <circle cx="99" cy="378" r="1.95"/>
+    <circle cx="108" cy="378" r="1.95"/>
+    <circle cx="117" cy="378" r="1.95"/>
+    <circle cx="126" cy="378" r="1.95"/>
+    <circle cx="135" cy="378" r="1.95"/>
+    <circle cx="144" cy="378" r="1.95"/>
+    <circle cx="153" cy="378" r="1.95"/>
+    <circle cx="162" cy="378" r="1.95"/>
+    <circle cx="171" cy="378" r="1.95"/>
+    <circle cx="180" cy="378" r="1.95"/>
+    <circle cx="189" cy="378" r="1.95"/>
+    <circle cx="81" cy="387" r="1.95"/>
+    <circle cx="90" cy="387" r="1.95"/>
+    <circle cx="99" cy="387" r="1.95"/>
+    <circle cx="108" cy="387" r="1.95"/>
+    <circle cx="117" cy="387" r="1.95"/>
+    <circle cx="126" cy="387" r="1.95"/>
+    <circle cx="135" cy="387" r="1.95"/>
+    <circle cx="144" cy="387" r="1.95"/>
+    <circle cx="153" cy="387" r="1.95"/>
+    <circle cx="162" cy="387" r="1.95"/>
+    <circle cx="171" cy="387" r="1.95"/>
+    <circle cx="180" cy="387" r="1.95"/>
+    <circle cx="189" cy="387" r="1.95"/>
+    <circle cx="198" cy="387" r="1.95"/>
+    <circle cx="207" cy="387" r="1.95"/>
+    <circle cx="216" cy="387" r="1.95"/>
+    <circle cx="81" cy="396" r="1.95"/>
+    <circle cx="90" cy="396" r="1.95"/>
+    <circle cx="99" cy="396" r="1.95"/>
+    <circle cx="108" cy="396" r="1.95"/>
+    <circle cx="117" cy="396" r="1.95"/>
+    <circle cx="126" cy="396" r="1.95"/>
+    <circle cx="135" cy="396" r="1.95"/>
+    <circle cx="144" cy="396" r="1.95"/>
+    <circle cx="153" cy="396" r="1.95"/>
+    <circle cx="162" cy="396" r="1.95"/>
+    <circle cx="171" cy="396" r="1.95"/>
+    <circle cx="180" cy="396" r="1.95"/>
+    <circle cx="189" cy="396" r="1.95"/>
+    <circle cx="198" cy="396" r="1.95"/>
+    <circle cx="207" cy="396" r="1.95"/>
+    <circle cx="216" cy="396" r="1.95"/>
+    <circle cx="225" cy="396" r="1.95"/>
+    <circle cx="81" cy="405" r="1.95"/>
+    <circle cx="90" cy="405" r="1.95"/>
+    <circle cx="99" cy="405" r="1.95"/>
+    <circle cx="108" cy="405" r="1.95"/>
+    <circle cx="117" cy="405" r="1.95"/>
+    <circle cx="126" cy="405" r="1.95"/>
+    <circle cx="135" cy="405" r="1.95"/>
+    <circle cx="144" cy="405" r="1.95"/>
+    <circle cx="153" cy="405" r="1.95"/>
+    <circle cx="162" cy="405" r="1.95"/>
+    <circle cx="171" cy="405" r="1.95"/>
+    <circle cx="180" cy="405" r="1.95"/>
+    <circle cx="189" cy="405" r="1.95"/>
+    <circle cx="198" cy="405" r="1.95"/>
+    <circle cx="207" cy="405" r="1.95"/>
+    <circle cx="216" cy="405" r="1.95"/>
+    <circle cx="225" cy="405" r="1.95"/>
+    <circle cx="72" cy="414" r="1.95"/>
+    <circle cx="81" cy="414" r="1.95"/>
+    <circle cx="90" cy="414" r="1.95"/>
+    <circle cx="99" cy="414" r="1.95"/>
+    <circle cx="108" cy="414" r="1.95"/>
+    <circle cx="117" cy="414" r="1.95"/>
+    <circle cx="126" cy="414" r="1.95"/>
+    <circle cx="135" cy="414" r="1.95"/>
+    <circle cx="144" cy="414" r="1.95"/>
+    <circle cx="153" cy="414" r="1.95"/>
+    <circle cx="162" cy="414" r="1.95"/>
+    <circle cx="171" cy="414" r="1.95"/>
+    <circle cx="180" cy="414" r="1.95"/>
+    <circle cx="189" cy="414" r="1.95"/>
+    <circle cx="198" cy="414" r="1.95"/>
+    <circle cx="207" cy="414" r="1.95"/>
+    <circle cx="216" cy="414" r="1.95"/>
+    <circle cx="225" cy="414" r="1.95"/>
+    <circle cx="234" cy="414" r="1.95"/>
+    <circle cx="63" cy="423" r="1.95"/>
+    <circle cx="72" cy="423" r="1.95"/>
+    <circle cx="81" cy="423" r="1.95"/>
+    <circle cx="90" cy="423" r="1.95"/>
+    <circle cx="99" cy="423" r="1.95"/>
+    <circle cx="108" cy="423" r="1.95"/>
+    <circle cx="117" cy="423" r="1.95"/>
+    <circle cx="126" cy="423" r="1.95"/>
+    <circle cx="135" cy="423" r="1.95"/>
+    <circle cx="144" cy="423" r="1.95"/>
+    <circle cx="153" cy="423" r="1.95"/>
+    <circle cx="162" cy="423" r="1.95"/>
+    <circle cx="171" cy="423" r="1.95"/>
+    <circle cx="180" cy="423" r="1.95"/>
+    <circle cx="189" cy="423" r="1.95"/>
+    <circle cx="198" cy="423" r="1.95"/>
+    <circle cx="207" cy="423" r="1.95"/>
+    <circle cx="216" cy="423" r="1.95"/>
+    <circle cx="225" cy="423" r="1.95"/>
+    <circle cx="63" cy="432" r="1.95"/>
+    <circle cx="72" cy="432" r="1.95"/>
+    <circle cx="81" cy="432" r="1.95"/>
+    <circle cx="90" cy="432" r="1.95"/>
+    <circle cx="99" cy="432" r="1.95"/>
+    <circle cx="108" cy="432" r="1.95"/>
+    <circle cx="117" cy="432" r="1.95"/>
+    <circle cx="126" cy="432" r="1.95"/>
+    <circle cx="135" cy="432" r="1.95"/>
+    <circle cx="144" cy="432" r="1.95"/>
+    <circle cx="153" cy="432" r="1.95"/>
+    <circle cx="162" cy="432" r="1.95"/>
+    <circle cx="171" cy="432" r="1.95"/>
+    <circle cx="180" cy="432" r="1.95"/>
+    <circle cx="189" cy="432" r="1.95"/>
+    <circle cx="198" cy="432" r="1.95"/>
+    <circle cx="207" cy="432" r="1.95"/>
+    <circle cx="216" cy="432" r="1.95"/>
+    <circle cx="225" cy="432" r="1.95"/>
+    <circle cx="63" cy="441" r="1.95"/>
+    <circle cx="72" cy="441" r="1.95"/>
+    <circle cx="81" cy="441" r="1.95"/>
+    <circle cx="90" cy="441" r="1.95"/>
+    <circle cx="117" cy="441" r="1.95"/>
+    <circle cx="126" cy="441" r="1.95"/>
+    <circle cx="135" cy="441" r="1.95"/>
+    <circle cx="144" cy="441" r="1.95"/>
+    <circle cx="153" cy="441" r="1.95"/>
+    <circle cx="162" cy="441" r="1.95"/>
+    <circle cx="171" cy="441" r="1.95"/>
+    <circle cx="180" cy="441" r="1.95"/>
+    <circle cx="189" cy="441" r="1.95"/>
+    <circle cx="198" cy="441" r="1.95"/>
+    <circle cx="207" cy="441" r="1.95"/>
+    <circle cx="216" cy="441" r="1.95"/>
+    <circle cx="45" cy="450" r="1.95"/>
+    <circle cx="54" cy="450" r="1.95"/>
+    <circle cx="63" cy="450" r="1.95"/>
+    <circle cx="72" cy="450" r="1.95"/>
+    <circle cx="81" cy="450" r="1.95"/>
+    <circle cx="117" cy="450" r="1.95"/>
+    <circle cx="126" cy="450" r="1.95"/>
+    <circle cx="135" cy="450" r="1.95"/>
+    <circle cx="144" cy="450" r="1.95"/>
+    <circle cx="153" cy="450" r="1.95"/>
+    <circle cx="162" cy="450" r="1.95"/>
+    <circle cx="171" cy="450" r="1.95"/>
+    <circle cx="180" cy="450" r="1.95"/>
+    <circle cx="189" cy="450" r="1.95"/>
+    <circle cx="198" cy="450" r="1.95"/>
+    <circle cx="207" cy="450" r="1.95"/>
+    <circle cx="54" cy="459" r="1.95"/>
+    <circle cx="63" cy="459" r="1.95"/>
+    <circle cx="72" cy="459" r="1.95"/>
+    <circle cx="81" cy="459" r="1.95"/>
+    <circle cx="108" cy="459" r="1.95"/>
+    <circle cx="117" cy="459" r="1.95"/>
+    <circle cx="126" cy="459" r="1.95"/>
+    <circle cx="144" cy="459" r="1.95"/>
+    <circle cx="153" cy="459" r="1.95"/>
+    <circle cx="162" cy="459" r="1.95"/>
+    <circle cx="171" cy="459" r="1.95"/>
+    <circle cx="180" cy="459" r="1.95"/>
+    <circle cx="189" cy="459" r="1.95"/>
+    <circle cx="198" cy="459" r="1.95"/>
+    <circle cx="54" cy="468" r="1.95"/>
+    <circle cx="63" cy="468" r="1.95"/>
+    <circle cx="72" cy="468" r="1.95"/>
+    <circle cx="99" cy="468" r="1.95"/>
+    <circle cx="108" cy="468" r="1.95"/>
+    <circle cx="117" cy="468" r="1.95"/>
+    <circle cx="126" cy="468" r="1.95"/>
+    <circle cx="144" cy="468" r="1.95"/>
+    <circle cx="153" cy="468" r="1.95"/>
+    <circle cx="162" cy="468" r="1.95"/>
+    <circle cx="171" cy="468" r="1.95"/>
+    <circle cx="180" cy="468" r="1.95"/>
+    <circle cx="54" cy="477" r="1.95"/>
+    <circle cx="63" cy="477" r="1.95"/>
+    <circle cx="72" cy="477" r="1.95"/>
+    <circle cx="81" cy="477" r="1.95"/>
+    <circle cx="90" cy="477" r="1.95"/>
+    <circle cx="99" cy="477" r="1.95"/>
+    <circle cx="108" cy="477" r="1.95"/>
+    <circle cx="117" cy="477" r="1.95"/>
+    <circle cx="144" cy="477" r="1.95"/>
+    <circle cx="153" cy="477" r="1.95"/>
+    <circle cx="162" cy="477" r="1.95"/>
+    <circle cx="171" cy="477" r="1.95"/>
+    <circle cx="180" cy="477" r="1.95"/>
+    <circle cx="54" cy="486" r="1.95"/>
+    <circle cx="63" cy="486" r="1.95"/>
+    <circle cx="72" cy="486" r="1.95"/>
+    <circle cx="81" cy="486" r="1.95"/>
+    <circle cx="90" cy="486" r="1.95"/>
+    <circle cx="99" cy="486" r="1.95"/>
+    <circle cx="108" cy="486" r="1.95"/>
+    <circle cx="117" cy="486" r="1.95"/>
+    <circle cx="135" cy="486" r="1.95"/>
+    <circle cx="144" cy="486" r="1.95"/>
+    <circle cx="153" cy="486" r="1.95"/>
+    <circle cx="162" cy="486" r="1.95"/>
+    <circle cx="171" cy="486" r="1.95"/>
+    <circle cx="180" cy="486" r="1.95"/>
+    <circle cx="63" cy="495" r="1.95"/>
+    <circle cx="72" cy="495" r="1.95"/>
+    <circle cx="81" cy="495" r="1.95"/>
+    <circle cx="90" cy="495" r="1.95"/>
+    <circle cx="99" cy="495" r="1.95"/>
+    <circle cx="108" cy="495" r="1.95"/>
+    <circle cx="117" cy="495" r="1.95"/>
+    <circle cx="126" cy="495" r="1.95"/>
+    <circle cx="135" cy="495" r="1.95"/>
+    <circle cx="144" cy="495" r="1.95"/>
+    <circle cx="153" cy="495" r="1.95"/>
+    <circle cx="162" cy="495" r="1.95"/>
+    <circle cx="171" cy="495" r="1.95"/>
+    <circle cx="180" cy="495" r="1.95"/>
+    <circle cx="234" cy="495" r="1.95"/>
+    <circle cx="63" cy="504" r="1.95"/>
+    <circle cx="72" cy="504" r="1.95"/>
+    <circle cx="81" cy="504" r="1.95"/>
+    <circle cx="90" cy="504" r="1.95"/>
+    <circle cx="99" cy="504" r="1.95"/>
+    <circle cx="108" cy="504" r="1.95"/>
+    <circle cx="117" cy="504" r="1.95"/>
+    <circle cx="126" cy="504" r="1.95"/>
+    <circle cx="135" cy="504" r="1.95"/>
+    <circle cx="144" cy="504" r="1.95"/>
+    <circle cx="153" cy="504" r="1.95"/>
+    <circle cx="162" cy="504" r="1.95"/>
+    <circle cx="171" cy="504" r="1.95"/>
+    <circle cx="225" cy="504" r="1.95"/>
+    <circle cx="234" cy="504" r="1.95"/>
+    <circle cx="72" cy="513" r="1.95"/>
+    <circle cx="81" cy="513" r="1.95"/>
+    <circle cx="90" cy="513" r="1.95"/>
+    <circle cx="99" cy="513" r="1.95"/>
+    <circle cx="108" cy="513" r="1.95"/>
+    <circle cx="117" cy="513" r="1.95"/>
+    <circle cx="126" cy="513" r="1.95"/>
+    <circle cx="135" cy="513" r="1.95"/>
+    <circle cx="144" cy="513" r="1.95"/>
+    <circle cx="153" cy="513" r="1.95"/>
+    <circle cx="162" cy="513" r="1.95"/>
+    <circle cx="171" cy="513" r="1.95"/>
+    <circle cx="225" cy="513" r="1.95"/>
+    <circle cx="234" cy="513" r="1.95"/>
+    <circle cx="72" cy="522" r="1.95"/>
+    <circle cx="81" cy="522" r="1.95"/>
+    <circle cx="90" cy="522" r="1.95"/>
+    <circle cx="99" cy="522" r="1.95"/>
+    <circle cx="108" cy="522" r="1.95"/>
+    <circle cx="117" cy="522" r="1.95"/>
+    <circle cx="126" cy="522" r="1.95"/>
+    <circle cx="135" cy="522" r="1.95"/>
+    <circle cx="144" cy="522" r="1.95"/>
+    <circle cx="153" cy="522" r="1.95"/>
+    <circle cx="162" cy="522" r="1.95"/>
+    <circle cx="171" cy="522" r="1.95"/>
+    <circle cx="189" cy="522" r="1.95"/>
+    <circle cx="216" cy="522" r="1.95"/>
+    <circle cx="225" cy="522" r="1.95"/>
+    <circle cx="81" cy="531" r="1.95"/>
+    <circle cx="90" cy="531" r="1.95"/>
+    <circle cx="99" cy="531" r="1.95"/>
+    <circle cx="108" cy="531" r="1.95"/>
+    <circle cx="117" cy="531" r="1.95"/>
+    <circle cx="126" cy="531" r="1.95"/>
+    <circle cx="135" cy="531" r="1.95"/>
+    <circle cx="144" cy="531" r="1.95"/>
+    <circle cx="153" cy="531" r="1.95"/>
+    <circle cx="162" cy="531" r="1.95"/>
+    <circle cx="171" cy="531" r="1.95"/>
+    <circle cx="180" cy="531" r="1.95"/>
+    <circle cx="216" cy="531" r="1.95"/>
+    <circle cx="81" cy="540" r="1.95"/>
+    <circle cx="90" cy="540" r="1.95"/>
+    <circle cx="99" cy="540" r="1.95"/>
+    <circle cx="108" cy="540" r="1.95"/>
+    <circle cx="117" cy="540" r="1.95"/>
+    <circle cx="126" cy="540" r="1.95"/>
+    <circle cx="135" cy="540" r="1.95"/>
+    <circle cx="144" cy="540" r="1.95"/>
+    <circle cx="153" cy="540" r="1.95"/>
+    <circle cx="162" cy="540" r="1.95"/>
+    <circle cx="171" cy="540" r="1.95"/>
+    <circle cx="180" cy="540" r="1.95"/>
+    <circle cx="90" cy="549" r="1.95"/>
+    <circle cx="99" cy="549" r="1.95"/>
+    <circle cx="108" cy="549" r="1.95"/>
+    <circle cx="117" cy="549" r="1.95"/>
+    <circle cx="126" cy="549" r="1.95"/>
+    <circle cx="135" cy="549" r="1.95"/>
+    <circle cx="144" cy="549" r="1.95"/>
+    <circle cx="153" cy="549" r="1.95"/>
+    <circle cx="162" cy="549" r="1.95"/>
+    <circle cx="180" cy="549" r="1.95"/>
+    <circle cx="81" cy="558" r="1.95"/>
+    <circle cx="90" cy="558" r="1.95"/>
+    <circle cx="99" cy="558" r="1.95"/>
+    <circle cx="108" cy="558" r="1.95"/>
+    <circle cx="117" cy="558" r="1.95"/>
+    <circle cx="126" cy="558" r="1.95"/>
+    <circle cx="135" cy="558" r="1.95"/>
+    <circle cx="144" cy="558" r="1.95"/>
+    <circle cx="153" cy="558" r="1.95"/>
+    <circle cx="162" cy="558" r="1.95"/>
+    <circle cx="81" cy="567" r="1.95"/>
+    <circle cx="90" cy="567" r="1.95"/>
+    <circle cx="99" cy="567" r="1.95"/>
+    <circle cx="108" cy="567" r="1.95"/>
+    <circle cx="117" cy="567" r="1.95"/>
+    <circle cx="126" cy="567" r="1.95"/>
+    <circle cx="135" cy="567" r="1.95"/>
+    <circle cx="90" cy="576" r="1.95"/>
+    <circle cx="99" cy="576" r="1.95"/>
+    <circle cx="108" cy="576" r="1.95"/>
+    <circle cx="117" cy="576" r="1.95"/>
+    <circle cx="90" cy="585" r="1.95"/>
+    <circle cx="99" cy="585" r="1.95"/>
+    <circle cx="108" cy="585" r="1.95"/>
+    <circle cx="117" cy="585" r="1.95"/>
+    <circle cx="99" cy="594" r="1.95"/>
+    <circle cx="108" cy="594" r="1.95"/>
+  </g>
+  <g class="se-arcs" fill="none">
+    <path class="arc-main" d="M153.6,472.7 Q174.0,439.7 214.4,434.8"/>
+    <path d="M214.4,434.8 Q223.1,419.8 203.7,412.9"/>
+    <path d="M203.7,412.9 Q260.2,321.1 268.7,249.4"/>
+    <path d="M153.6,472.7 Q100.3,471.1 63.0,501.5"/>
+    <path d="M153.6,472.7 Q139.4,538.5 93.3,584.3"/>
+  </g>
+  <g class="se-nodes">
+    <g class="se-stop" tabindex="0" role="button" aria-label="Umeå: HPC2N NAISS supercomputing centre" data-node="Umeå · HPC2N" data-desc="Northern NAISS national supercomputing centre at Umeå University.">
+      <circle class="hit" cx="268.7" cy="249.4" r="15"/>
+      <circle class="node-sub" cx="268.7" cy="249.4" r="3.6"/>
+      <text class="lbl-sub" x="279.7" y="253.4" text-anchor="start">UMEÅ</text>
+    </g>
+    <g class="se-stop" tabindex="0" role="button" aria-label="Uppsala: UPPMAX NAISS supercomputing centre" data-node="Uppsala · UPPMAX" data-desc="NAISS supercomputing centre at Uppsala University, including systems for sensitive research data.">
+      <circle class="hit" cx="203.7" cy="412.9" r="14"/>
+      <circle class="node-sub" cx="203.7" cy="412.9" r="3.6"/>
+      <text class="lbl-sub" x="193.7" y="408.9" text-anchor="end">UPPSALA</text>
+    </g>
+    <g class="se-stop" tabindex="0" role="button" aria-label="Stockholm: Foundation Models research team and PDC supercomputing centre" data-node="Stockholm · Research team &amp; PDC" data-desc="Home of our foundation-model researchers, alongside the PDC national supercomputing centre (Dardel).">
+      <circle class="hit" cx="214.4" cy="434.8" r="15"/>
+      <circle class="pulse" cx="214.4" cy="434.8" r="12"/>
+      <circle class="node-main" cx="214.4" cy="434.8" r="4.6"/>
+      <text class="lbl-main" x="227.4" y="438.8" text-anchor="start">STOCKHOLM</text>
+    </g>
+    <g class="se-stop" tabindex="0" role="button" aria-label="Linköping: NAISS headquarters and Berzelius AI supercomputer at NSC" data-node="Linköping · NAISS HQ &amp; Berzelius (NSC)" data-desc="NAISS headquarters and the Berzelius NVIDIA GPU supercomputer where our foundation models are trained.">
+      <circle class="hit" cx="153.6" cy="472.7" r="16"/>
+      <circle class="pulse" cx="153.6" cy="472.7" r="12"/>
+      <circle class="node-main" cx="153.6" cy="472.7" r="4.6"/>
+      <text class="lbl-main" x="166.6" y="485.7" text-anchor="start">LINKÖPING · BERZELIUS</text>
+    </g>
+    <g class="se-stop" tabindex="0" role="button" aria-label="Gothenburg: C3SE and Alvis NAISS AI supercomputing centre" data-node="Gothenburg · C3SE (Alvis)" data-desc="NAISS supercomputing centre operating Alvis, a national academic cluster dedicated to AI and machine learning.">
+      <circle class="hit" cx="63.0" cy="501.5" r="15"/>
+      <circle class="node-sub" cx="63.0" cy="501.5" r="3.6"/>
+      <text class="lbl-sub" x="73.0" y="505.5" text-anchor="start">GOTHENBURG</text>
+    </g>
+    <g class="se-stop" tabindex="0" role="button" aria-label="Lund: LUNARC NAISS supercomputing centre" data-node="Lund · LUNARC" data-desc="Southern NAISS national supercomputing centre at Lund University.">
+      <circle class="hit" cx="93.3" cy="584.3" r="15"/>
+      <circle class="node-sub" cx="93.3" cy="584.3" r="3.6"/>
+      <text class="lbl-sub" x="104.3" y="589.3" text-anchor="start">LUND</text>
+    </g>
+  </g>
+</svg>
+      <div class="map-caption">
+        <div class="map-legend" aria-label="Map legend">
+          <span><i class="mk-dot main" aria-hidden="true"></i>Lab &amp; Berzelius training</span>
+          <span><i class="mk-dot sub" aria-hidden="true"></i>NAISS compute centres</span>
+        </div>
+        <p class="map-info" id="map-info" aria-live="polite"><strong>Six national NAISS centres:</strong> models trained on Berzelius (Linköping) by our Stockholm team. Hover or tap a node.</p>
+      </div>
+    </div>
+  </div>
+</div>
 
-<section class="wrap stats" aria-label="The lab in numbers">
-  <div><b id="n-pubs">63</b><span>papers by our researchers</span></div>
-  <div><b id="n-phd">2</b><span>PhD theses</span></div>
-  <div><b id="n-msc">52</b><span>student theses since 2020</span></div>
-  <div><b>3</b><span>courses</span></div>
+<div class="wrap latest-wrap" aria-label="Latest releases from the lab">
+  <div class="latest-strip">
+    <div class="latest-head">
+      <div>
+        <p class="lh-kicker">Latest</p>
+        <h2>Releases &amp; reports</h2>
+      </div>
+      <div class="lh-links">
+        <a href="#stack">Explore the stack →</a>
+        <a href="#film">Watch 10-min film →</a>
+        <a href="https://huggingface.co/naiss-se">All models on HF ↗</a>
+      </div>
+    </div>
+    <a class="latest-card" href="#hemma">
+      <div>
+        <div class="latest-meta"><span class="badge-new">New</span><span>Report · 2026</span></div>
+        <h3>Hemma v0.5: Verifiable RL without forgetting</h3>
+        <p>Post-training 2B to 35B Swedish language models with code-checked practice instead of brittle three-stage pipelines.</p>
+      </div>
+    </a>
+    <a class="latest-card" href="#ting">
+      <div>
+        <div class="latest-meta"><span class="badge-new">New</span><span>Report · 2026</span></div>
+        <h3>Ting: Calibrated public-agency cascades</h3>
+        <p>A 0.4B → 4B → 31B decision cascade that reaches 95.2% on SwedishDecisionBench and abstains when uncertain.</p>
+      </div>
+    </a>
+    <a class="latest-card" href="#saga">
+      <div>
+        <div class="latest-meta"><span>Report · 2026</span></div>
+        <h3>Saga v2 &amp; Tillsammans: Vectors meet speech</h3>
+        <p>Compact 0.4B Swedish embeddings that top MTEB-Swedish and gate dual-model speech recognition down to 4.8% WER.</p>
+      </div>
+    </a>
+  </div>
+</div>
+
+<section id="about" class="wrap">
+  <h2>What we do</h2>
+  <div class="pillars">
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h14"/><circle cx="19" cy="12" r="2"/></svg>
+      </div>
+      <h3>Language first, broader by design</h3>
+      <p>Natural language processing and large language models are our center of gravity. From that foundation, our work extends into speech recognition, calibrated decision cascades, symbolic music and multimodal evaluation.</p>
+    </article>
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6h7M6 8.5v7M18 8.5v7M8.2 8.2l7.6 7.6"/></svg>
+      </div>
+      <h3>A cooperative model stack</h3>
+      <p>Rather than training isolated demos, our models reinforce each other: embeddings retrieve precedents and verify speech transcripts, calibrated cascades route hard cases, and code-scored environments train LLMs.</p>
+    </article>
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><rect x="3" y="4" width="18" height="16" rx="2.5"/></svg>
+      </div>
+      <h3>Verifiable practice &amp; honest audits</h3>
+      <p>We train models on tasks checked by deterministic programs and audit reasoning line by line. Every model card reports its complete evaluation table, regressions included, for full reproducibility.</p>
+    </article>
+    <article class="pillar">
+      <div class="pillar-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+      </div>
+      <h3>National compute, 100% open</h3>
+      <p>Trained on Swedish national supercomputing (Berzelius at NAISS / NSC) and EuroHPC LUMI, all weights, synthetic datasets, RL environments and technical reports are openly available to researchers, industry and the public sector.</p>
+    </article>
+  </div>
 </section>
 
 <section id="stack" class="band">
   <div class="wrap">
     <p class="kicker"><a href="https://huggingface.co/naiss-se">huggingface.co/naiss-se</a></p>
-    <h2>Swedish AI, built at NAISS</h2>
+    <h2>The open Swedish stack, built at NAISS</h2>
     <dl class="band-nums">
       <div><dt>15</dt><dd>open models</dd></div>
       <div><dt>7</dt><dd>open datasets</dd></div>
       <div><dt>4</dt><dd>model families</dd></div>
     </dl>
+
+    <div class="stack-map" aria-label="Cooperative model families">
+      <a href="#hemma">
+        <span class="sm-kicker">Language models · 2B–35B</span>
+        <strong>Hemma</strong>
+        <span class="sm-desc">Post-trained for Swedish with code-checked reinforcement learning.</span>
+      </a>
+      <a href="#saga">
+        <span class="sm-kicker">Embeddings · 0.4B</span>
+        <strong>Saga</strong>
+        <span class="sm-desc">Dense Swedish vectors powering search, Ting retrieval and speech checks.</span>
+      </a>
+      <a href="#ting">
+        <span class="sm-kicker">Decision cascade · 0.4B–31B</span>
+        <strong>Ting</strong>
+        <span class="sm-desc">Calibrated public-agency case models that abstain when uncertain.</span>
+      </a>
+      <a href="#tillsammans">
+        <span class="sm-kicker">Speech recognition</span>
+        <strong>Tillsammans</strong>
+        <span class="sm-desc">Dual-model Swedish speech-to-text gated by Saga semantic agreement.</span>
+      </a>
+    </div>
 
     <div class="film" id="film">
       <a class="film-poster" data-yt="b8cdptY768w" href="https://www.youtube.com/watch?v=b8cdptY768w">
@@ -97,7 +1233,7 @@
         <div class="fam-body">
           <p class="kicker">Language models</p>
           <h3 class="fam">Hemma</h3>
-          <p class="one">Open language models trained further for Swedish.</p>
+          <p class="one">Open language models (2B to 35B) post-trained for Swedish via direct verifiable reinforcement learning, improving Swedish performance without degrading grammar or reasoning.</p>
           <div class="viz" id="viz-hemma"></div>
           <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5/blob/main/paper/hemma_swedish_post_training.pdf">Paper (PDF)</a> · <a class="at" data-t="161" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=161s">In the film at 2:41</a></p>
           <p class="src"><a href="https://huggingface.co/naiss-se/hemma-gemma-4-12b-v0.5">hemma-gemma-4-12b</a> · <a href="https://huggingface.co/naiss-se/hemma-qwen4-35b-a3b-v0.5">hemma-qwen4-35b</a> · <a href="https://huggingface.co/naiss-se/hemma-prelude-9b-v0.4">hemma-prelude-9b</a> · <a href="https://huggingface.co/naiss-se/hemma-inkling-2-mini-v0.5">hemma-inkling-2-mini</a></p>
@@ -115,7 +1251,7 @@
         <div class="fam-body">
           <p class="kicker">Embeddings</p>
           <h3 class="fam">Saga</h3>
-          <p class="one">Turns Swedish text into vectors for search.</p>
+          <p class="one">Compact 0.4B Swedish embedding model trained with quality-filtered synthetic pairs, Matryoshka representations and weight-space merging, outperforming 7.6B baselines on our 6-task Swedish MTEB suite.</p>
           <div class="viz" id="viz-saga"></div>
           <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/sv-embed-saga-v2/blob/main/paper/paper.pdf">Paper (PDF)</a> · <a class="at" data-t="84" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=84s">In the film at 1:24</a></p>
           <p class="src"><a href="https://huggingface.co/naiss-se/sv-embed-saga-v2">sv-embed-saga-v2</a></p>
@@ -133,7 +1269,7 @@
         <div class="fam-body">
           <p class="kicker">Decision models</p>
           <h3 class="fam">Ting</h3>
-          <p class="one">Predicts the outcome of Swedish public-agency cases, and says when it is unsure.</p>
+          <p class="one">Three-tier decision cascade (0.4B, 4B, 31B) for Swedish public-agency cases that outputs calibrated probabilities and escalates uncertain cases to a person.</p>
           <div class="viz" id="viz-ting"></div>
           <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/ting-cascade-v1/blob/main/paper/ting_decision_cascade.pdf">Paper (PDF)</a> · <a class="at" data-t="279" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=279s">In the film at 4:39</a></p>
           <p class="src"><a href="https://huggingface.co/naiss-se/ting-cascade-v1">ting-cascade-v1</a> · <a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a></p>
@@ -151,7 +1287,7 @@
         <div class="fam-body">
           <p class="kicker">Speech recognition</p>
           <h3 class="fam">Tillsammans</h3>
-          <p class="one">Swedish speech to text.</p>
+          <p class="one">Zero-forgetting Swedish speech recognition where two acoustic models transcribe in parallel and Saga checks whether their transcripts mean the same thing.</p>
           <div class="viz" id="viz-asr"></div>
           <p class="src"><a class="paper" href="https://huggingface.co/naiss-se/tillsammans/blob/main/paper/tillsammans_neurips2026.pdf">Paper (PDF)</a> · <a class="at" data-t="408" href="https://www.youtube.com/watch?v=b8cdptY768w&amp;t=408s">In the film at 6:48</a></p>
           <p class="src"><a href="https://huggingface.co/naiss-se/tillsammans">tillsammans</a></p>
@@ -159,7 +1295,7 @@
       </article>
     </div>
 
-    <h3 class="sub">Datasets</h3>
+    <h3 class="sub">Datasets and RL environments</h3>
     <ul class="plain compact data-list">
       <li><a href="https://huggingface.co/datasets/naiss-se/swedish-personas-v3">Swedish Personas</a> <span class="meta">100,000 synthetic people built from Statistics Sweden tables</span></li>
       <li><a href="https://huggingface.co/datasets/naiss-se/swedish-decision-bench-v1">SwedishDecisionBench</a> <span class="meta">5,949 questions from 5 public agencies</span></li>
@@ -168,39 +1304,54 @@
       <li><a href="https://huggingface.co/datasets/naiss-se/sverige-medborgar-index">sverige-medborgar-index</a> <span class="meta">search packs for municipalities and agencies</span></li>
       <li><a href="https://huggingface.co/datasets/naiss-se/reward-sh">reward.sh</a> <span class="meta">training environments for cluster engineering</span></li>
     </ul>
+    <div class="prov">
+      <div>
+        <h3>Supercomputing infrastructure</h3>
+        <p>Models are trained and evaluated on <strong>Berzelius</strong>, funded by the Knut and Alice Wallenberg Foundation and operated by NAISS at the National Supercomputer Centre (NSC), Linköping University, with European foundation-model experiments on <strong>EuroHPC LUMI</strong>.</p>
+      </div>
+      <div>
+        <h3>Funding and open release</h3>
+        <p>This work is funded by the Knut and Alice Wallenberg Foundation (KAW). Weights, datasets, verifiable RL environments and technical reports are published openly at <a href="https://huggingface.co/naiss-se">huggingface.co/naiss-se</a>.</p>
+      </div>
+    </div>
     <p class="note">Scores are the ones reported on each model card. Slides are from the film; diagrams marked schematic are not drawn from data. Hemma and Ting are built with Renaissance Labs.</p>
   </div>
 </section>
 
 <section id="research" class="wrap">
   <h2>Research</h2>
+  <p class="intro">Our core research is in natural language processing and large language models, extending into calibrated decision systems, speech, symbolic music and multimodal evaluation.</p>
   <div class="cards">
     <article>
-      <h3>Dialogue systems</h3>
-      <p>Spoken language understanding, dialogue management, knowledge representation and semantic formalisms for spoken and multi-modal dialogue systems. Domains have included route planning, travel planning, intelligent homes, database search, call routing, troubleshooting, interactive exhibitions and speech-enabled computer games.</p>
+      <h3>Language model post-training and verifiable RL</h3>
+      <p>Post-training open language models for Swedish without catastrophic forgetting (Hemma), code-scored reinforcement learning environments for public statistics, office work and cluster engineering (sv-open-data-rl, svenska-rl, reward.sh), and data-transparent generative models such as SweCTRL-Mini.</p>
     </article>
     <article>
-      <h3>Language in the city</h3>
-      <p>Generating and understanding language in navigation scenarios: how pedestrians describe routes, which landmarks they pick, and how a system resolves a spoken reference to a real place in a real city.</p>
+      <h3>Evaluation, reasoning and domain benchmarks</h3>
+      <p>Auditing where language models reach right answers through faulty mathematical reasoning, high-stakes domain and clinical evaluation (Swedish Medical LLM Benchmark), zero-shot complexity proxies, and automatic reading-comprehension question generation for Swedish (SWE-QUEST).</p>
     </article>
     <article>
-      <h3>Question generation for Swedish</h3>
-      <p>Automatically writing multiple-choice reading comprehension questions from Swedish text, including the wrong answers. Built for teachers of Swedish for immigrants (SFI) and for self-study.</p>
+      <h3>Embeddings, retrieval and calibrated decisions</h3>
+      <p>Compact Swedish representation learning via quality-controlled synthetic data, Matryoshka objectives and weight-space merging (Saga), alongside calibrated multi-tier decision cascades and precedent retrieval that abstain when uncertain (Ting, SwedishDecisionBench).</p>
     </article>
     <article>
-      <h3>Large language models</h3>
-      <p>Where LLMs fail at mathematical reasoning, how to evaluate them in Swedish and in medicine, and data-transparent generative models for Swedish such as SweCTRL-Mini.</p>
+      <h3>Speech, audio and symbolic music</h3>
+      <p>Zero-forgetting dual-model Swedish speech recognition (Tillsammans), generating and editing symbolic music with masked language models, diffusion and LLMs, tuning generators with audio aesthetic rewards, neural guitar synthesis from MIDI, and connecting timbre to text and images.</p>
     </article>
     <article>
-      <h3>Music and audio</h3>
-      <p>Generating and editing symbolic music with masked language models, diffusion and LLMs, tuning a music generator with a reward computed from audio, neural synthesis of guitar from MIDI, and models that connect timbre to text and images.</p>
+      <h3>Multilingual and multimodal evaluation</h3>
+      <p>Evaluating vision-language and video foundation models across languages and regional knowledge (Kaleidoscope, INCLUDE, All Languages Matter), and studying the internal reasoning structure of large language models across languages.</p>
+    </article>
+    <article>
+      <h3>Grounded language and dialogue systems</h3>
+      <p>Spoken language understanding, multi-modal dialogue management, knowledge representation and spatial language grounding in real cities: how pedestrians describe routes, which landmarks they pick, and how systems resolve spoken references to places on the street.</p>
     </article>
   </div>
 </section>
 
 <section id="highlights" class="wrap">
   <h2>Research highlights</h2>
-  <p class="intro">Every paper by the lab's researchers since 1991, by year and research area. Each dot is one paper.</p>
+  <p class="intro">Thirty-five years of publications by the lab's researchers since 1991, from logic programming and spoken dialogue to open foundation models. Each dot is one paper.</p>
   <div class="tl" id="timeline"></div>
 
   <h3 class="sub">Four projects, up close</h3>
@@ -270,12 +1421,16 @@
       <h3>Current</h3>
       <ul class="plain">
         <li>
-          <a href="https://www.kth.se/tmh/speech-communication/funkbot-making-the-city-accessible-1.936725">Language generation and understanding in navigation scenarios</a>
-          <span class="meta">Funded by VR, Vinnova, PTS and Promobilia</span>
+          <a href="#stack">Open Swedish foundation model stack (Hemma, Saga, Ting, Tillsammans)</a>
+          <span class="meta">NAISS · Funded by the Knut and Alice Wallenberg Foundation, with compute on Berzelius (NAISS / NSC) and EuroHPC LUMI</span>
+        </li>
+        <li>
+          <a href="https://www.kth.se/tmh/speech-communication/funkbot-making-the-city-accessible-1.936725">Language generation and understanding in navigation scenarios (FunkBot)</a>
+          <span class="meta">Led by Johan Boye at KTH · Funded by VR, Vinnova, PTS and Promobilia</span>
         </li>
         <li>
           <a href="https://www.csc.kth.se/~jboye/swequest.html">SWE-QUEST: multiple-choice questions from Swedish text</a>
-          <span class="meta">With Stockholm University's Department of Swedish Language and Multilingualism. Funded by Vinnova and Digital Futures</span>
+          <span class="meta">Led by Johan Boye at KTH with Stockholm University's Department of Swedish Language and Multilingualism · Funded by Vinnova and Digital Futures</span>
         </li>
       </ul>
     </div>
@@ -306,7 +1461,7 @@
   </div>
   <p class="note" id="count" aria-live="polite"></p>
   <div id="publist"></div>
-  <p class="note">List compiled from <a href="https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> and <a href="https://www.csc.kth.se/~jboye/publications.html">Johan Boye's publication page</a>, and from <a href="https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en">Birger Moëll's Google Scholar profile</a> (NLP papers only). Project deliverables and duplicate entries are left out.</p>
+  <p class="note">List compiled from <a href="https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> and <a href="https://www.csc.kth.se/~jboye/publications.html">Johan Boye's publication page</a>, and from <a href="https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en">Birger Moëll's</a> (AI and language papers), <a href="https://scholar.google.com/citations?user=eFGMMZYAAAAJ&amp;hl=en">Nicolas Jonason's</a> and <a href="https://scholar.google.com/citations?user=rdlMhXAAAAAJ&hl=en">Fabian Farestam's</a> Google Scholar profiles. Project deliverables and duplicate entries are left out.</p>
 </section>
 
 <section id="people" class="wrap">
@@ -316,7 +1471,7 @@
     <div>
       <h3>Birger Moëll</h3>
       <p class="role">Lead · Director of AI foundation models, NAISS</p>
-      <p>Works on evaluating and training large language models, with a focus on Swedish and the medical domain. PhD from KTH's Division of Speech, Music and Hearing in 2025; also a licensed psychologist.</p>
+      <p>Works on post-training, verifiable reinforcement learning and evaluation for open foundation models, with a focus on Swedish and the medical domain. PhD from KTH's Division of Speech, Music and Hearing in 2025; also a licensed psychologist.</p>
       <p class="plinks">
         <a href="mailto:birger@naiss.se">birger@naiss.se</a> ·
         <a href="https://birgermoell.com">Homepage</a> ·
@@ -330,7 +1485,7 @@
     <img src="assets/johan-boye.jpg" alt="Johan Boye" width="336" height="409">
     <div>
       <h3>Johan Boye</h3>
-      <p class="role">Co-lead · associate professor (docent), KTH</p>
+      <p class="role">Co-lead, NAISS · associate professor (docent), KTH</p>
       <p>Works on spoken and multi-modal dialogue systems, computational text linguistics, question generation and large language models. PhD from Linköping University in 1996 on directional types in logic programming.</p>
       <p class="plinks">
         <a href="https://www.kth.se/profile/jboye">KTH profile</a> ·
@@ -346,6 +1501,9 @@
       <h3>Nicolas Jonason</h3>
       <p class="role">Member of Technical Staff (MTS)</p>
       <p>Works on generative AI for music, symbolic music generation and large language models.</p>
+      <p class="plinks">
+        <a href="https://scholar.google.com/citations?user=eFGMMZYAAAAJ&amp;hl=en">Google Scholar</a>
+      </p>
     </div>
   </article>
   <article class="person">
@@ -353,7 +1511,7 @@
     <div>
       <h3>Fabian Farestam</h3>
       <p class="role">Member of Technical Staff (MTS)</p>
-      <p>Works on evaluating language models across languages and on how they reason. Co-author of the Swedish Medical LLM Benchmark.</p>
+      <p>Works on evaluating language and multimodal foundation models across languages and on how they reason. Co-author of the Swedish Medical LLM Benchmark.</p>
       <p class="plinks">
         <a href="https://scholar.google.com/citations?user=rdlMhXAAAAAJ&hl=en">Google Scholar</a>
       </p>
@@ -377,7 +1535,12 @@
 
 <section id="theses" class="wrap">
   <h2>Student theses</h2>
-  <p>We supervise bachelor's and master's theses in NLP every year. If you are a student looking for a thesis topic, <a href="#contact">get in touch</a>.</p>
+  <p class="intro">We supervise bachelor's and master's theses on foundation models, natural language processing, speech, music and evaluation every year. If you are a student looking for a thesis topic, <a href="#contact">get in touch</a>.</p>
+  <div class="stats" aria-label="Supervision and teaching in numbers">
+    <div><b id="n-msc">53</b><span>student theses since 2020</span></div>
+    <div><b id="n-phd">2</b><span>PhD theses</span></div>
+    <div><b>3</b><span>courses taught by Johan Boye at KTH</span></div>
+  </div>
   <h3 class="sub">Master's theses</h3>
   <div id="msc"></div>
   <h3 class="sub">Bachelor's theses</h3>
@@ -386,6 +1549,7 @@
 
 <section id="teaching" class="wrap">
   <h2>Courses</h2>
+  <p class="intro">University courses in language engineering and information retrieval taught by Johan Boye at KTH.</p>
   <ul class="courses">
     <li><a href="https://www.kth.se/student/kurser/kurs/DD2417?l=en"><b>DD2417</b> Language Engineering</a></li>
     <li><a href="https://www.kth.se/student/kurser/kurs/DD1418?l=en"><b>DD1418</b> Language Engineering with Introduction to Machine Learning</a></li>
@@ -397,18 +1561,17 @@
   <h2>Contact</h2>
   <dl class="contact">
     <dt>Lead</dt><dd>Birger Moëll, <a href="mailto:birger@naiss.se">birger@naiss.se</a>, <a href="https://birgermoell.com">birgermoell.com</a></dd>
-    <dt>Co-lead</dt><dd>Johan Boye, <a href="mailto:jboye@kth.se">jboye@kth.se</a>, <a href="tel:+4687907563">+46 8 790 75 63</a></dd>
+    <dt>Co-lead</dt><dd>Johan Boye (NAISS; also at KTH), <a href="mailto:jboye@kth.se">jboye@kth.se</a>, <a href="tel:+4687907563">+46 8 790 75 63</a></dd>
     <dt>Organisation</dt><dd><a href="https://www.naiss.se/">NAISS</a>, National Academic Infrastructure for Supercomputing in Sweden</dd>
-    <dt>Teaching and theses</dt><dd>KTH, <a href="https://www.kth.se/tmh">Division of Speech, Music and Hearing</a>, <a href="https://www.kth.se/eecs">School of Electrical Engineering and Computer Science</a></dd>
-    <dt>Visiting address, KTH</dt><dd>Lindstedtsvägen 24, floor 5, Stockholm</dd>
-    <dt>Postal address, KTH</dt><dd>KTH, 100 44 Stockholm, Sweden</dd>
+    <dt>Open models</dt><dd><a href="https://huggingface.co/naiss-se">huggingface.co/naiss-se</a></dd>
+    <dt>Johan Boye's KTH office</dt><dd>Lindstedtsvägen 24, floor 5, <a href="https://www.kth.se/tmh">Division of Speech, Music and Hearing</a>, KTH, 100 44 Stockholm</dd>
   </dl>
 </section>
 
 </main>
 
 <footer class="wrap foot">
-  <p>NLP at NAISS. Paper and thesis lists are compiled from public KTH pages, DiVA and Google Scholar.</p>
+  <p>Foundation Models at NAISS · Funded by the Knut and Alice Wallenberg Foundation (KAW) · Compute on Berzelius (NAISS / NSC). Paper and thesis lists are compiled from public KTH pages, DiVA and Google Scholar.</p>
 </footer>
 
 <script src="assets/data.js"></script>
