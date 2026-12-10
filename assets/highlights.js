@@ -169,11 +169,11 @@
     legend: ['Solved accurately (93%)', 'Reasoning errors audited (7%)']
   });
 
-  // Salazar, …, Farestam et al. 2026 (ICLR, Kaleidoscope): 20,911 authentic in-language exam questions
-  bars('viz-kaleido', [
-    ['Kaleidoscope exams', [11459, 9452], '20,911']
-  ], 20911, {
-    legend: ['Visual reasoning (11,459 · 55%)', 'Text-only exams (9,452 · 45%)']
+  // Romanou, …, Farestam et al. 2025 (ICLR 2025, INCLUDE): 197,243 local exam QA pairs (22,637 INCLUDE-base)
+  bars('viz-include', [
+    ['INCLUDE suite', [22637, 174606], '197,243']
+  ], 197243, {
+    legend: ['INCLUDE-base curated MCQs (22,637)', 'Full regional exam pool (197,243 total)']
   });
 
   /* ---- NAISS models: scores as reported on each Hugging Face model card ---- */

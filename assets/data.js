@@ -133,7 +133,7 @@ window.DATA={
    "a": "A Romanou, N Foroutan, A Sotnikova, …, F Farestam, et al. (59 authors)",
    "v": "International Conference on Learning Representations (ICLR)",
    "y": 2025,
-   "u": "https://arxiv.org/abs/2411.19799",
+   "u": "https://proceedings.iclr.cc/paper_files/paper/2025/file/ced46a50befedcb884ccf0cbe8c3ad23-Paper-Conference.pdf",
    "k": "llm"
   },
   {
