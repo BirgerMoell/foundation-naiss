@@ -201,6 +201,14 @@ window.DATA={
    "k": "llm"
   },
   {
+   "t": "Linguistic markers in writing across neurodegenerative disorders",
+   "a": "F Sand Aronsson",
+   "v": "Doctoral thesis, Karolinska Institutet",
+   "y": 2026,
+   "u": "https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672",
+   "k": "llm"
+  },
+  {
    "t": "Harm reduction strategies for thoughtful use of large language models in the medical domain: perspectives for patients and clinicians",
    "a": "B Moëll, F Sand Aronsson",
    "v": "Journal of Medical Internet Research 27, e75849",
