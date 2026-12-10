@@ -299,3 +299,5 @@ mark.r2 { background: color-mix(in srgb, var(--s2) 28%, transparent); }
 
 .person .avatar { aspect-ratio: 3 / 4; }
 @media (max-width: 780px) { .person .avatar { max-width: 320px; } }
+
+.cards article:last-child:nth-child(odd) { grid-column: 1 / -1; }
