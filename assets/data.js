@@ -2,6 +2,54 @@
 window.DATA={
  "pubs": [
   {
+   "t": "Kaleidoscope: In-language exams for massively multilingual vision evaluation",
+   "a": "I Salazar, MF Burda, SB Islam, AS Moakhar, S Singh, F Farestam, et al. (45 authors)",
+   "v": "International Conference on Learning Representations (ICLR)",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2504.07072",
+   "k": "llm"
+  },
+  {
+   "t": "Reasoning structure of large language models",
+   "a": "F Berdoz, LA Lanzendörfer, F Farestam, R Wattenhofer",
+   "v": "arXiv:2606.03883",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2606.03883",
+   "k": "llm"
+  },
+  {
+   "t": "A culturally-diverse multilingual multimodal video benchmark & model",
+   "a": "BS Shafique, A Vayani, M Maaz, …, F Farestam, et al. (29 authors)",
+   "v": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2506.07032",
+   "k": "llm"
+  },
+  {
+   "t": "INCLUDE: Evaluating multilingual language understanding with regional knowledge",
+   "a": "A Romanou, N Foroutan, A Sotnikova, …, F Farestam, et al. (59 authors)",
+   "v": "International Conference on Learning Representations (ICLR)",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2411.19799",
+   "k": "llm"
+  },
+  {
+   "t": "All languages matter: Evaluating LMMs on culturally diverse 100 languages",
+   "a": "A Vayani, D Dissanayake, H Watawana, …, F Farestam, et al. (69 authors)",
+   "v": "Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2411.16508",
+   "k": "llm"
+  },
+  {
+   "t": "Unattainability of common knowledge in asymmetric games with imperfect information",
+   "a": "F Farestam, D Gurov",
+   "v": "arXiv:2501.04199",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2501.04199",
+   "k": "logic"
+  },
+  {
    "t": "Hemma: Direct verifiable reinforcement learning and sovereign post-training for Swedish language models",
    "a": "B Moëll, The NAISS Model Training Team",
    "v": "NAISS technical report",
