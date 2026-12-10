@@ -1332,7 +1332,7 @@
     </article>
     <article>
       <h3>Clinical AI and neurological language</h3>
-      <p>Evaluating medical reasoning and clinical safety in Swedish healthcare (Swedish Medical LLM Benchmark, harm-reduction frameworks), linguistic and syntactic markers in neurodegenerative disorders and dementia assessment, and language models for mental-health measurement.</p>
+      <p>Evaluating Swedish clinical knowledge and RAG (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Swedish Medical LLM Benchmark</a>), auditing diagnostic failure modes in reasoning models (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full">DeepSeek R1 medical reasoning</a>), clinical harm-reduction frameworks, and automated linguistic and speech markers in neurodegenerative disorders and mental health.</p>
     </article>
     <article>
       <h3>Reasoning, multilingual and multimodal evaluation</h3>
@@ -1354,7 +1354,7 @@
   <p class="intro">Thirty-five years of publications by the lab's researchers since 1991, from logic programming and spoken dialogue to open foundation models. Each dot is one paper.</p>
   <div class="tl" id="timeline"></div>
 
-  <h3 class="sub">Selected studies, up close</h3>
+  <h3 class="sub">Language, multimodal and grounding, up close</h3>
   <div class="stories">
     <article class="story">
       <p class="kicker">Large language models · 2025</p>
@@ -1365,12 +1365,20 @@
       <p class="src"><a href="https://arxiv.org/abs/2502.11574">Boye &amp; Moëll, Large language models and mathematical reasoning failures</a></p>
     </article>
     <article class="story">
-      <p class="kicker">Clinical AI · 2025</p>
-      <h3>Would a language model pass the Swedish medical exam?</h3>
-      <p>The Swedish Medical LLM Benchmark has 2,665 questions in Swedish from four sources. One of them is the Swedish Medical Doctors Test, with 535 questions and a pass mark of 60.</p>
-      <div class="viz" id="viz-smlb"></div>
-      <p class="finding">Twelve of the seventeen set-ups passed. Giving Gemini 2.5 Flash access to reference texts (RAG) lifted it from 52 to 66, over the pass mark.</p>
-      <p class="src"><a href="https://doi.org/10.3389/frai.2025.1557920">Moëll, Farestam &amp; Beskow, Swedish Medical LLM Benchmark</a></p>
+      <p class="kicker">Multimodal evaluation · ICLR 2026</p>
+      <h3>Testing vision-language models on native exams across 18 languages</h3>
+      <p>Most multilingual vision benchmarks translate English questions, erasing regional and linguistic context. Kaleidoscope collects real academic exams written natively in each language.</p>
+      <div class="viz">
+        <div id="viz-kaleido"></div>
+        <dl class="tiles">
+          <div><dt>20,911</dt><dd>exam questions</dd></div>
+          <div><dt>18</dt><dd>languages</dd></div>
+          <div><dt>8</dt><dd>language families</dd></div>
+          <div><dt>14</dt><dd>subjects</dd></div>
+        </dl>
+      </div>
+      <p class="finding">Even frontier vision-language models drop sharply on lower-resource languages and culturally grounded visual reasoning when evaluated on native exams rather than translated English tests.</p>
+      <p class="src"><a href="https://arxiv.org/abs/2504.07072">Salazar, …, Farestam et al., Kaleidoscope (ICLR 2026)</a></p>
     </article>
     <article class="story">
       <p class="kicker">Question generation · 2024</p>
@@ -1415,6 +1423,38 @@
 
   <h3 class="sub" id="clinical-highlights">Clinical AI, up close</h3>
   <div class="stories">
+    <article class="story">
+      <p class="kicker">Clinical AI · Frontiers in AI · 2025</p>
+      <h3>Would a language model pass the Swedish medical exam?</h3>
+      <p>The Swedish Medical LLM Benchmark has 2,665 questions in Swedish from four sources. One of them is the Swedish Medical Doctors Test, with 535 questions and a pass mark of 60.</p>
+      <div class="viz" id="viz-smlb"></div>
+      <p class="finding">Twelve of the seventeen set-ups passed. Giving Gemini 2.5 Flash access to reference texts (RAG) lifted it from 52 to 66, over the pass mark.</p>
+      <p class="src"><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Moëll, Farestam &amp; Beskow, Swedish Medical LLM Benchmark</a></p>
+    </article>
+    <article class="story">
+      <p class="kicker">Clinical AI · Frontiers in AI · 2025</p>
+      <h3>How does a reasoning model think through 100 clinical cases?</h3>
+      <p>DeepSeek R1 was evaluated on 100 diverse MedQA clinical cases, with every chain-of-thought reasoning trace audited qualitatively for clinical judgment and diagnostic failure modes.</p>
+      <div class="viz">
+        <div id="viz-r1med"></div>
+        <p class="lbl" style="margin-top:14px">Six recurring failure modes in missed cases</p>
+        <ul class="err-tags">
+          <li>Anchoring bias</li>
+          <li>Conflicting clinical data</li>
+          <li>Overthinking loops</li>
+          <li>Unexplored differentials</li>
+          <li>Premature treatment</li>
+          <li>Knowledge gaps</li>
+        </ul>
+        <dl class="tiles three">
+          <div><dt>93%</dt><dd>diagnostic accuracy</dd></div>
+          <div><dt>100</dt><dd>traces audited</dd></div>
+          <div><dt>&gt;5,000 chars</dt><dd>linked to error</dd></div>
+        </dl>
+      </div>
+      <p class="finding">While the model solved 93 of 100 cases, trace length exposed a clinical red flag: concise traces (&lt;5,000 characters) were reliable, whereas sprawling chains signaled overthinking loops or post-hoc rationalization of an anchored misdiagnosis.</p>
+      <p class="src"><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full">Moëll, Sand Aronsson &amp; Akbar, Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1</a></p>
+    </article>
     <article class="story">
       <p class="kicker">Clinical AI · 2021–2026</p>
       <h3>What written syntax reveals about early cognitive decline</h3>
@@ -1467,6 +1507,10 @@
         <li>
           <a href="#stack">Open Swedish foundation model stack (Hemma, Saga, Ting, Tillsammans)</a>
           <span class="meta">NAISS · Funded by the Knut and Alice Wallenberg Foundation, with compute on Berzelius (NAISS / NSC) and EuroHPC LUMI</span>
+        </li>
+        <li>
+          <a href="#clinical-highlights">Clinical AI: Swedish Medical LLM Benchmark, medical reasoning &amp; neurological language</a>
+          <span class="meta">Evaluating Swedish clinical benchmarks, reasoning traces and speech/language biomarkers across healthcare and neurodegenerative disorders</span>
         </li>
         <li>
           <a href="https://www.kth.se/tmh/speech-communication/funkbot-making-the-city-accessible-1.936725">Language generation and understanding in navigation scenarios (FunkBot)</a>

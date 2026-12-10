@@ -229,7 +229,7 @@ window.DATA={
    "a": "B Moëll, F Farestam, J Beskow",
    "v": "Frontiers in Artificial Intelligence 8, 1557920",
    "y": 2025,
-   "u": "https://doi.org/10.3389/frai.2025.1557920",
+   "u": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full",
    "k": "clinical"
   },
   {
@@ -245,7 +245,7 @@ window.DATA={
    "a": "B Moëll, F Sand Aronsson, S Akbar",
    "v": "Frontiers in Artificial Intelligence 8, 1616145",
    "y": 2025,
-   "u": "https://doi.org/10.3389/frai.2025.1616145",
+   "u": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full",
    "k": "clinical"
   },
   {

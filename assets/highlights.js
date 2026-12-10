@@ -162,6 +162,20 @@
     note: 'Mean squared error on syllable rate across 16 recordings. Lower is better.'
   });
 
+  // Moëll, Sand Aronsson & Akbar 2025 (Frontiers in AI 8, 1616145): DeepSeek R1 on 100 MedQA clinical cases
+  bars('viz-r1med', [
+    ['100 clinical cases', [93, 7], '93 + 7']
+  ], 100, {
+    legend: ['Solved accurately (93%)', 'Reasoning errors audited (7%)']
+  });
+
+  // Salazar, …, Farestam et al. 2026 (ICLR, Kaleidoscope): 20,911 authentic in-language exam questions
+  bars('viz-kaleido', [
+    ['Kaleidoscope exams', [11459, 9452], '20,911']
+  ], 20911, {
+    legend: ['Visual reasoning (11,459 · 55%)', 'Text-only exams (9,452 · 45%)']
+  });
+
   /* ---- NAISS models: scores as reported on each Hugging Face model card ---- */
   function own(rows, digits) {
     return rows.map(function (r) { return [r[0], [r[1]], r[1].toFixed(digits), r[2]]; });
