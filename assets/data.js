@@ -2,6 +2,109 @@
 window.DATA={
  "pubs": [
   {
+   "t": "SMART: Tuning a symbolic music generation system with an audio domain aesthetic reward",
+   "a": "N Jonason, L Casini, BLT Sturm",
+   "v": "AI Music Creativity (AIMC)",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2504.16839",
+   "k": "music"
+  },
+  {
+   "t": "Exploring the expressive space of an articulatory vocal model using quality-diversity optimization with multimodal embeddings",
+   "a": "J Grouwels, N Jonason, BLT Sturm",
+   "v": "Genetic and Evolutionary Computation Conference (GECCO)",
+   "y": 2025,
+   "u": "https://doi.org/10.1145/3712256.3726313",
+   "k": "music"
+  },
+  {
+   "t": "SYMPLEX: Controllable symbolic music generation using simplex diffusion with vocabulary priors",
+   "a": "N Jonason, L Casini, BLT Sturm",
+   "v": "arXiv:2405.12666",
+   "y": 2024,
+   "u": "https://arxiv.org/abs/2405.12666",
+   "k": "music"
+  },
+  {
+   "t": "Steer-by-prior editing of symbolic music loops",
+   "a": "N Jonason, L Casini, BLT Sturm",
+   "v": "ECML PKDD workshops",
+   "y": 2024,
+   "u": "https://arxiv.org/abs/2408.02434",
+   "k": "music"
+  },
+  {
+   "t": "Applying textual inversion to control and personalize text-to-music models",
+   "a": "C Thomé, BLT Sturm, J Pertoft, N Jonason",
+   "v": "ECML PKDD workshops",
+   "y": 2024,
+   "u": "https://doi.org/10.1007/978-3-032-25305-7_31",
+   "k": "music"
+  },
+  {
+   "t": "Investigating the viability of masked language modeling for symbolic music generation in abc-notation",
+   "a": "L Casini, N Jonason, BLT Sturm",
+   "v": "EvoMUSART",
+   "y": 2024,
+   "u": "https://doi.org/10.1007/978-3-031-56992-0_6",
+   "k": "music"
+  },
+  {
+   "t": "Sparks of musical AGI? Challenges and perspectives in music co-creation with LLMs",
+   "a": "L Casini, N Jonason, BLT Sturm",
+   "v": "AI Music Creativity (AIMC)",
+   "y": 2024,
+   "k": "music"
+  },
+  {
+   "t": "Retrieval augmented generation of symbolic music with LLMs",
+   "a": "N Jonason, L Casini, C Thomé, BLT Sturm",
+   "v": "arXiv:2311.10384",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2311.10384",
+   "k": "music"
+  },
+  {
+   "t": "DDSP-based neural waveform synthesis of polyphonic guitar performance from string-wise MIDI input",
+   "a": "N Jonason, X Wang, E Cooper, L Juvela, BL Sturm, J Yamagishi",
+   "v": "arXiv:2309.07658",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2309.07658",
+   "k": "music"
+  },
+  {
+   "t": "Exploring softly masked language modelling for controllable symbolic music generation",
+   "a": "N Jonason, BL Sturm",
+   "v": "arXiv:2305.03530",
+   "y": 2023,
+   "u": "https://arxiv.org/abs/2305.03530",
+   "k": "music"
+  },
+  {
+   "t": "Audio latent space cartography",
+   "a": "N Jonason, BL Sturm",
+   "v": "arXiv:2212.02610",
+   "y": 2022,
+   "u": "https://arxiv.org/abs/2212.02610",
+   "k": "music"
+  },
+  {
+   "t": "TimbreCLIP: Connecting timbre to text and images",
+   "a": "N Jonason, BL Sturm",
+   "v": "arXiv:2211.11225",
+   "y": 2022,
+   "u": "https://arxiv.org/abs/2211.11225",
+   "k": "music"
+  },
+  {
+   "t": "The control-synthesis approach for making expressive and controllable neural music synthesizers",
+   "a": "N Jonason, BL Sturm, C Thomé",
+   "v": "AI Music Creativity (AIMC)",
+   "y": 2020,
+   "u": "https://doi.org/10.5281/zenodo.4285384",
+   "k": "music"
+  },
+  {
    "t": "Kaleidoscope: In-language exams for massively multilingual vision evaluation",
    "a": "I Salazar, MF Burda, SB Islam, AS Moakhar, S Singh, F Farestam, et al. (45 authors)",
    "v": "International Conference on Learning Representations (ICLR)",

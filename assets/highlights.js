@@ -13,7 +13,8 @@
     { k: 'dialogue', label: 'Dialogue systems' },
     { k: 'city', label: 'Language in the city' },
     { k: 'qg', label: 'Question generation and Swedish text' },
-    { k: 'llm', label: 'Large language models' }
+    { k: 'llm', label: 'Large language models' },
+    { k: 'music', label: 'Music and audio' }
   ];
   var years = D.pubs.map(function (p) { return p.y; });
   var y0 = Math.min.apply(null, years), y1 = Math.max.apply(null, years);
