@@ -288,3 +288,11 @@ mark.r2 { background: color-mix(in srgb, var(--s2) 28%, transparent); }
   .person.wide { grid-template-columns: 1fr; }
   .person.wide img { max-width: 320px; }
 }
+
+/* all person cards share one photo size */
+.person { grid-template-columns: 280px 1fr; }
+.person img { aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; }
+@media (max-width: 780px) {
+  .person { grid-template-columns: 1fr; }
+  .person img { max-width: 320px; }
+}
