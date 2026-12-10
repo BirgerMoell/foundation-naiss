@@ -281,3 +281,10 @@ mark.r2 { background: color-mix(in srgb, var(--s2) 28%, transparent); }
   .film { margin-bottom: 40px; }
   .film-poster .play { left: 12px; bottom: 12px; font-size: 0.85rem; }
 }
+
+/* a person card with a larger, uncropped photo */
+.person.wide { grid-template-columns: 280px 1fr; }
+@media (max-width: 780px) {
+  .person.wide { grid-template-columns: 1fr; }
+  .person.wide img { max-width: 320px; }
+}
