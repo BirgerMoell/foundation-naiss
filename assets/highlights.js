@@ -14,6 +14,7 @@
     { k: 'city', label: 'Language in the city' },
     { k: 'qg', label: 'Question generation and Swedish text' },
     { k: 'llm', label: 'Language and foundation models' },
+    { k: 'clinical', label: 'Clinical and medical AI' },
     { k: 'music', label: 'Music and audio' }
   ];
   var years = D.pubs.map(function (p) { return p.y; });
@@ -150,6 +151,15 @@
   ].map(function (r) { return [r[0], [r[1]], r[1].toFixed(1)]; }), 100, {
     mark: { at: 60, label: 'Pass mark 60' },
     note: 'Score on the Swedish Medical Doctors Test, % correct.'
+  });
+
+  // Moëll & Sand Aronsson 2025 (Acta Logopaedica 2): Pataka test syllable-rate MSE vs ground truth (16 recordings)
+  bars('viz-pataka', [
+    ['Wav2Vec2 + alignment', [0.07], '0.07', true],
+    ['Human SLP raters (mean of 3)', [1.18], '1.18', false]
+  ], 1.4, {
+    own: true,
+    note: 'Mean squared error on syllable rate across 16 recordings. Lower is better.'
   });
 
   /* ---- NAISS models: scores as reported on each Hugging Face model card ---- */

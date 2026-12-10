@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://birgermoell.github.io/foundation-naiss/">
 <meta property="og:title" content="Foundation Models at NAISS">
 <meta property="og:description" content="Open Swedish language models (Hemma), embeddings (Saga), calibrated decision cascades (Ting) and speech recognition (Tillsammans), trained on Berzelius at NAISS.">
-<meta property="og:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png?v=3">
+<meta property="og:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png?v=4">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Foundation Models at NAISS">
 <meta name="twitter:description" content="Open Swedish language models (Hemma), embeddings (Saga), calibrated decision cascades (Ting) and speech recognition (Tillsammans), trained on Berzelius at NAISS.">
-<meta name="twitter:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png?v=3">
+<meta name="twitter:image" content="https://birgermoell.github.io/foundation-naiss/assets/og.png?v=4">
 <meta name="twitter:image:alt" content="Foundation Models at NAISS — Open foundation models, rooted in language: Hemma, Saga, Ting and Tillsammans benchmark cards alongside the Sweden NAISS supercomputing map.">
 <meta name="theme-color" content="#12233a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b3a5c'/%3E%3Ctext x='16' y='21.5' font-family='Georgia,serif' font-weight='bold' font-size='14' fill='%23fff' text-anchor='middle'%3EFM%3C/text%3E%3C/svg%3E">
@@ -73,7 +73,7 @@
         <div><b>15</b><span>open models</span></div>
         <div><b>7</b><span>datasets &amp; RL suites</span></div>
         <div><b>100%</b><span>open weights &amp; reports</span></div>
-        <div><b id="n-pubs">97</b><span>research papers</span></div>
+        <div><b id="n-pubs">103</b><span>research papers</span></div>
       </div>
     </div>
     <div class="hero-map">
@@ -1354,7 +1354,7 @@
   <p class="intro">Thirty-five years of publications by the lab's researchers since 1991, from logic programming and spoken dialogue to open foundation models. Each dot is one paper.</p>
   <div class="tl" id="timeline"></div>
 
-  <h3 class="sub">Four projects, up close</h3>
+  <h3 class="sub">Selected studies, up close</h3>
   <div class="stories">
     <article class="story">
       <p class="kicker">Large language models · 2025</p>
@@ -1410,6 +1410,50 @@
       </div>
       <p class="finding">The corpus, SpaceRef, was used to train models that work out which object a pedestrian means, and models that pick the landmark a person would choose when giving directions.</p>
       <p class="src"><a href="https://www.csc.kth.se/~jboye/publications/spaceref.pdf">Götze &amp; Boye, SpaceRef: a corpus of street-level geographic descriptions</a></p>
+    </article>
+  </div>
+
+  <h3 class="sub" id="clinical-highlights">Clinical AI, up close</h3>
+  <div class="stories">
+    <article class="story">
+      <p class="kicker">Clinical AI · 2021–2026</p>
+      <h3>What written syntax reveals about early cognitive decline</h3>
+      <p>Automated Swedish dependency parsers measure how far apart grammatically linked words sit in a patient's writing (Average Dependency Distance, ADD) alongside written productivity.</p>
+      <div class="viz" id="viz-syntax">
+        <p class="lbl">Syntactic dependency distance (schematic Swedish example)</p>
+        <svg class="dep-svg" viewBox="0 0 420 84" role="img" aria-label="Universal Dependencies arcs linking Boken across a relative clause to försvann to illustrate Average Dependency Distance">
+          <path d="M44,46 C44,6 356,6 356,46" fill="none" stroke="var(--cobalt)" stroke-width="1.8"/>
+          <path d="M44,46 C44,18 258,18 258,46" fill="none" stroke="var(--cobalt)" stroke-width="1.4" stroke-dasharray="3 2.5"/>
+          <path d="M118,46 C118,24 258,24 258,46" fill="none" stroke="var(--s6)" stroke-width="1.5"/>
+          <path d="M192,46 C192,31 258,31 258,46" fill="none" stroke="var(--s6)" stroke-width="1.5"/>
+          <circle cx="44" cy="46" r="3" fill="var(--cobalt)"/>
+          <circle cx="118" cy="46" r="2.6" fill="var(--s6)"/>
+          <circle cx="192" cy="46" r="2.6" fill="var(--s6)"/>
+          <circle cx="258" cy="46" r="2.8" fill="var(--cobalt)"/>
+          <circle cx="356" cy="46" r="3" fill="var(--cobalt)"/>
+          <text x="44" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">Boken</text>
+          <text x="118" y="66" text-anchor="middle" font-size="12.5" fill="var(--muted)" font-family="Georgia,serif">som</text>
+          <text x="192" y="66" text-anchor="middle" font-size="12.5" fill="var(--muted)" font-family="Georgia,serif">hon</text>
+          <text x="258" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">läste</text>
+          <text x="356" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">försvann</text>
+          <text x="200" y="13" text-anchor="middle" font-size="9.5" fill="var(--cobalt)" font-weight="600">long dependency span (nsubj)</text>
+        </svg>
+        <dl class="tiles three">
+          <div><dt>114</dt><dd>memory-clinic patients</dd></div>
+          <div><dt>AD · FTD · ALS</dt><dd>cohorts studied</dd></div>
+          <div><dt>ADD</dt><dd>dependency distance</dd></div>
+        </dl>
+      </div>
+      <p class="finding">Across 114 memory-clinic patients (subjective impairment, mild cognitive impairment and Alzheimer's disease), lower syntactic complexity tracked cognitive impairment. Subsequent studies extended written markers to presymptomatic frontotemporal dementia and ALS.</p>
+      <p class="src"><a href="https://doi.org/10.1080/02687038.2020.1742282">Sand Aronsson et al., Aphasiology (2021)</a> · <a href="https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672">Doctoral thesis, KI (2026)</a></p>
+    </article>
+    <article class="story">
+      <p class="kicker">Clinical AI · 2025</p>
+      <h3>Timing a motor-speech exam with audio foundation models</h3>
+      <p>In the clinical Pataka test (oral diadochokinesis), patients rapidly repeat the syllables <em>pa-ta-ka</em> to assess motor-speech disorders. Manual timing by clinicians is slow and varies across raters.</p>
+      <div class="viz" id="viz-pataka"></div>
+      <p class="finding">Combining Wav2Vec2 speech representations with temporal syllable alignment reached a mean squared error of 0.07 against ground truth across 16 recordings, compared with 1.18 across three human speech-language pathologists.</p>
+      <p class="src"><a href="https://doi.org/10.58986/al.2025.41035">Moëll &amp; Sand Aronsson, Automatic evaluation of the Pataka test</a></p>
     </article>
   </div>
 </section>

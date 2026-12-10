@@ -206,7 +206,15 @@ window.DATA={
    "v": "Doctoral thesis, Karolinska Institutet",
    "y": 2026,
    "u": "https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672",
-   "k": "llm"
+   "k": "clinical"
+  },
+  {
+   "t": "Grammatical complexity and productivity in written text in presymptomatic frontotemporal dementia: a repeated measures study",
+   "a": "F Sand Aronsson, L Öijerstedt, V Jelic, R Östling, P Östberg, C Graff",
+   "v": "International Journal of Speech-Language Pathology, 1-11",
+   "y": 2026,
+   "u": "https://doi.org/10.1080/17549507.2025.2602580",
+   "k": "clinical"
   },
   {
    "t": "Harm reduction strategies for thoughtful use of large language models in the medical domain: perspectives for patients and clinicians",
@@ -214,7 +222,7 @@ window.DATA={
    "v": "Journal of Medical Internet Research 27, e75849",
    "y": 2025,
    "u": "https://doi.org/10.2196/75849",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Swedish Medical LLM Benchmark: development and evaluation of a framework for assessing large language models in the Swedish medical domain",
@@ -222,7 +230,7 @@ window.DATA={
    "v": "Frontiers in Artificial Intelligence 8, 1557920",
    "y": 2025,
    "u": "https://doi.org/10.3389/frai.2025.1557920",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Journaling with large language models: a novel UX paradigm for AI-driven personal health management",
@@ -230,7 +238,7 @@ window.DATA={
    "v": "Frontiers in Artificial Intelligence 8, 1567580",
    "y": 2025,
    "u": "https://doi.org/10.3389/frai.2025.1567580",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1",
@@ -238,7 +246,7 @@ window.DATA={
    "v": "Frontiers in Artificial Intelligence 8, 1616145",
    "y": 2025,
    "u": "https://doi.org/10.3389/frai.2025.1616145",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "High-accuracy prediction of mental health scores from English BERT embeddings trained on LLM-generated synthetic self-reports: a synthetic-only method development study",
@@ -246,7 +254,39 @@ window.DATA={
    "v": "Frontiers in Digital Health 7, 1694464",
    "y": 2025,
    "u": "https://doi.org/10.3389/fdgth.2025.1694464",
-   "k": "llm"
+   "k": "clinical"
+  },
+  {
+   "t": "An international core outcome set for primary progressive aphasia (COS-PPA): consensus-based recommendations for communication interventions across research and clinical settings",
+   "a": "A Volkmer, EV Alves, H Bar-Zeev, E Barbieri, P Battista, A Beales, …, F Sand Aronsson, et al.",
+   "v": "Alzheimer's & Dementia 21 (1), e14362",
+   "y": 2025,
+   "u": "https://doi.org/10.1002/alz.14362",
+   "k": "clinical"
+  },
+  {
+   "t": "Automatic evaluation of the Pataka test using machine learning and audio signal processing",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "Acta Logopaedica 2",
+   "y": 2025,
+   "u": "https://doi.org/10.58986/al.2025.41035",
+   "k": "clinical"
+  },
+  {
+   "t": "The order in speech disorder: a scoping review of state of the art machine learning methods for clinical speech classification",
+   "a": "B Moëll, F Sand Aronsson, P Östberg, J Beskow",
+   "v": "arXiv:2503.04802",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2503.04802",
+   "k": "clinical"
+  },
+  {
+   "t": "Voice cloning for dysarthric speech synthesis: addressing data scarcity in speech-language pathology",
+   "a": "B Moëll, F Sand Aronsson",
+   "v": "arXiv:2503.01266",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2503.01266",
+   "k": "clinical"
   },
   {
    "t": "The role of large language models in clinical psychology: current applications, efficacy, challenges, and future directions",
@@ -254,7 +294,7 @@ window.DATA={
    "v": "OSF Preprints",
    "y": 2025,
    "u": "",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Explainable AI for cognitive assessment: a reasoning LLM framework for dementia classification using Cookie Theft test transcripts",
@@ -262,7 +302,7 @@ window.DATA={
    "v": "SSRN 5200168",
    "y": 2025,
    "u": "https://doi.org/10.2139/ssrn.5200168",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Evaluation of artificial intelligence in the medical domain: speech, language and applications",
@@ -270,7 +310,7 @@ window.DATA={
    "v": "PhD thesis, KTH Royal Institute of Technology",
    "y": 2025,
    "u": "https://kth.diva-portal.org/smash/get/diva2:2007130/FULLTEXT04.pdf",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "Generation and evaluation of multiple-choice reading comprehension questions for Swedish",
@@ -310,7 +350,7 @@ window.DATA={
    "v": "arXiv:2405.09300",
    "y": 2024,
    "u": "https://arxiv.org/abs/2405.09300",
-   "k": "llm"
+   "k": "clinical"
   },
   {
    "t": "EMBRACE: evaluation and modifications for boosting RACE",
@@ -351,6 +391,14 @@ window.DATA={
    "y": 2022,
    "u": "https://www.csc.kth.se/~jboye/publications/textinator.pdf",
    "k": "qg"
+  },
+  {
+   "t": "Is cognitive impairment associated with reduced syntactic complexity in writing? Evidence from automated text analysis",
+   "a": "F Sand Aronsson, M Kuhlmann, V Jelic, P Östberg",
+   "v": "Aphasiology 35 (7), 900-913",
+   "y": 2021,
+   "u": "https://doi.org/10.1080/02687038.2020.1742282",
+   "k": "clinical"
   },
   {
    "t": "Minor changes make a difference: a case study on the consistency of UD-based dependency parsers",
