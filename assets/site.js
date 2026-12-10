@@ -50,9 +50,9 @@
     var box = document.getElementById('publist');
     box.textContent = '';
     document.getElementById('count').textContent =
-      rows.length === D.pubs.length ? rows.length + ' publications' : rows.length + ' of ' + D.pubs.length + ' publications';
+      rows.length === D.pubs.length ? rows.length + ' papers' : rows.length + ' of ' + D.pubs.length + ' papers';
     if (!rows.length) {
-      box.appendChild(el('p', 'empty', 'No publications match that search.'));
+      box.appendChild(el('p', 'empty', 'No papers match that search.'));
       return;
     }
     box.appendChild(byYear(rows, function (p) {

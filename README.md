@@ -4,6 +4,6 @@ Website for the national lab for language technology at NAISS, the National Acad
 
 Live site: https://birgermoell.github.io/nlp-naiss/
 
-Plain static HTML, CSS and JavaScript, no build step. Publications and theses live in `assets/data.js`; people and text are in `index.html`.
+Plain static HTML, CSS and JavaScript, no build step. Papers and theses live in `assets/data.js`; people and text are in `index.html`.
 
-Publication and thesis lists are compiled from public KTH pages, DiVA and Google Scholar.
+Paper and thesis lists are compiled from public KTH pages, DiVA and Google Scholar.
