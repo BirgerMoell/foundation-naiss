@@ -161,6 +161,62 @@ window.DATA={
    "k": "llm"
   },
   {
+   "t": "MEMENTO: Memory-guided memetic code-as-policy evolution",
+   "a": "A Sygkounas, V Aregbede, A Loutfi, A Persson",
+   "v": "arXiv:2607.22832",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2607.22832",
+   "k": "llm"
+  },
+  {
+   "t": "Evolutionary discovery of reinforcement learning algorithms via large language models",
+   "a": "A Sygkounas, A Loutfi, A Persson",
+   "v": "Genetic and Evolutionary Computation Conference (GECCO)",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.28416",
+   "k": "llm"
+  },
+  {
+   "t": "COvolve: Adversarial co-evolution of large-language-model-generated policies and environments via two-player zero-sum game",
+   "a": "A Sygkounas, R Hazra, A Persson, P Zuidberg Dos Martires, A Loutfi",
+   "v": "Genetic and Evolutionary Computation Conference (GECCO)",
+   "y": 2026,
+   "u": "https://arxiv.org/abs/2603.28386",
+   "k": "llm"
+  },
+  {
+   "t": "REvolve+: Policy-as-code evolution for autonomous driving",
+   "a": "A Sygkounas, A Persson, A Loutfi",
+   "v": "IEEE Intelligent Vehicles Symposium (IV), 1198-1205",
+   "y": 2026,
+   "u": "https://dblp.org/pid/340/3281.html",
+   "k": "llm"
+  },
+  {
+   "t": "Towards scalable transcription of Swedish archival collections: an ongoing study at Isof",
+   "a": "V Kulish",
+   "v": "Swedish Language Technology Conference (SLTC)",
+   "y": 2026,
+   "u": "",
+   "k": "qg"
+  },
+  {
+   "t": "Evaluating modular retrieval-augmented generation: a case study on the Språkrådet language advice corpus",
+   "a": "V Kulish",
+   "v": "Master's thesis, Department of Linguistics, Stockholm University",
+   "y": 2026,
+   "u": "https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2075387",
+   "k": "llm"
+  },
+  {
+   "t": "REvolve: Reward evolution with large language models using human feedback",
+   "a": "R Hazra, A Sygkounas, A Persson, A Loutfi, P Zuidberg Dos Martires",
+   "v": "International Conference on Learning Representations (ICLR)",
+   "y": 2025,
+   "u": "https://arxiv.org/abs/2406.01309",
+   "k": "llm"
+  },
+  {
    "t": "sv-embed-saga-v2: State-of-the-art compact Swedish text embeddings via quality-controlled synthetic data, prompt-dropout Matryoshka training, and weight-space merging",
    "a": "B Moëll, N Hertzberg",
    "v": "NAISS technical report",
