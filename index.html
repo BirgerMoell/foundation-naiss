@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Foundation Models at NAISS · Open foundation models, rooted in language</title>
-<meta name="description" content="Foundation Models at NAISS: open Swedish and Nordic language models, compact embeddings, verifiable reinforcement learning, calibrated decision cascades, speech, music and multimodal research.">
+<meta name="description" content="Foundation Models at NAISS: open Swedish and Nordic language models, post-training and verifiable reinforcement learning, compact embeddings, calibrated decision cascades, speech recognition and evaluation.">
 <link rel="canonical" href="https://birgermoell.github.io/foundation-naiss/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Foundation Models at NAISS">
@@ -63,7 +63,7 @@
     <div class="hero-copy">
       <p class="kicker">National Academic Infrastructure for Supercomputing in Sweden</p>
       <h1>Open foundation models, <em>rooted in language.</em></h1>
-      <p class="hero-mission">Foundation models have become critical scientific and public infrastructure, yet smaller languages like Swedish risk being underserved by closed, English-first systems. At <a href="https://www.naiss.se/">NAISS</a>, we train, evaluate and release open models built for Swedish reality: language models trained through verifiable practice, compact embeddings, decision systems that know when they are uncertain, and research across clinical AI, speech, music and multimodal evaluation.</p>
+      <p class="hero-mission">Foundation models have become critical scientific and public infrastructure, yet smaller languages like Swedish risk being underserved by closed, English-first systems. At <a href="https://www.naiss.se/">NAISS</a>, we train, post-train, evaluate and release open models on national supercomputing infrastructure: language models trained through verifiable reinforcement learning, compact embeddings, calibrated decision cascades, speech recognition and multilingual evaluation.</p>
       <div class="hero-links">
         <a class="btn" href="#stack">Explore models →</a>
         <a class="btn ghost" href="https://huggingface.co/naiss-se">Hugging Face ↗</a>
@@ -73,7 +73,7 @@
         <div><b>15</b><span>open models</span></div>
         <div><b>7</b><span>datasets &amp; RL suites</span></div>
         <div><b>100%</b><span>open weights &amp; reports</span></div>
-        <div><b id="n-pubs">110</b><span>research papers</span></div>
+        <div><b id="n-pubs">83</b><span>research papers</span></div>
       </div>
     </div>
     <div class="hero-map">
@@ -1153,8 +1153,8 @@
       <div class="pillar-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h14"/><circle cx="19" cy="12" r="2"/></svg>
       </div>
-      <h3>Language first, broader by design</h3>
-      <p>Natural language processing and large language models are our center of gravity. From that foundation, our work extends into clinical AI, speech recognition, calibrated decision cascades, symbolic music and multimodal evaluation.</p>
+      <h3>Language first, focused on training</h3>
+      <p>Training and post-training open foundation models is our center of gravity. From Swedish large language models, our work spans compact embeddings, verifiable reinforcement learning, calibrated decision cascades, speech recognition and multilingual evaluation.</p>
     </article>
     <article class="pillar">
       <div class="pillar-icon" aria-hidden="true">
@@ -1320,7 +1320,7 @@
 
 <section id="research" class="wrap">
   <h2>Research</h2>
-  <p class="intro">Our core research is in natural language processing and large language models, extending into clinical AI, calibrated decision systems, speech, symbolic music and multimodal evaluation.</p>
+  <p class="intro">Our core research is in training, post-training and evaluating open language and foundation models, alongside embeddings, retrieval, calibrated decision systems, speech recognition and grounded dialogue.</p>
   <div class="cards">
     <article>
       <h3>Language model post-training and verifiable RL</h3>
@@ -1331,16 +1331,12 @@
       <p>Compact Swedish representation learning via quality-controlled synthetic data and weight-space merging (Saga), modular and corrective retrieval-augmented generation with calibrated query refusal on Swedish public-institution corpora, and multi-tier decision cascades that abstain when uncertain (Ting, SwedishDecisionBench).</p>
     </article>
     <article>
-      <h3>Clinical AI and neurological language</h3>
-      <p>Evaluating Swedish clinical knowledge and RAG (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Swedish Medical LLM Benchmark</a>), auditing diagnostic failure modes in reasoning models (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full">DeepSeek R1 medical reasoning</a>), clinical harm-reduction frameworks, and automated linguistic and speech markers in neurodegenerative disorders and mental health.</p>
+      <h3>Reasoning, multilingual and domain evaluation</h3>
+      <p>Auditing where language models reach right answers through faulty mathematical reasoning, zero-shot complexity proxies, automatic Swedish reading-comprehension question generation (SWE-QUEST), domain benchmarks (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Swedish Medical LLM Benchmark</a>), and multilingual vision-language and video evaluation (Kaleidoscope, INCLUDE).</p>
     </article>
     <article>
-      <h3>Reasoning, multilingual and multimodal evaluation</h3>
-      <p>Auditing where language models reach right answers through faulty mathematical reasoning, zero-shot complexity proxies, automatic Swedish reading-comprehension question generation (SWE-QUEST), and evaluating vision-language and video models across languages (Kaleidoscope, INCLUDE).</p>
-    </article>
-    <article>
-      <h3>Speech, audio and symbolic music</h3>
-      <p>Zero-forgetting dual-model Swedish speech recognition (Tillsammans), scalable AI transcription of historical Swedish archival collections, generating and editing symbolic music with masked language models, diffusion and LLMs, audio aesthetic reward tuning, neural guitar synthesis from MIDI, and timbre-text-image models.</p>
+      <h3>Speech recognition and archival transcription</h3>
+      <p>Zero-forgetting dual-model Swedish speech recognition gated by semantic agreement (Tillsammans) and scalable AI transcription of historical Swedish archival collections.</p>
     </article>
     <article>
       <h3>Grounded language and dialogue systems</h3>
@@ -1354,7 +1350,7 @@
   <p class="intro">Thirty-five years of publications by the lab's researchers since 1991, from logic programming and spoken dialogue to open foundation models. Each dot is one paper.</p>
   <div class="tl" id="timeline"></div>
 
-  <h3 class="sub">Language, multimodal and grounding, up close</h3>
+  <h3 class="sub">Evaluation, reasoning and language, up close</h3>
   <div class="stories">
     <article class="story">
       <p class="kicker">Large language models · 2025</p>
@@ -1381,6 +1377,14 @@
       <p class="src"><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/ced46a50befedcb884ccf0cbe8c3ad23-Paper-Conference.pdf">Romanou, …, Farestam et al., INCLUDE (ICLR 2025)</a></p>
     </article>
     <article class="story">
+      <p class="kicker">Domain evaluation · Frontiers in AI · 2025</p>
+      <h3>Would a language model pass the Swedish medical exam?</h3>
+      <p>The Swedish Medical LLM Benchmark has 2,665 questions in Swedish from four sources. One of them is the Swedish Medical Doctors Test, with 535 questions and a pass mark of 60.</p>
+      <div class="viz" id="viz-smlb"></div>
+      <p class="finding">Twelve of the seventeen set-ups passed. Giving Gemini 2.5 Flash access to reference texts (RAG) lifted it from 52 to 66, over the pass mark.</p>
+      <p class="src"><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Moëll, Farestam &amp; Beskow, Swedish Medical LLM Benchmark</a></p>
+    </article>
+    <article class="story">
       <p class="kicker">Question generation · 2024</p>
       <h3>Writing reading-comprehension questions automatically</h3>
       <p>A model reads a Swedish text and writes a multiple-choice question with one correct answer and three wrong ones. Twelve models were tested, first on single sentences like this one and then on texts from the national SFI exams.</p>
@@ -1399,102 +1403,6 @@
       <p class="finding">On the exam texts, 63.7% of ChatGPT's questions and 37.1% of GPT-3's were judged acceptable. Smaller models fine-tuned on small Swedish datasets did worse. The question above came from one of them, a Swedish BERT model.</p>
       <p class="src"><a href="https://www.csc.kth.se/~jboye/publications/QG_final.pdf">Kalpakchi &amp; Boye, Generation and evaluation of multiple-choice reading comprehension questions for Swedish</a></p>
     </article>
-    <article class="story">
-      <p class="kicker">Language in the city · 2016</p>
-      <h3>What do people point at when they describe a walk?</h3>
-      <p>Pedestrians walked a route in Stockholm and described what they were doing, as if giving directions over the phone. Each phrase that refers to something in the street was linked by hand to the object it means in OpenStreetMap.</p>
-      <div class="viz ref" id="viz-city">
-        <p class="utt">“I continue in a southwesterly direction down <mark class="r1">the steps</mark> <mark class="r2">towards the arch at the bottom</mark>”</p>
-        <ul>
-          <li><span class="sw r1"></span>the steps → OpenStreetMap object 20680216</li>
-          <li><span class="sw r2"></span>the arch → OpenStreetMap object 163195369</li>
-        </ul>
-        <dl class="tiles">
-          <div><dt>5 h 44 min</dt><dd>of walking</dd></div>
-          <div><dt>1,676</dt><dd>utterances</dd></div>
-          <div><dt>1,323</dt><dd>referring phrases</dd></div>
-          <div><dt>96%</dt><dd>found on the map</dd></div>
-        </dl>
-      </div>
-      <p class="finding">The corpus, SpaceRef, was used to train models that work out which object a pedestrian means, and models that pick the landmark a person would choose when giving directions.</p>
-      <p class="src"><a href="https://www.csc.kth.se/~jboye/publications/spaceref.pdf">Götze &amp; Boye, SpaceRef: a corpus of street-level geographic descriptions</a></p>
-    </article>
-  </div>
-
-  <h3 class="sub" id="clinical-highlights">Clinical AI, up close</h3>
-  <div class="stories">
-    <article class="story">
-      <p class="kicker">Clinical AI · Frontiers in AI · 2025</p>
-      <h3>Would a language model pass the Swedish medical exam?</h3>
-      <p>The Swedish Medical LLM Benchmark has 2,665 questions in Swedish from four sources. One of them is the Swedish Medical Doctors Test, with 535 questions and a pass mark of 60.</p>
-      <div class="viz" id="viz-smlb"></div>
-      <p class="finding">Twelve of the seventeen set-ups passed. Giving Gemini 2.5 Flash access to reference texts (RAG) lifted it from 52 to 66, over the pass mark.</p>
-      <p class="src"><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full">Moëll, Farestam &amp; Beskow, Swedish Medical LLM Benchmark</a></p>
-    </article>
-    <article class="story">
-      <p class="kicker">Clinical AI · Frontiers in AI · 2025</p>
-      <h3>How does a reasoning model think through 100 clinical cases?</h3>
-      <p>DeepSeek R1 was evaluated on 100 diverse MedQA clinical cases, with every chain-of-thought reasoning trace audited qualitatively for clinical judgment and diagnostic failure modes.</p>
-      <div class="viz">
-        <div id="viz-r1med"></div>
-        <p class="lbl" style="margin-top:14px">Six recurring failure modes in missed cases</p>
-        <ul class="err-tags">
-          <li>Anchoring bias</li>
-          <li>Conflicting clinical data</li>
-          <li>Overthinking loops</li>
-          <li>Unexplored differentials</li>
-          <li>Premature treatment</li>
-          <li>Knowledge gaps</li>
-        </ul>
-        <dl class="tiles three">
-          <div><dt>93%</dt><dd>diagnostic accuracy</dd></div>
-          <div><dt>100</dt><dd>traces audited</dd></div>
-          <div><dt>&gt;5,000 chars</dt><dd>linked to error</dd></div>
-        </dl>
-      </div>
-      <p class="finding">While the model solved 93 of 100 cases, trace length exposed a clinical red flag: concise traces (&lt;5,000 characters) were reliable, whereas sprawling chains signaled overthinking loops or post-hoc rationalization of an anchored misdiagnosis.</p>
-      <p class="src"><a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full">Moëll, Sand Aronsson &amp; Akbar, Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1</a></p>
-    </article>
-    <article class="story">
-      <p class="kicker">Clinical AI · 2021–2026</p>
-      <h3>What written syntax reveals about early cognitive decline</h3>
-      <p>Automated Swedish dependency parsers measure how far apart grammatically linked words sit in a patient's writing (Average Dependency Distance, ADD) alongside written productivity.</p>
-      <div class="viz" id="viz-syntax">
-        <p class="lbl">Syntactic dependency distance (schematic Swedish example)</p>
-        <svg class="dep-svg" viewBox="0 0 420 84" role="img" aria-label="Universal Dependencies arcs linking Boken across a relative clause to försvann to illustrate Average Dependency Distance">
-          <path d="M44,46 C44,6 356,6 356,46" fill="none" stroke="var(--cobalt)" stroke-width="1.8"/>
-          <path d="M44,46 C44,18 258,18 258,46" fill="none" stroke="var(--cobalt)" stroke-width="1.4" stroke-dasharray="3 2.5"/>
-          <path d="M118,46 C118,24 258,24 258,46" fill="none" stroke="var(--s6)" stroke-width="1.5"/>
-          <path d="M192,46 C192,31 258,31 258,46" fill="none" stroke="var(--s6)" stroke-width="1.5"/>
-          <circle cx="44" cy="46" r="3" fill="var(--cobalt)"/>
-          <circle cx="118" cy="46" r="2.6" fill="var(--s6)"/>
-          <circle cx="192" cy="46" r="2.6" fill="var(--s6)"/>
-          <circle cx="258" cy="46" r="2.8" fill="var(--cobalt)"/>
-          <circle cx="356" cy="46" r="3" fill="var(--cobalt)"/>
-          <text x="44" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">Boken</text>
-          <text x="118" y="66" text-anchor="middle" font-size="12.5" fill="var(--muted)" font-family="Georgia,serif">som</text>
-          <text x="192" y="66" text-anchor="middle" font-size="12.5" fill="var(--muted)" font-family="Georgia,serif">hon</text>
-          <text x="258" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">läste</text>
-          <text x="356" y="66" text-anchor="middle" font-size="12.5" fill="var(--ink)" font-family="Georgia,serif">försvann</text>
-          <text x="200" y="13" text-anchor="middle" font-size="9.5" fill="var(--cobalt)" font-weight="600">long dependency span (nsubj)</text>
-        </svg>
-        <dl class="tiles three">
-          <div><dt>114</dt><dd>memory-clinic patients</dd></div>
-          <div><dt>AD · FTD · ALS</dt><dd>cohorts studied</dd></div>
-          <div><dt>ADD</dt><dd>dependency distance</dd></div>
-        </dl>
-      </div>
-      <p class="finding">Across 114 memory-clinic patients (subjective impairment, mild cognitive impairment and Alzheimer's disease), lower syntactic complexity tracked cognitive impairment. Subsequent studies extended written markers to presymptomatic frontotemporal dementia and ALS.</p>
-      <p class="src"><a href="https://doi.org/10.1080/02687038.2020.1742282">Sand Aronsson et al., Aphasiology (2021)</a> · <a href="https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672">Doctoral thesis, KI (2026)</a></p>
-    </article>
-    <article class="story">
-      <p class="kicker">Clinical AI · 2025</p>
-      <h3>Timing a motor-speech exam with audio foundation models</h3>
-      <p>In the clinical Pataka test (oral diadochokinesis), patients rapidly repeat the syllables <em>pa-ta-ka</em> to assess motor-speech disorders. Manual timing by clinicians is slow and varies across raters.</p>
-      <div class="viz" id="viz-pataka"></div>
-      <p class="finding">Combining Wav2Vec2 speech representations with temporal syllable alignment reached a mean squared error of 0.07 against ground truth across 16 recordings, compared with 1.18 across three human speech-language pathologists.</p>
-      <p class="src"><a href="https://doi.org/10.58986/al.2025.41035">Moëll &amp; Sand Aronsson, Automatic evaluation of the Pataka test</a></p>
-    </article>
   </div>
 </section>
 
@@ -1507,10 +1415,6 @@
         <li>
           <a href="#stack">Open Swedish foundation model stack (Hemma, Saga, Ting, Tillsammans)</a>
           <span class="meta">NAISS · Funded by the Knut and Alice Wallenberg Foundation, with compute on Berzelius (NAISS / NSC) and EuroHPC LUMI</span>
-        </li>
-        <li>
-          <a href="#clinical-highlights">Clinical AI: Swedish Medical LLM Benchmark, medical reasoning &amp; neurological language</a>
-          <span class="meta">Evaluating Swedish clinical benchmarks, reasoning traces and speech/language biomarkers across healthcare and neurodegenerative disorders</span>
         </li>
         <li>
           <a href="https://www.kth.se/tmh/speech-communication/funkbot-making-the-city-accessible-1.936725">Language generation and understanding in navigation scenarios (FunkBot)</a>
@@ -1549,7 +1453,7 @@
   </div>
   <p class="note" id="count" aria-live="polite"></p>
   <div id="publist"></div>
-  <p class="note">List compiled from <a href="https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> and <a href="https://www.csc.kth.se/~jboye/publications.html">Johan Boye's publication page</a>, from <a href="https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en">Birger Moëll's</a> (AI and language papers), <a href="https://scholar.google.com/citations?user=eFGMMZYAAAAJ&amp;hl=en">Nicolas Jonason's</a>, <a href="https://scholar.google.com/citations?user=rdlMhXAAAAAJ&hl=en">Fabian Farestam's</a>, <a href="https://scholar.google.com/citations?user=2Zv6T80AAAAJ&amp;hl=en">Alkis Sygkounas's</a> and <a href="https://scholar.google.com/citations?user=maiiEboAAAAJ&amp;hl=en">Fredrik Sand Aronsson's</a> Google Scholar profiles, and from DiVA and SLTC proceedings for Vadym Kulish. Project deliverables and duplicate entries are left out.</p>
+  <p class="note">List compiled from <a href="https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> and <a href="https://www.csc.kth.se/~jboye/publications.html">Johan Boye's publication page</a>, from <a href="https://scholar.google.com/citations?user=4lPZnEAAAAAJ&hl=en">Birger Moëll's</a> (foundation model, language and evaluation papers), <a href="https://scholar.google.com/citations?user=rdlMhXAAAAAJ&hl=en">Fabian Farestam's</a> and <a href="https://scholar.google.com/citations?user=2Zv6T80AAAAJ&amp;hl=en">Alkis Sygkounas's</a> Google Scholar profiles, and from DiVA and SLTC proceedings for Vadym Kulish. Project deliverables and duplicate entries are left out.</p>
 </section>
 
 <section id="people" class="wrap">
@@ -1559,7 +1463,7 @@
     <div>
       <h3>Birger Moëll</h3>
       <p class="role">Lead · Director of AI foundation models, NAISS</p>
-      <p>Works on post-training, verifiable reinforcement learning and evaluation for open foundation models, with a focus on Swedish and the medical domain. PhD from KTH's Division of Speech, Music and Hearing in 2025; also a licensed psychologist.</p>
+      <p>Works on training, post-training, verifiable reinforcement learning and evaluation for open foundation models, with a focus on Swedish and domain-specific benchmarks. PhD from KTH's Division of Speech, Music and Hearing in 2025.</p>
       <p class="plinks">
         <a href="mailto:birger@naiss.se">birger@naiss.se</a> ·
         <a href="https://birgermoell.com">Homepage</a> ·
@@ -1580,17 +1484,6 @@
         <a href="https://www.csc.kth.se/~jboye/">Homepage</a> ·
         <a href="https://scholar.google.com/citations?hl=en&user=Ukmi_9YAAAAJ&view_op=list_works&sortby=pubdate">Google Scholar</a> ·
         <a href="https://orcid.org/0000-0003-2600-7668">ORCID</a>
-      </p>
-    </div>
-  </article>
-  <article class="person">
-    <img src="assets/nicolas-jonason.jpg" alt="Nicolas Jonason" width="600" height="800">
-    <div>
-      <h3>Nicolas Jonason</h3>
-      <p class="role">Member of Technical Staff (MTS)</p>
-      <p>Works on generative AI for music, symbolic music generation and large language models.</p>
-      <p class="plinks">
-        <a href="https://scholar.google.com/citations?user=eFGMMZYAAAAJ&amp;hl=en">Google Scholar</a>
       </p>
     </div>
   </article>
@@ -1631,22 +1524,6 @@
     </div>
   </article>
 
-  <h3 class="sub" id="clinical-ai">Clinical AI</h3>
-  <p class="intro">Clinicians and clinical researchers studying and auditing foundation models in medicine, neurology, psychology and speech-language pathology.</p>
-  <article class="person">
-    <img src="assets/fredrik-sand-aronsson.jpg" alt="Fredrik Sand Aronsson" width="480" height="640">
-    <div>
-      <h3>Fredrik Sand Aronsson</h3>
-      <p class="role">Lead of Clinical AI · Med. Dr., Karolinska Institutet; speech-language pathologist, Karolinska University Hospital</p>
-      <p>Works on clinical evaluation and harm reduction for large language models, automated syntactic complexity, and linguistic markers in writing and speech across neurodegenerative disorders. Doctoral degree (Med. Dr.) in clinical neuroscience from Karolinska Institutet in 2026; speech-language pathology degree from Uppsala University.</p>
-      <p class="plinks">
-        <a href="https://ki.se/personer/fredrik-sand">Karolinska Institutet</a> ·
-        <a href="https://scholar.google.com/citations?user=maiiEboAAAAJ&amp;hl=en">Google Scholar</a> ·
-        <a href="https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672">Doctoral thesis (2026)</a>
-      </p>
-    </div>
-  </article>
-
   <div class="two">
     <div>
       <h3>PhD graduates</h3>
@@ -1665,7 +1542,7 @@
 
 <section id="theses" class="wrap">
   <h2>Student theses</h2>
-  <p class="intro">We supervise bachelor's and master's theses on foundation models, natural language processing, clinical AI, speech, music and evaluation every year. If you are a student looking for a thesis topic, <a href="#contact">get in touch</a>.</p>
+  <p class="intro">We supervise bachelor's and master's theses on foundation model training, post-training, reinforcement learning, natural language processing, speech and evaluation every year. If you are a student looking for a thesis topic, <a href="#contact">get in touch</a>.</p>
   <div class="stats" aria-label="Supervision and teaching in numbers">
     <div><b id="n-msc">53</b><span>student theses since 2020</span></div>
     <div><b id="n-phd">2</b><span>PhD theses</span></div>

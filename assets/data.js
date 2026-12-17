@@ -2,109 +2,6 @@
 window.DATA={
  "pubs": [
   {
-   "t": "SMART: Tuning a symbolic music generation system with an audio domain aesthetic reward",
-   "a": "N Jonason, L Casini, BLT Sturm",
-   "v": "AI Music Creativity (AIMC)",
-   "y": 2025,
-   "u": "https://arxiv.org/abs/2504.16839",
-   "k": "music"
-  },
-  {
-   "t": "Exploring the expressive space of an articulatory vocal model using quality-diversity optimization with multimodal embeddings",
-   "a": "J Grouwels, N Jonason, BLT Sturm",
-   "v": "Genetic and Evolutionary Computation Conference (GECCO)",
-   "y": 2025,
-   "u": "https://doi.org/10.1145/3712256.3726313",
-   "k": "music"
-  },
-  {
-   "t": "SYMPLEX: Controllable symbolic music generation using simplex diffusion with vocabulary priors",
-   "a": "N Jonason, L Casini, BLT Sturm",
-   "v": "arXiv:2405.12666",
-   "y": 2024,
-   "u": "https://arxiv.org/abs/2405.12666",
-   "k": "music"
-  },
-  {
-   "t": "Steer-by-prior editing of symbolic music loops",
-   "a": "N Jonason, L Casini, BLT Sturm",
-   "v": "ECML PKDD workshops",
-   "y": 2024,
-   "u": "https://arxiv.org/abs/2408.02434",
-   "k": "music"
-  },
-  {
-   "t": "Applying textual inversion to control and personalize text-to-music models",
-   "a": "C Thomé, BLT Sturm, J Pertoft, N Jonason",
-   "v": "ECML PKDD workshops",
-   "y": 2024,
-   "u": "https://doi.org/10.1007/978-3-032-25305-7_31",
-   "k": "music"
-  },
-  {
-   "t": "Investigating the viability of masked language modeling for symbolic music generation in abc-notation",
-   "a": "L Casini, N Jonason, BLT Sturm",
-   "v": "EvoMUSART",
-   "y": 2024,
-   "u": "https://doi.org/10.1007/978-3-031-56992-0_6",
-   "k": "music"
-  },
-  {
-   "t": "Sparks of musical AGI? Challenges and perspectives in music co-creation with LLMs",
-   "a": "L Casini, N Jonason, BLT Sturm",
-   "v": "AI Music Creativity (AIMC)",
-   "y": 2024,
-   "k": "music"
-  },
-  {
-   "t": "Retrieval augmented generation of symbolic music with LLMs",
-   "a": "N Jonason, L Casini, C Thomé, BLT Sturm",
-   "v": "arXiv:2311.10384",
-   "y": 2023,
-   "u": "https://arxiv.org/abs/2311.10384",
-   "k": "music"
-  },
-  {
-   "t": "DDSP-based neural waveform synthesis of polyphonic guitar performance from string-wise MIDI input",
-   "a": "N Jonason, X Wang, E Cooper, L Juvela, BL Sturm, J Yamagishi",
-   "v": "arXiv:2309.07658",
-   "y": 2023,
-   "u": "https://arxiv.org/abs/2309.07658",
-   "k": "music"
-  },
-  {
-   "t": "Exploring softly masked language modelling for controllable symbolic music generation",
-   "a": "N Jonason, BL Sturm",
-   "v": "arXiv:2305.03530",
-   "y": 2023,
-   "u": "https://arxiv.org/abs/2305.03530",
-   "k": "music"
-  },
-  {
-   "t": "Audio latent space cartography",
-   "a": "N Jonason, BL Sturm",
-   "v": "arXiv:2212.02610",
-   "y": 2022,
-   "u": "https://arxiv.org/abs/2212.02610",
-   "k": "music"
-  },
-  {
-   "t": "TimbreCLIP: Connecting timbre to text and images",
-   "a": "N Jonason, BL Sturm",
-   "v": "arXiv:2211.11225",
-   "y": 2022,
-   "u": "https://arxiv.org/abs/2211.11225",
-   "k": "music"
-  },
-  {
-   "t": "The control-synthesis approach for making expressive and controllable neural music synthesizers",
-   "a": "N Jonason, BL Sturm, C Thomé",
-   "v": "AI Music Creativity (AIMC)",
-   "y": 2020,
-   "u": "https://doi.org/10.5281/zenodo.4285384",
-   "k": "music"
-  },
-  {
    "t": "Kaleidoscope: In-language exams for massively multilingual vision evaluation",
    "a": "I Salazar, MF Burda, SB Islam, AS Moakhar, S Singh, F Farestam, et al. (45 authors)",
    "v": "International Conference on Learning Representations (ICLR)",
@@ -257,108 +154,12 @@ window.DATA={
    "k": "llm"
   },
   {
-   "t": "Linguistic markers in writing across neurodegenerative disorders",
-   "a": "F Sand Aronsson",
-   "v": "Doctoral thesis, Karolinska Institutet",
-   "y": 2026,
-   "u": "https://openarchive.ki.se/articles/thesis/Linguistic_markers_in_writing_across_neurodegenerative_disorders/31819672",
-   "k": "clinical"
-  },
-  {
-   "t": "Grammatical complexity and productivity in written text in presymptomatic frontotemporal dementia: a repeated measures study",
-   "a": "F Sand Aronsson, L Öijerstedt, V Jelic, R Östling, P Östberg, C Graff",
-   "v": "International Journal of Speech-Language Pathology, 1-11",
-   "y": 2026,
-   "u": "https://doi.org/10.1080/17549507.2025.2602580",
-   "k": "clinical"
-  },
-  {
-   "t": "Harm reduction strategies for thoughtful use of large language models in the medical domain: perspectives for patients and clinicians",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "Journal of Medical Internet Research 27, e75849",
-   "y": 2025,
-   "u": "https://doi.org/10.2196/75849",
-   "k": "clinical"
-  },
-  {
    "t": "Swedish Medical LLM Benchmark: development and evaluation of a framework for assessing large language models in the Swedish medical domain",
    "a": "B Moëll, F Farestam, J Beskow",
    "v": "Frontiers in Artificial Intelligence 8, 1557920",
    "y": 2025,
    "u": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1557920/full",
-   "k": "clinical"
-  },
-  {
-   "t": "Journaling with large language models: a novel UX paradigm for AI-driven personal health management",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "Frontiers in Artificial Intelligence 8, 1567580",
-   "y": 2025,
-   "u": "https://doi.org/10.3389/frai.2025.1567580",
-   "k": "clinical"
-  },
-  {
-   "t": "Medical reasoning in LLMs: an in-depth analysis of DeepSeek R1",
-   "a": "B Moëll, F Sand Aronsson, S Akbar",
-   "v": "Frontiers in Artificial Intelligence 8, 1616145",
-   "y": 2025,
-   "u": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1616145/full",
-   "k": "clinical"
-  },
-  {
-   "t": "High-accuracy prediction of mental health scores from English BERT embeddings trained on LLM-generated synthetic self-reports: a synthetic-only method development study",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "Frontiers in Digital Health 7, 1694464",
-   "y": 2025,
-   "u": "https://doi.org/10.3389/fdgth.2025.1694464",
-   "k": "clinical"
-  },
-  {
-   "t": "An international core outcome set for primary progressive aphasia (COS-PPA): consensus-based recommendations for communication interventions across research and clinical settings",
-   "a": "A Volkmer, EV Alves, H Bar-Zeev, E Barbieri, P Battista, A Beales, …, F Sand Aronsson, et al.",
-   "v": "Alzheimer's & Dementia 21 (1), e14362",
-   "y": 2025,
-   "u": "https://doi.org/10.1002/alz.14362",
-   "k": "clinical"
-  },
-  {
-   "t": "Automatic evaluation of the Pataka test using machine learning and audio signal processing",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "Acta Logopaedica 2",
-   "y": 2025,
-   "u": "https://doi.org/10.58986/al.2025.41035",
-   "k": "clinical"
-  },
-  {
-   "t": "The order in speech disorder: a scoping review of state of the art machine learning methods for clinical speech classification",
-   "a": "B Moëll, F Sand Aronsson, P Östberg, J Beskow",
-   "v": "arXiv:2503.04802",
-   "y": 2025,
-   "u": "https://arxiv.org/abs/2503.04802",
-   "k": "clinical"
-  },
-  {
-   "t": "Voice cloning for dysarthric speech synthesis: addressing data scarcity in speech-language pathology",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "arXiv:2503.01266",
-   "y": 2025,
-   "u": "https://arxiv.org/abs/2503.01266",
-   "k": "clinical"
-  },
-  {
-   "t": "The role of large language models in clinical psychology: current applications, efficacy, challenges, and future directions",
-   "a": "B Moëll",
-   "v": "OSF Preprints",
-   "y": 2025,
-   "u": "",
-   "k": "clinical"
-  },
-  {
-   "t": "Explainable AI for cognitive assessment: a reasoning LLM framework for dementia classification using Cookie Theft test transcripts",
-   "a": "B Moëll, F Sand Aronsson",
-   "v": "SSRN 5200168",
-   "y": 2025,
-   "u": "https://doi.org/10.2139/ssrn.5200168",
-   "k": "clinical"
+   "k": "llm"
   },
   {
    "t": "Evaluation of artificial intelligence in the medical domain: speech, language and applications",
@@ -366,7 +167,7 @@ window.DATA={
    "v": "PhD thesis, KTH Royal Institute of Technology",
    "y": 2025,
    "u": "https://kth.diva-portal.org/smash/get/diva2:2007130/FULLTEXT04.pdf",
-   "k": "clinical"
+   "k": "llm"
   },
   {
    "t": "Generation and evaluation of multiple-choice reading comprehension questions for Swedish",
@@ -399,14 +200,6 @@ window.DATA={
    "y": 2024,
    "u": "https://arxiv.org/abs/2405.14006",
    "k": "llm"
-  },
-  {
-   "t": "Comparing the efficacy of GPT-4 and Chat-GPT in mental health care: a blind assessment of large language models for psychological support",
-   "a": "B Moëll",
-   "v": "arXiv:2405.09300",
-   "y": 2024,
-   "u": "https://arxiv.org/abs/2405.09300",
-   "k": "clinical"
   },
   {
    "t": "EMBRACE: evaluation and modifications for boosting RACE",
@@ -447,14 +240,6 @@ window.DATA={
    "y": 2022,
    "u": "https://www.csc.kth.se/~jboye/publications/textinator.pdf",
    "k": "qg"
-  },
-  {
-   "t": "Is cognitive impairment associated with reduced syntactic complexity in writing? Evidence from automated text analysis",
-   "a": "F Sand Aronsson, M Kuhlmann, V Jelic, P Östberg",
-   "v": "Aphasiology 35 (7), 900-913",
-   "y": 2021,
-   "u": "https://doi.org/10.1080/02687038.2020.1742282",
-   "k": "clinical"
   },
   {
    "t": "Minor changes make a difference: a case study on the consistency of UD-based dependency parsers",

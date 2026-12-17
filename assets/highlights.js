@@ -13,9 +13,7 @@
     { k: 'dialogue', label: 'Dialogue systems' },
     { k: 'city', label: 'Language in the city' },
     { k: 'qg', label: 'Question generation and Swedish text' },
-    { k: 'llm', label: 'Language and foundation models' },
-    { k: 'clinical', label: 'Clinical and medical AI' },
-    { k: 'music', label: 'Music and audio' }
+    { k: 'llm', label: 'Language and foundation models' }
   ];
   var years = D.pubs.map(function (p) { return p.y; });
   var y0 = Math.min.apply(null, years), y1 = Math.max.apply(null, years);
@@ -151,22 +149,6 @@
   ].map(function (r) { return [r[0], [r[1]], r[1].toFixed(1)]; }), 100, {
     mark: { at: 60, label: 'Pass mark 60' },
     note: 'Score on the Swedish Medical Doctors Test, % correct.'
-  });
-
-  // Moëll & Sand Aronsson 2025 (Acta Logopaedica 2): Pataka test syllable-rate MSE vs ground truth (16 recordings)
-  bars('viz-pataka', [
-    ['Wav2Vec2 + alignment', [0.07], '0.07', true],
-    ['Human SLP raters (mean of 3)', [1.18], '1.18', false]
-  ], 1.4, {
-    own: true,
-    note: 'Mean squared error on syllable rate across 16 recordings. Lower is better.'
-  });
-
-  // Moëll, Sand Aronsson & Akbar 2025 (Frontiers in AI 8, 1616145): DeepSeek R1 on 100 MedQA clinical cases
-  bars('viz-r1med', [
-    ['100 clinical cases', [93, 7], '93 + 7']
-  ], 100, {
-    legend: ['Solved accurately (93%)', 'Reasoning errors audited (7%)']
   });
 
   // Romanou, …, Farestam et al. 2025 (ICLR 2025, INCLUDE): 197,243 local exam QA pairs (22,637 INCLUDE-base)
